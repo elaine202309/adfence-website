@@ -267,6 +267,10 @@
     "posts": [
       {
         "tag": "Neueste",
+        "date": "23. November 2026",
+        "readTime": "5 Min. Lesezeit"
+      },
+      {
         "date": "19. November 2026",
         "readTime": "5 Min. Lesezeit"
       },

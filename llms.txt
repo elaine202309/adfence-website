@@ -38,6 +38,9 @@
   contact address.
 - [Blog](https://adfence.mxcode.com/blog.html): Notes on how Safari content
   blocking actually behaves.
+- [How to block adult websites on iPhone Safari](https://adfence.mxcode.com/blog/how-to-block-adult-websites-on-iphone-safari.html):
+  The Block Adult Sites switch: a domain filter for Safari, not a passcode lock,
+  and how to pair it with Apple's Screen Time restrictions on a supervised device.
 - [How to block ads in Safari on Mac](https://adfence.mxcode.com/blog/how-to-block-ads-in-safari-on-mac.html):
   The two places a Mac blocker lives — Safari's Extensions tab and the app's
   switches — plus private windows, per-site controls and the Chrome caveat.

@@ -139,6 +139,14 @@ const HOWTO_SHOTS = [
    checkPages() throws if the counts disagree. */
 const POSTS = [
   {
+    slug: 'how-to-block-adult-websites-on-iphone-safari',
+    url: 'blog/how-to-block-adult-websites-on-iphone-safari.html',
+    title: 'How to block adult websites on iPhone Safari',
+    excerpt: 'Block Adult Sites is a domain filter inside Safari — not a passcode lock. What it ' +
+      'catches, what it can’t, and how to pair it with Screen Time on a device you supervise.',
+    date: '2026-11-23'
+  },
+  {
     slug: 'how-to-block-ads-in-safari-on-mac',
     url: 'blog/how-to-block-ads-in-safari-on-mac.html',
     title: 'How to block ads in Safari on Mac',
