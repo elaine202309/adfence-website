@@ -38,6 +38,10 @@
   contact address.
 - [Blog](https://adfence.mxcode.com/blog.html): Notes on how Safari content
   blocking actually behaves.
+- [Do ad blockers see what you browse?](https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html):
+  Content blockers supply rules Safari applies; VPN/DNS filters sit in the
+  traffic. What the extension permission note means, what AdFence collects
+  (nothing), and how to vet any blocker.
 - [How to block adult websites on iPhone Safari](https://adfence.mxcode.com/blog/how-to-block-adult-websites-on-iphone-safari.html):
   The Block Adult Sites switch: a domain filter for Safari, not a passcode lock,
   and how to pair it with Apple's Screen Time restrictions on a supervised device.

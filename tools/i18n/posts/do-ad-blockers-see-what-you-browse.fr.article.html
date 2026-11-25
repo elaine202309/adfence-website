@@ -1,0 +1,179 @@
+        <p>
+          La question est juste, et une réponse honnête commence par une distinction que le marketing a
+          tendance à flouter. « Bloqueur de publicités » décrit deux conceptions très différentes.
+          L’une filtre le trafic au niveau du réseau. L’autre fournit des règles que le navigateur
+          applique lui-même. La première voit où vous vous connectez. La seconde n’est pas dans le
+          chemin du tout.
+        </p>
+
+        <p>
+          Un bloqueur de contenu Safari — ce qu’est AdFence — appartient à la seconde catégorie. L’app
+          fournit un ensemble de règles ; Safari les lit et les applique au chargement des pages.
+          L’extension ne reçoit jamais le texte de la page, ses images ou ses champs de formulaire.
+          Safari l’indique dans son propre panneau Extensions, juste à côté de l’interrupteur.
+        </p>
+
+        <div class="callout callout-info">
+          <p>
+            <strong>En bref :</strong> un bloqueur de contenu Safari ne peut pas lire les pages que vous
+            visitez ; il fournit seulement des règles. Les filtres de trafic — ceux qui installent un
+            profil VPN ou DNS — voient les destinations et représentent un autre compromis. AdFence n’a
+            ni compte, ni composant serveur, ni historique de navigation à stocker.
+          </p>
+        </div>
+
+        <h2>Les deux conceptions, côte à côte</h2>
+        <ul>
+          <li>
+            <strong>Bloqueur de contenu (extension Safari) :</strong> une liste de règles. Safari décide
+            quand l’appliquer, masque les éléments correspondants et refuse les requêtes
+            correspondantes. L’extension n’est pas un proxy, ne voit pas le contenu des pages et n’a pas
+            besoin de votre historique pour faire son travail.
+          </li>
+          <li>
+            <strong>Filtre de trafic (VPN, DNS ou proxy) :</strong> vos connexions passent par quelque
+            chose qui peut inspecter, ou au moins voir les adresses de destination. Il bloque dans les
+            apps et hors de Safari, d’où sa popularité — et c’est aussi pourquoi il peut voir davantage.
+          </li>
+        </ul>
+        <p>
+          Les deux sont couramment appelés bloqueurs de publicités. Quand une question de vie privée se
+          pose, la conception compte bien plus que l’étiquette.
+        </p>
+
+        <h2>Ce que Safari vous montre</h2>
+        <p>
+          Sur Mac, ouvrez <strong>Safari → Réglages → Extensions</strong> et sélectionnez l’une des
+          extensions AdFence. Le panneau indique que l’extension « n’est pas autorisée à lire, modifier
+          ou transmettre le contenu des pages web ». Cette phrase n’est pas une limite choisie par
+          l’app ; elle décrit le fonctionnement de ce type d’extension.
+        </p>
+
+        <figure class="shot howto-shot plain wide">
+          <div class="shot-screen">
+            <img src="../../images/adfence-safari-extensions-mac.png"
+                 alt="Les réglages Extensions de Safari sur Mac avec AdFence sélectionnée : le panneau indique que l’extension n’est pas autorisée à lire, modifier ou transmettre le contenu des pages web."
+                 width="880" height="661" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Le panneau de Safari pour l’extension, et la phrase qui mérite deux lectures.
+          </figcaption>
+        </figure>
+
+        <p>
+          Sur iPhone et iPad, la même règle s’applique derrière l’écran <strong>Extensions</strong> des
+          réglages de Safari. Il n’y a pas d’autorisation « lire le contenu des pages » à accorder à un
+          bloqueur de contenu, parce que la conception ne la prévoit pas.
+        </p>
+
+        <h2>Ce qu’AdFence collecte et ne collecte pas</h2>
+        <p>
+          L’app n’a ni compte ni inscription, et n’inclut ni SDK d’analyse ni rapport de plantage. Les
+          listes de filtres sont livrées dans l’app et mises à jour avec elle, ce qui signifie que le
+          filtrage se fait localement : rien de vos pages ne quitte l’appareil.
+        </p>
+        <p>
+          Elle ne conserve pas non plus de journal des sites bloqués. C’est une conséquence directe de
+          la conception : les listes de règles sont appliquées par Safari, il n’existe donc dans l’app
+          aucun endroit où une liste des sites visités ou des éléments bloqués serait écrite. Rien à
+          consulter plus tard, rien à divulguer.
+        </p>
+
+<!--PROMO-->
+
+        <h2>Comment vérifier n’importe quel bloqueur avant de l’installer</h2>
+        <p>
+          Quelques questions suffisent à séparer un bloqueur de contenu de quelque chose qui a vue sur
+          votre trafic. Elles prennent une minute sur la fiche de l’App Store :
+        </p>
+        <ol>
+          <li>
+            <strong>Demande-t-il un profil VPN ou DNS ?</strong> Il fait alors passer vos connexions,
+            et sa politique de confidentialité doit dire ce qu’il voit et ce qu’il conserve.
+          </li>
+          <li>
+            <strong>Exige-t-il un compte ?</strong> Un compte implique généralement un serveur, et un
+            serveur est un endroit où des données peuvent exister.
+          </li>
+          <li>
+            <strong>Demande-t-il des autorisations au-delà de celles d’un bloqueur de contenu ?</strong>
+            Safari affiche ce à quoi une extension peut accéder. Un fournisseur de règles ne demande
+            rien de plus.
+          </li>
+          <li>
+            <strong>Comment est-il financé ?</strong> Un outil gratuit sans revenus évidents a un
+            modèle économique quelque part. La réponse est dans la politique de confidentialité, pas
+            dans une supposition.
+          </li>
+          <li>
+            <strong>La politique dit-elle « nous ne collectons pas » en phrases claires ?</strong> Le
+            spécifique est bon ; une rassurance vague n’est pas une politique.
+          </li>
+        </ol>
+
+        <h2>Les limites de cette confidentialité</h2>
+        <p>
+          Un bloqueur de contenu réduit le suivi, mais ne vous rend pas anonyme. Le site voit toujours
+          votre adresse IP et le compte avec lequel vous vous connectez ; votre fournisseur d’accès
+          voit toujours les domaines auxquels vous vous connectez ; et le navigateur reste Safari. Ce
+          que le bloqueur retire, ce sont les requêtes et scripts tiers qui construisent un profil
+          entre les sites — un gain réel, et pas la même chose que l’invisibilité.
+        </p>
+        <p>
+          Il vaut aussi la peine de savoir ce que fait le site que vous lisez. Ce site, par exemple, ne
+          charge Google Analytics qu’après un clic sur « Accepter » dans la bannière de consentement ;
+          l’app et le site sont distincts sur ce point. Les autres sites font leurs propres choix, et un
+          bloqueur ne peut pas changer ce qu’un site collecte une fois que vous avez accepté.
+        </p>
+
+        <h2>Questions fréquentes</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>AdFence peut-il voir mon historique de navigation ?</summary>
+            <div class="answer">
+              <p>Non. C’est un bloqueur de contenu Safari : l’app fournit des listes de règles que
+              Safari applique lui-même. Elle n’a ni compte ni composant serveur, et ne collecte aucun
+              historique, donc il n’existe ni trace des pages visitées ni journal des sites bloqués.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Lit-il le contenu des pages que j’ouvre ?</summary>
+            <div class="answer">
+              <p>Non. Le panneau Extensions de Safari le dit clairement : l’extension n’est pas
+              autorisée à lire, modifier ou transmettre le contenu des pages web. Elle compare des
+              adresses à des règles ; elle ne voit ni texte, ni images, ni champs de formulaire.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Pourquoi certains bloqueurs demandent-ils un profil VPN ?</summary>
+            <div class="answer">
+              <p>Parce que ce sont des filtres de trafic, pas des bloqueurs de contenu. Un filtre VPN
+              ou DNS voit les destinations auxquelles vous vous connectez et peut bloquer au-delà de
+              Safari, mais cela signifie aussi que votre trafic passe par lui. Un bloqueur de contenu
+              Safari n’a pas un tel composant.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Un bloqueur à base de VPN est-il plus confidentiel ?</summary>
+            <div class="answer">
+              <p>Il peut bloquer plus largement, dans toutes les apps, mais il voit nécessairement vos
+              connexions. C’est un autre compromis, pas automatiquement plus confidentiel. Lisez ce que
+              le fournisseur journalise.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Bloquer les traqueurs me rend-il anonyme ?</summary>
+            <div class="answer">
+              <p>Non. Un bloqueur de contenu arrête de nombreuses requêtes de suivi et scripts
+              intersites, mais les sites voient toujours votre adresse IP, ce que vous acceptez ou ce
+              à quoi vous vous connectez, et tout ce qu’ils peuvent en déduire. Cela réduit le profilage
+              ; cela ne vous rend pas anonyme.</p>
+            </div>
+          </details>
+        </div>
+

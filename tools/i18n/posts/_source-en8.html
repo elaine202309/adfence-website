@@ -1,0 +1,176 @@
+
+
+        <p>
+          It is a fair question, and the honest answer starts with a distinction that marketing tends
+          to blur. “Ad blocker” describes two very different designs. One filters traffic at the
+          network level. The other supplies rules that the browser applies by itself. The first sees
+          where you connect. The second is not in the path at all.
+        </p>
+
+        <p>
+          A Safari content blocker — which is what AdFence is — belongs to the second group. The app
+          ships a set of rules; Safari reads them and applies them as pages load. The extension never
+          receives the page’s text, its images or its form fields. Safari states this on its own
+          Extensions screen, in the pane next to the switch.
+        </p>
+
+        <div class="callout callout-info">
+          <p>
+            <strong>The short version:</strong> a Safari content blocker cannot read the pages you
+            visit; it only supplies rules. Traffic filters — the ones that install a VPN or DNS
+            profile — can see destinations and are a different trade-off. AdFence has no account, no
+            server component and no browsing history to store.
+          </p>
+        </div>
+
+        <h2>The two designs, side by side</h2>
+        <ul>
+          <li>
+            <strong>Content blocker (Safari extension):</strong> a rule list. Safari decides when to
+            apply it, hides matching elements and refuses matching requests. The extension is not a
+            proxy, cannot see page contents, and does not need to know your history to do its job.
+          </li>
+          <li>
+            <strong>Traffic filter (VPN, DNS or proxy):</strong> your connections are routed through
+            something that can inspect or at least see destination addresses. It can block in apps and
+            outside Safari, which is why it is popular — and it is also why it can see more.
+          </li>
+        </ul>
+        <p>
+          Both are commonly called ad blockers. When a privacy question comes up, the design matters
+          far more than the label.
+        </p>
+
+        <h2>What Safari shows you</h2>
+        <p>
+          On the Mac, open <strong>Safari → Settings → Extensions</strong> and select one of the
+          AdFence extensions. The pane says the extension “does not have permission to read, alter, or
+          transmit content from any webpages”. That sentence is not a limitation the app chose; it
+          describes how this extension type works.
+        </p>
+
+        <figure class="shot howto-shot plain wide">
+          <div class="shot-screen">
+            <img src="../../images/adfence-safari-extensions-mac.png"
+                 alt="Safari's Extensions settings on the Mac with AdFence selected: the pane states that the extension does not have permission to read, alter, or transmit content from any webpages."
+                 width="880" height="661" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Safari's own pane for the extension, and the sentence worth reading twice.
+          </figcaption>
+        </figure>
+
+        <p>
+          On iPhone and iPad the same rule is in force behind the <strong>Extensions</strong> screen
+          under Safari's settings. There is no “read page content” permission to grant to a content
+          blocker, because the design does not include one.
+        </p>
+
+        <h2>What AdFence does and doesn’t collect</h2>
+        <p>
+          The app has no account and no sign-up, and it does not include an analytics SDK or crash
+          reporting. Filter lists ship inside the app and update with it, which means filtering
+          happens locally: nothing about your pages leaves the device.
+        </p>
+        <p>
+          It also keeps no log of blocked sites. That is a direct consequence of the design: the
+          rule lists are applied by Safari, so there is no place in the app where a list of the sites
+          you visited or the elements blocked would be written down. There is nothing to read later,
+          and nothing to leak.
+        </p>
+
+<!--PROMO-->
+
+        <h2>How to check any blocker before you install it</h2>
+        <p>
+          The same few questions separate a content blocker from something with a view of your traffic.
+          They take a minute on the store page:
+        </p>
+        <ol>
+          <li>
+            <strong>Does it ask for a VPN or DNS profile?</strong> Then it routes your connections, and
+            its privacy policy should say what it sees and what it keeps.
+          </li>
+          <li>
+            <strong>Does it require an account?</strong> An account usually means a server, and a
+            server means a place where data can exist.
+          </li>
+          <li>
+            <strong>Does it ask for permissions beyond a content blocker’s?</strong> Safari will show
+            what an extension can access. A rule supplier asks for nothing more than that.
+          </li>
+          <li>
+            <strong>How is it paid for?</strong> A free tool with no obvious income needs a business
+            model somewhere. Read the privacy policy for the answer rather than guessing.
+          </li>
+          <li>
+            <strong>Does the policy say “we do not collect” in plain sentences?</strong> Specific is
+            good; vague reassurance is not a policy.
+          </li>
+        </ol>
+
+        <h2>The limits of that privacy</h2>
+        <p>
+          A content blocker reduces tracking, but it does not make you anonymous. The site still sees
+          your IP address and the account you sign in with; your network provider still sees which
+          domains you connect to; and the browser itself is still Safari. What the blocker removes is
+          the third-party requests and scripts that build a profile across sites — which is a real
+          gain, and not the same thing as invisibility.
+        </p>
+        <p>
+          It is also worth knowing what the website you are reading does. This site, for example, runs
+          Google Analytics only after you press Accept on the consent banner; the app and the website
+          are separate on that point. Other sites make their own choices, and a blocker cannot change
+          what a site collects once you have accepted it.
+        </p>
+
+        <h2>Frequently asked questions</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Can AdFence see my browsing history?</summary>
+            <div class="answer">
+              <p>No. It is a Safari content blocker: the app supplies rule lists that Safari applies
+              itself. It has no account and no server component, and it collects no browsing history,
+              so there is no record of the pages you visit and no log of blocked sites.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does it read the content of the pages I open?</summary>
+            <div class="answer">
+              <p>No. Safari’s Extensions pane states it plainly: the extension does not have permission
+              to read, alter or transmit content from webpages. It matches addresses against rules; it
+              does not see text, images or form fields.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Why do some ad blockers ask for a VPN profile?</summary>
+            <div class="answer">
+              <p>Because those are traffic filters, not content blockers. A VPN or DNS filter sees the
+              destinations you connect to, and can block beyond Safari, but that also means your
+              traffic passes through it. A Safari content blocker has no such component.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Is a VPN-based blocker more private?</summary>
+            <div class="answer">
+              <p>It can block more broadly, across apps, but it necessarily sees your connections.
+              That is a different trade-off, not automatically a more private one. Read what the
+              provider logs.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does blocking trackers make me anonymous?</summary>
+            <div class="answer">
+              <p>No. A content blocker stops many tracking requests and cross-site scripts, but sites
+              still see your IP address, anything you accept or sign in to, and whatever they can
+              infer. It reduces profiling; it does not make you anonymous.</p>
+            </div>
+          </details>
+        </div>
+
+      

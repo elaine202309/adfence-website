@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Do ad blockers see what you browse? — AdFence Blog</title>
+<meta name="description" content="Two tools get called “ad blocker”, and only one of them can see your traffic. What a Safari content blocker can access, what AdFence collects, and how to check any blocker.">
+<link rel="canonical" href="https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="en" href="https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://adfence.mxcode.com/zh-hans/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://adfence.mxcode.com/zh-hant/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="fr" href="https://adfence.mxcode.com/fr/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="de" href="https://adfence.mxcode.com/de/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="it" href="https://adfence.mxcode.com/it/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="ja" href="https://adfence.mxcode.com/ja/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="ko" href="https://adfence.mxcode.com/ko/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="pt-PT" href="https://adfence.mxcode.com/pt/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="es-ES" href="https://adfence.mxcode.com/es/blog/do-ad-blockers-see-what-you-browse.html">
+<link rel="alternate" hreflang="x-default" href="https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html">
+<meta name="theme-color" content="#4b34b8">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Do ad blockers see what you browse?">
+<meta property="og:description" content="Two tools get called “ad blocker”, and only one of them can see your traffic. What a Safari content blocker can access, what AdFence collects, and how to check any blocker.">
+<meta property="og:url" content="https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html">
+<meta property="og:site_name" content="AdFence">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://adfence.mxcode.com/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AdFence — a Safari ad blocker for iPhone, iPad and Mac">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Do ad blockers see what you browse?">
+<meta name="twitter:description" content="Two tools get called “ad blocker”, and only one of them can see your traffic. What a Safari content blocker can access, what AdFence collects, and how to check any blocker.">
+<meta name="twitter:image" content="https://adfence.mxcode.com/images/og-card.png">
+<meta property="article:published_time" content="2026-11-25">
+<meta property="article:modified_time" content="2026-11-25">
+<meta property="article:section" content="Privacy">
+
+<link rel="icon" href="../images/favicon.png" type="image/png">
+<link rel="stylesheet" href="../css/style.css?v=10">
+
+<!-- GA4 (G-3GFDY4TL3R), loaded after the visitor accepts. See js/analytics.js. -->
+<script src="../js/analytics.js" defer></script>
+
+<!-- Google Search Console — URL-prefix property for https://adfence.mxcode.com/ -->
+<meta name="google-site-verification" content="CRHi3cdgHMZ8cqNCuEHcq3Tx8T6GM1eVscF2Gkbzag0">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adfence.mxcode.com/#organization",
+      "name": "AdFence",
+      "url": "https://adfence.mxcode.com/",
+      "logo": { "@type": "ImageObject", "url": "https://adfence.mxcode.com/images/logo.png", "width": 1024, "height": 1024 },
+      "disambiguatingDescription": "AdFence is a Safari ad-blocking app for iPhone, iPad and macOS, published on the Apple App Store under App ID 6825119569. In this context the name refers only to this app.",
+      "email": "support@mxcode.com",
+      "sameAs": [ "https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://adfence.mxcode.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://adfence.mxcode.com/blog.html" },
+        { "@type": "ListItem", "position": 3, "name": "Do ad blockers see what you browse?", "item": "https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html#article",
+      "headline": "Do ad blockers see what you browse?",
+      "description": "Two tools get called “ad blocker”, and only one of them can see your traffic. What a Safari content blocker can access, what AdFence collects, and how to check any blocker.",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "author": { "@id": "https://adfence.mxcode.com/#organization" },
+      "publisher": { "@id": "https://adfence.mxcode.com/#organization" },
+      "image": "https://adfence.mxcode.com/images/adfence-safari-extensions-mac.png",
+      "inLanguage": "en",
+      "articleSection": "Privacy",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can AdFence see my browsing history?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is a Safari content blocker: the app supplies rule lists that Safari applies itself. It has no account and no server component, and it collects no browsing history, so there is no record of the pages you visit and no log of blocked sites."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it read the content of the pages I open?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Safari's Extensions pane states it plainly: the extension does not have permission to read, alter or transmit content from webpages. It matches addresses against rules; it does not see text, images or form fields."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do some ad blockers ask for a VPN profile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because those are traffic filters, not content blockers. A VPN or DNS filter sees the destinations you connect to, and can block beyond Safari, but that also means your traffic passes through it. A Safari content blocker has no such component."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a VPN-based blocker more private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can block more broadly, across apps, but it necessarily sees your connections. That is a different trade-off, not automatically a more private one. Read what the provider logs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does blocking trackers make me anonymous?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A content blocker stops many tracking requests and cross-site scripts, but sites still see your IP address, anything you accept or sign in to, and whatever they can infer. It reduces profiling; it does not make you anonymous."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="../index.html">
+        <img class="brand-mark" src="../images/logo-mark.png" alt="" width="30" height="30">
+        <span class="brand-text">
+          <span class="brand-name">AdFence</span>
+          <span class="brand-desc">Ad &amp; Tracker Blocker</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu">
+        <div class="nav-links">
+          <a href="../index.html#features">Features</a>
+          <a href="../how-to-use.html">How to use</a>
+          <a href="../support.html">Support</a>
+          <a href="../blog.html" class="active">Blog</a>
+        </div>
+        <details class="lang">
+          <summary aria-label="English">EN</summary>
+          <ul>
+            <li><a href="do-ad-blockers-see-what-you-browse.html" hreflang="en" lang="en" aria-current="page">English</a></li>
+            <li><a href="../zh-hans/blog/do-ad-blockers-see-what-you-browse.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+            <li><a href="../zh-hant/blog/do-ad-blockers-see-what-you-browse.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+            <li><a href="../fr/blog/do-ad-blockers-see-what-you-browse.html" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="../de/blog/do-ad-blockers-see-what-you-browse.html" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="../it/blog/do-ad-blockers-see-what-you-browse.html" hreflang="it" lang="it">Italiano</a></li>
+            <li><a href="../ja/blog/do-ad-blockers-see-what-you-browse.html" hreflang="ja" lang="ja">日本語</a></li>
+            <li><a href="../ko/blog/do-ad-blockers-see-what-you-browse.html" hreflang="ko" lang="ko">한국어</a></li>
+            <li><a href="../pt/blog/do-ad-blockers-see-what-you-browse.html" hreflang="pt-PT" lang="pt-PT">Português</a></li>
+            <li><a href="../es/blog/do-ad-blockers-see-what-you-browse.html" hreflang="es-ES" lang="es-ES">Español</a></li>
+          </ul>
+        </details>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" target="_blank" rel="noopener">Download</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ======================= HEADER ======================= -->
+  <section class="section section-tight article-intro">
+    <div class="container">
+      <div class="article-head">
+        <span class="post-meta">Privacy · 25 November 2026 · 5 min read</span>
+        <h1>Do ad blockers see what you browse?</h1>
+        <p class="article-lede">
+          An app that sits between you and every page could, in principle, see a lot. Two different
+          tools are sold under the same name, and only one of them sits in the traffic.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= BODY ======================= -->
+  <section class="section section-tight article-body">
+    <div class="container">
+      <article class="article">
+
+        <p>
+          It is a fair question, and the honest answer starts with a distinction that marketing tends
+          to blur. “Ad blocker” describes two very different designs. One filters traffic at the
+          network level. The other supplies rules that the browser applies by itself. The first sees
+          where you connect. The second is not in the path at all.
+        </p>
+
+        <p>
+          A Safari content blocker — which is what AdFence is — belongs to the second group. The app
+          ships a set of rules; Safari reads them and applies them as pages load. The extension never
+          receives the page’s text, its images or its form fields. Safari states this on its own
+          Extensions screen, in the pane next to the switch.
+        </p>
+
+        <div class="callout callout-info">
+          <p>
+            <strong>The short version:</strong> a Safari content blocker cannot read the pages you
+            visit; it only supplies rules. Traffic filters — the ones that install a VPN or DNS
+            profile — can see destinations and are a different trade-off. AdFence has no account, no
+            server component and no browsing history to store.
+          </p>
+        </div>
+
+        <h2>The two designs, side by side</h2>
+        <ul>
+          <li>
+            <strong>Content blocker (Safari extension):</strong> a rule list. Safari decides when to
+            apply it, hides matching elements and refuses matching requests. The extension is not a
+            proxy, cannot see page contents, and does not need to know your history to do its job.
+          </li>
+          <li>
+            <strong>Traffic filter (VPN, DNS or proxy):</strong> your connections are routed through
+            something that can inspect or at least see destination addresses. It can block in apps and
+            outside Safari, which is why it is popular — and it is also why it can see more.
+          </li>
+        </ul>
+        <p>
+          Both are commonly called ad blockers. When a privacy question comes up, the design matters
+          far more than the label.
+        </p>
+
+        <h2>What Safari shows you</h2>
+        <p>
+          On the Mac, open <strong>Safari → Settings → Extensions</strong> and select one of the
+          AdFence extensions. The pane says the extension “does not have permission to read, alter, or
+          transmit content from any webpages”. That sentence is not a limitation the app chose; it
+          describes how this extension type works.
+        </p>
+
+        <figure class="shot howto-shot plain wide">
+          <div class="shot-screen">
+            <img src="../images/adfence-safari-extensions-mac.png"
+                 alt="Safari's Extensions settings on the Mac with AdFence selected: the pane states that the extension does not have permission to read, alter, or transmit content from any webpages."
+                 width="880" height="661" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Safari's own pane for the extension, and the sentence worth reading twice.
+          </figcaption>
+        </figure>
+
+        <p>
+          On iPhone and iPad the same rule is in force behind the <strong>Extensions</strong> screen
+          under Safari's settings. There is no “read page content” permission to grant to a content
+          blocker, because the design does not include one.
+        </p>
+
+        <h2>What AdFence does and doesn’t collect</h2>
+        <p>
+          The app has no account and no sign-up, and it does not include an analytics SDK or crash
+          reporting. Filter lists ship inside the app and update with it, which means filtering
+          happens locally: nothing about your pages leaves the device.
+        </p>
+        <p>
+          It also keeps no log of blocked sites. That is a direct consequence of the design: the
+          rule lists are applied by Safari, so there is no place in the app where a list of the sites
+          you visited or the elements blocked would be written down. There is nothing to read later,
+          and nothing to leak.
+        </p>
+
+        <!-- In-article download card, not a banner. -->
+        <aside class="article-promo">
+          <p>
+            <strong>AdFence</strong> is a Safari ad and tracker blocker for iPhone, iPad and Mac — no
+            account, no server component, no browsing history collected.
+          </p>
+          <a class="btn-store" href="https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" target="_blank" rel="noopener">
+
+            <svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v11m0 0 4-4m-4 4-4-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 16.5V19a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+
+            <span>Download on the App Store</span>
+
+          </a>
+        </aside>
+
+        <h2>How to check any blocker before you install it</h2>
+        <p>
+          The same few questions separate a content blocker from something with a view of your traffic.
+          They take a minute on the store page:
+        </p>
+        <ol>
+          <li>
+            <strong>Does it ask for a VPN or DNS profile?</strong> Then it routes your connections, and
+            its privacy policy should say what it sees and what it keeps.
+          </li>
+          <li>
+            <strong>Does it require an account?</strong> An account usually means a server, and a
+            server means a place where data can exist.
+          </li>
+          <li>
+            <strong>Does it ask for permissions beyond a content blocker’s?</strong> Safari will show
+            what an extension can access. A rule supplier asks for nothing more than that.
+          </li>
+          <li>
+            <strong>How is it paid for?</strong> A free tool with no obvious income needs a business
+            model somewhere. Read the privacy policy for the answer rather than guessing.
+          </li>
+          <li>
+            <strong>Does the policy say “we do not collect” in plain sentences?</strong> Specific is
+            good; vague reassurance is not a policy.
+          </li>
+        </ol>
+
+        <h2>The limits of that privacy</h2>
+        <p>
+          A content blocker reduces tracking, but it does not make you anonymous. The site still sees
+          your IP address and the account you sign in with; your network provider still sees which
+          domains you connect to; and the browser itself is still Safari. What the blocker removes is
+          the third-party requests and scripts that build a profile across sites — which is a real
+          gain, and not the same thing as invisibility.
+        </p>
+        <p>
+          It is also worth knowing what the website you are reading does. This site, for example, runs
+          Google Analytics only after you press Accept on the consent banner; the app and the website
+          are separate on that point. Other sites make their own choices, and a blocker cannot change
+          what a site collects once you have accepted it.
+        </p>
+
+        <h2>Frequently asked questions</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Can AdFence see my browsing history?</summary>
+            <div class="answer">
+              <p>No. It is a Safari content blocker: the app supplies rule lists that Safari applies
+              itself. It has no account and no server component, and it collects no browsing history,
+              so there is no record of the pages you visit and no log of blocked sites.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does it read the content of the pages I open?</summary>
+            <div class="answer">
+              <p>No. Safari’s Extensions pane states it plainly: the extension does not have permission
+              to read, alter or transmit content from webpages. It matches addresses against rules; it
+              does not see text, images or form fields.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Why do some ad blockers ask for a VPN profile?</summary>
+            <div class="answer">
+              <p>Because those are traffic filters, not content blockers. A VPN or DNS filter sees the
+              destinations you connect to, and can block beyond Safari, but that also means your
+              traffic passes through it. A Safari content blocker has no such component.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Is a VPN-based blocker more private?</summary>
+            <div class="answer">
+              <p>It can block more broadly, across apps, but it necessarily sees your connections.
+              That is a different trade-off, not automatically a more private one. Read what the
+              provider logs.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does blocking trackers make me anonymous?</summary>
+            <div class="answer">
+              <p>No. A content blocker stops many tracking requests and cross-site scripts, but sites
+              still see your IP address, anything you accept or sign in to, and whatever they can
+              infer. It reduces profiling; it does not make you anonymous.</p>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <div class="article-foot">
+        <span>Written 25 November 2026 · AdFence</span>
+        <a href="../blog.html">← All posts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CTA ======================= -->
+  <section class="section section-tight" id="get">
+    <div class="container">
+      <div class="cta-band">
+        <h2>Ready when you are</h2>
+        <p>AdFence for iPhone, iPad and Mac. No account, no sign-up — enable the extension in Safari once and you're done.</p>
+        <a class="btn-store" href="https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" target="_blank" rel="noopener">
+
+          <svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v11m0 0 4-4m-4 4-4-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 16.5V19a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+
+          <span>Download on the App Store</span>
+
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">
+          <img class="brand-mark" src="../images/logo-mark.png" alt="" width="30" height="30">
+          AdFence
+        </a>
+        <p>An ad and tracker blocker for Safari on iPhone, iPad and Mac.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="../index.html#features">Features</a></li>
+          <li><a href="../how-to-use.html">How to use</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" target="_blank" rel="noopener">Download</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><button type="button" class="linklike" data-consent-reset>Cookie settings</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:support@mxcode.com">support@mxcode.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> AdFence. All rights reserved.</span>
+      <span>Made for Safari on iOS, iPadOS and macOS.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

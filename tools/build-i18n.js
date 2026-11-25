@@ -139,6 +139,14 @@ const HOWTO_SHOTS = [
    checkPages() throws if the counts disagree. */
 const POSTS = [
   {
+    slug: 'do-ad-blockers-see-what-you-browse',
+    url: 'blog/do-ad-blockers-see-what-you-browse.html',
+    title: 'Do ad blockers see what you browse?',
+    excerpt: 'Two tools are sold as “ad blockers”, and only one of them sits in your traffic. What ' +
+      'a Safari content blocker can access, what AdFence collects, and how to check any blocker.',
+    date: '2026-11-25'
+  },
+  {
     slug: 'how-to-block-adult-websites-on-iphone-safari',
     url: 'blog/how-to-block-adult-websites-on-iphone-safari.html',
     title: 'How to block adult websites on iPhone Safari',
