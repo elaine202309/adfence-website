@@ -38,6 +38,9 @@
   contact address.
 - [Blog](https://adfence.mxcode.com/blog.html): Notes on how Safari content
   blocking actually behaves.
+- [How to block app banners on iPhone Safari](https://adfence.mxcode.com/blog/how-to-block-app-banners-on-iphone-safari.html):
+  Smart App Banners and custom “open in app” strips are page elements; the App
+  Banners switch hides them without changing what a tap does.
 - [Do ad blockers see what you browse?](https://adfence.mxcode.com/blog/do-ad-blockers-see-what-you-browse.html):
   Content blockers supply rules Safari applies; VPN/DNS filters sit in the
   traffic. What the extension permission note means, what AdFence collects

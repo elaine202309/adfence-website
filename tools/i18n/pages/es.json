@@ -267,6 +267,10 @@
     "posts": [
       {
         "tag": "Lo último",
+        "date": "27 de noviembre de 2026",
+        "readTime": "5 min de lectura"
+      },
+      {
         "date": "25 de noviembre de 2026",
         "readTime": "5 min de lectura"
       },

@@ -1,0 +1,163 @@
+        <p>
+          AdFence 里有一个开关叫 <strong>App Banners</strong>。它的职责很窄，值得直说：隐藏网站压在
+          页面上的下载条和「在我们的 App 中打开」提示。它不决定你点东西之后打开哪个 App —— 那是 iOS
+          的事 —— 也不会把网站变成 App。它做的，是把横幅占用的空间还给页面。
+        </p>
+
+        <h2>有两种东西都叫 App 横幅</h2>
+        <ul>
+          <li>
+            <strong>苹果的 Smart App Banner。</strong> 网站加一行标记 —— 一个指向自己 App Store
+            页面的 <em>meta</em> 标签 —— 由 Safari 自己画出这条横栏。它出现在页面顶部，带一个「打开」
+            按钮。
+          </li>
+          <li>
+            <strong>网站自己画的横幅。</strong> 底部的固定条、整宽面板，或者几秒后弹出的「在 App 中
+            继续」方框。这是普通的页面标记和样式，只是做成 App 提示的样子。
+          </li>
+        </ul>
+        <p>
+          两者都是页面元素，所以内容拦截器能够触及它们。这也正是隐藏它们不会弄坏页面的原因：去掉那条
+          横栏，下面的文章和原来一模一样。
+        </p>
+
+        <div class="callout callout-info">
+          <p>
+            <strong>简单说：</strong>打开 AdFence，留在 <strong>General</strong> 标签页，在
+            <strong>Other Settings</strong> 里打开 <strong>App Banners</strong>，然后回到 Safari
+            刷新页面。如果某个网站自己画了面板，用该地址的
+            <strong>Custom Element Blocker</strong> 隐藏那个元素。
+          </p>
+        </div>
+
+        <h2>打开它</h2>
+        <ol>
+          <li>打开 AdFence，留在 <strong>General</strong> 标签页。</li>
+          <li>在 <strong>Other Settings</strong> 下打开 <strong>App Banners</strong>。</li>
+          <li>回到 Safari，刷新页面。</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="iPhone 上 AdFence 的 Other Settings 列表：Block Adult Sites、Hide Cookie Notices、Block Pop-ups、App Banners、Distractions、Hide Comments、Block Social Buttons 和 Custom Web Fonts，每项各有一个开关。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            App Banners 在 Other Settings 里，位于 Block Pop-ups 和 Distractions 之间。
+          </figcaption>
+        </figure>
+
+        <p>
+          它和其他开关并行工作：广告过滤、弹窗开关、Cookie 开关都照常干活。打开这一个不会改变它们。
+        </p>
+
+        <h2>它隐藏什么，不做什么</h2>
+        <p>
+          这个开关隐藏横幅。它不改变你点链接之后发生的事，也不会阻止你已经装好的 App 打开：
+        </p>
+        <ul>
+          <li>
+            <strong>会隐藏：</strong> 那条横栏本身 —— App Store 横栏、下载面板、盖在文章上的「在
+            App 中打开」方框。
+          </li>
+          <li>
+            <strong>仍会发生：</strong> 你点了一个网站设置成打开其 App 的普通链接。那是一个链接，
+            iOS 会照做。开关拿走的是提示，不是选择。
+          </li>
+          <li>
+            <strong>不受影响：</strong> 你主动去访问的 App Store 页面，以及别的 App 里的浏览器。
+            Safari 扩展在那里不运行。
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>横幅还在的时候</h2>
+        <p>
+          自己画面板的网站，改标记的速度可能比随 App 下发的规则还快。这种情况用按站点的工具更合适：
+          打开该地址的 <strong>Site Settings</strong>，选择 <strong>Custom Element Blocker</strong>，
+          添加那个元素。规则会收集在 <strong>Custom</strong> 标签页，只对那个网站生效。
+        </p>
+        <p>
+          另外两种情况值得先排除。问你是否同意 Cookie 的面板由 <strong>Hide Cookie Notices</strong>
+          负责，不是这个开关。浮动的聊天气泡或吸附的分享按钮属于 <strong>Distractions</strong>。如果
+          开关开了之后那个东西还在，先分清它到底是这三者中的哪一个。
+        </p>
+
+        <h2>网站为什么一直这么做</h2>
+        <p>
+          App 安装本身就是一门生意。同时有网页版和 App 的网站，有经济上的理由把人推进 App 里 ——
+          那里的会话更长，商店列表又能多一次下载。横幅加进去成本很低、也容易衡量，所以它一直留着。
+          这个开关存在的理由，是页面并不是讲这件事的地方。
+        </p>
+
+        <h2>横幅还在的话</h2>
+        <p>
+          按顺序检查 —— 前两项能解决大多数情况：
+        </p>
+        <ol>
+          <li>
+            <strong>Safari 里的扩展开着。</strong> 30 秒检查写在这
+            <a href="why-safari-ad-blocker-not-working.html">篇文章里</a>。
+          </li>
+          <li>
+            <strong>App Banners 开着。</strong> 去 <strong>Other Settings</strong> 看一眼；重装可能让
+            它变成关闭。
+          </li>
+          <li>
+            <strong>总开关开着。</strong> <strong>General</strong> 标签页顶部的
+            <strong>Blocking</strong> 必须打开，否则所有扩展加载的都是空规则列表。
+          </li>
+          <li>
+            <strong>它不是另一种面板。</strong> Cookie 同意、聊天小组件、弹窗窗口各有自己的开关。
+          </li>
+          <li>
+            <strong>网站没有被暂停。</strong> <strong>Custom</strong> 标签页列出暂停中的网站。
+          </li>
+        </ol>
+
+        <h2>常见问题</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>App Banners 开关会阻止 App 打开吗？</summary>
+            <div class="answer">
+              <p>不会。它隐藏横幅。如果你主动点页面里的「在 App 中打开」按钮，App 照样会打开 ——
+              那是网站的链接和 iOS 在起作用，不是横幅。开关拿走的是提示，不是选择。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>还有一个「在 App 中打开」面板出现，为什么？</summary>
+            <div class="answer">
+              <p>网站自己画的插页也是普通页面元素。在 <strong>Site Settings</strong> 里用
+              <strong>Custom Element Blocker</strong> 添加那个元素，它就会在那个地址上保持隐藏。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Mac 上也会出现 App 横幅吗？</summary>
+            <div class="answer">
+              <p>Smart App Banner 是 iPhone 和 iPad 的功能，所以在 Mac 上很少见。开关在所有平台都
+              有效，但它隐藏的东西大多出现在移动版 Safari 上。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>App Banners 和 Distractions、Block Pop-ups 是同一个开关吗？</summary>
+            <div class="answer">
+              <p>不是。弹窗是窗口，Distractions 隐藏浮动小组件和控件，App Banners 隐藏下载横栏。
+              它们都是 General 标签页上各自独立的开关。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>隐藏横幅会让网站出问题吗？</summary>
+            <div class="answer">
+              <p>不会。横幅盖在页面上；隐藏它就把空间还回来，其他一切照常工作。如果网站某个功能真的
+              必须用 App，网页本身会告诉你。</p>
+            </div>
+          </details>
+        </div>
+

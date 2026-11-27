@@ -1,0 +1,183 @@
+        <p>
+          AdFence a un interrupteur appelé <strong>App Banners</strong>. Son rôle est étroit et mérite
+          d’être dit clairement : il masque les bandeaux de téléchargement et les messages « ouvrir dans
+          notre app » que les sites posent sur leurs pages. Il ne décide pas quelle app s’ouvre quand
+          vous touchez quelque chose — c’est iOS — et il ne transforme pas un site en app. Il rend à la
+          page l’espace que le bandeau occupait.
+        </p>
+
+        <h2>Deux choses s’appellent un bandeau d’app</h2>
+        <ul>
+          <li>
+            <strong>Le Smart App Banner d’Apple.</strong> Le site ajoute une ligne de balisage — une
+            balise <em>meta</em> nommant sa fiche App Store — et Safari dessine lui-même la barre. Elle
+            apparaît en haut de la page avec un bouton Ouvrir.
+          </li>
+          <li>
+            <strong>Un bandeau dessiné par le site.</strong> Une bande fixe en bas, un panneau pleine
+            largeur, ou une boîte « continuer dans l’app » qui apparaît au bout de quelques secondes.
+            C’est du balisage et du style ordinaires, arrangés pour ressembler à une invite d’app.
+          </li>
+        </ul>
+        <p>
+          Les deux sont des éléments de page, c’est pourquoi un bloqueur de contenu peut les atteindre.
+          C’est aussi pourquoi les masquer ne casse rien : retirez la bande et l’article en dessous est
+          exactement comme avant.
+        </p>
+
+        <div class="callout callout-info">
+          <p>
+            <strong>En bref :</strong> ouvrez AdFence, restez sur <strong>General</strong> et, sous
+            <strong>Other Settings</strong>, activez <strong>App Banners</strong>. Rechargez la page dans
+            Safari. Si un site dessine son propre panneau, masquez cet élément avec
+            <strong>Custom Element Blocker</strong> pour cette adresse.
+          </p>
+        </div>
+
+        <h2>L’activer</h2>
+        <ol>
+          <li>Ouvrez AdFence et restez sur l’onglet <strong>General</strong>.</li>
+          <li>Sous <strong>Other Settings</strong>, activez <strong>App Banners</strong>.</li>
+          <li>Revenez dans Safari et rechargez la page.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="La liste Other Settings d’AdFence sur iPhone : Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons et Custom Web Fonts, chacune avec son interrupteur."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            App Banners se trouve entre Block Pop-ups et Distractions dans Other Settings.
+          </figcaption>
+        </figure>
+
+        <p>
+          Il coexiste avec les autres : les filtres publicitaires, l’interrupteur des fenêtres
+          surgissantes et celui des cookies continuent leur travail. Activer celui-ci ne les change pas.
+        </p>
+
+        <h2>Ce qu’il masque, et ce qu’il ne fait pas</h2>
+        <p>
+          L’interrupteur masque le bandeau. Il ne change pas ce qui se passe quand vous touchez un lien,
+          et il n’empêche pas une app déjà installée de s’ouvrir :
+        </p>
+        <ul>
+          <li>
+            <strong>Masqué :</strong> la bande elle-même — la barre App Store, le panneau de
+            téléchargement, la boîte « ouvrir dans l’app » posée sur l’article.
+          </li>
+          <li>
+            <strong>Se produit encore :</strong> toucher un lien normal que le site a configuré pour
+            ouvrir son app. C’est un lien, et iOS le suit. L’interrupteur retire l’invite, pas le choix.
+          </li>
+          <li>
+            <strong>Non concerné :</strong> la page App Store si vous choisissez de la visiter, et le
+            navigateur intégré à une autre app. Les extensions Safari n’y tournent pas.
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>Quand le bandeau survit</h2>
+        <p>
+          Un site qui construit son propre panneau peut modifier son balisage plus vite qu’une liste de
+          règles livrée avec l’app. Pour ceux-là, l’outil par site est le bon : ouvrez
+          <strong>Site Settings</strong> pour l’adresse, choisissez
+          <strong>Custom Element Blocker</strong> et ajoutez l’élément. La règle se rassemble dans
+          l’onglet <strong>Custom</strong> et ne s’applique qu’à ce site.
+        </p>
+        <p>
+          Deux autres cas méritent d’être écartés d’abord. Un panneau qui demande votre accord sur les
+          cookies relève de <strong>Hide Cookie Notices</strong>, pas de cet interrupteur. Une bulle de
+          chat flottante ou un widget de partage collant relève de <strong>Distractions</strong>. Si ce
+          que vous voulez faire disparaître revient après l’activation, vérifiez duquel des trois il
+          s’agit.
+        </p>
+
+        <h2>Pourquoi les sites persistent</h2>
+        <p>
+          Les installations d’app sont un business en soi. Un site qui a une version web et une app a
+          une raison financière de pousser vers l’app, où la session dure plus longtemps et où la fiche
+          de la boutique gagne un téléchargement. Le bandeau coûte peu à ajouter et se mesure
+          facilement, donc il reste. L’interrupteur existe parce que la page n’est pas le lieu de cet
+          argument.
+        </p>
+
+        <h2>Si des bandeaux apparaissent encore</h2>
+        <p>
+          Vérifiez dans cet ordre — les deux premiers règlent la plupart des cas :
+        </p>
+        <ol>
+          <li>
+            <strong>L’extension est active dans Safari.</strong> La vérification en 30 secondes est
+            <a href="why-safari-ad-blocker-not-working.html">dans cet article</a>.
+          </li>
+          <li>
+            <strong>App Banners est actif.</strong> Regardez dans <strong>Other Settings</strong> ; une
+            réinstallation peut le laisser désactivé.
+          </li>
+          <li>
+            <strong>L’interrupteur principal est actif.</strong> <strong>Blocking</strong> en haut de
+            l’onglet <strong>General</strong> doit l’être, sinon chaque extension charge une liste de
+            règles vide.
+          </li>
+          <li>
+            <strong>Ce n’est pas un autre panneau.</strong> Le consentement aux cookies, les widgets de
+            chat et les fenêtres surgissantes ont leurs propres interrupteurs.
+          </li>
+          <li>
+            <strong>Le site n’est pas en pause.</strong> L’onglet <strong>Custom</strong> liste les
+            sites en pause.
+          </li>
+        </ol>
+
+        <h2>Questions fréquentes</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>L’interrupteur App Banners empêche-t-il l’app de s’ouvrir ?</summary>
+            <div class="answer">
+              <p>Non. Il masque le bandeau. Si vous touchez volontairement un bouton « ouvrir dans
+              l’app » dans la page, l’app s’ouvre quand même : c’est le lien du site et iOS qui
+              agissent, pas le bandeau. L’interrupteur retire l’invite, pas le choix.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Un panneau « ouvrir dans l’app » apparaît encore. Pourquoi ?</summary>
+            <div class="answer">
+              <p>Les interstitiels dessinés par le site sont des éléments de page comme les autres.
+              Ajoutez cet élément avec <strong>Custom Element Blocker</strong> dans
+              <strong>Site Settings</strong>, et il restera masqué pour cette adresse.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Les bandeaux d’app apparaissent-ils aussi sur Mac ?</summary>
+            <div class="answer">
+              <p>Les Smart App Banners sont une fonctionnalité iPhone et iPad, donc rares sur Mac.
+              L’interrupteur s’applique partout, mais l’essentiel de ce qu’il masque apparaît dans
+              Safari sur mobile.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>App Banners, est-ce le même interrupteur que Distractions ou Block Pop-ups ?</summary>
+            <div class="answer">
+              <p>Non. Les fenêtres surgissantes sont des fenêtres, Distractions masque les widgets et
+              contrôles flottants, et App Banners masque les bandeaux de téléchargement. Chacun est un
+              interrupteur séparé dans l’onglet General.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Masquer le bandeau peut-il casser le site ?</summary>
+            <div class="answer">
+              <p>Non. Le bandeau est posé sur la page ; le masquer rend l’espace et laisse tout le
+              reste fonctionner. Si un site a réellement besoin de son app pour une fonction, la page
+              web le dit elle-même.</p>
+            </div>
+          </details>
+        </div>
+

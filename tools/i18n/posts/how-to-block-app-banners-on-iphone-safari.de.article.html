@@ -1,0 +1,185 @@
+        <p>
+          AdFence hat einen Schalter namens <strong>App Banners</strong>. Seine Aufgabe ist eng und
+          sollte klar benannt werden: Er blendet die Download-Streifen und „In unserer App öffnen“-
+          Hinweise aus, die Websites über ihre Seiten legen. Er entscheidet nicht, welche App sich
+          öffnet, wenn Sie etwas antippen — das macht iOS —, und er verwandelt keine Website in eine
+          App. Er gibt der Seite den Platz zurück, den der Banner belegt hat.
+        </p>
+
+        <h2>Zwei Dinge heißen App-Banner</h2>
+        <ul>
+          <li>
+            <strong>Apples Smart App Banner.</strong> Die Website fügt eine kleine Zeile Markup hinzu —
+            ein <em>meta</em>-Tag mit ihrem App-Store-Eintrag — und Safari zeichnet die Leiste selbst.
+            Sie erscheint oben auf der Seite mit einer Öffnen-Schaltfläche.
+          </li>
+          <li>
+            <strong>Ein vom Betreiber gezeichneter Banner.</strong> Ein fester Streifen unten, ein
+            Panel in voller Breite oder eine „In der App fortfahren“-Box, die nach ein paar Sekunden
+            erscheint. Das ist gewöhnliches Markup und CSS, hergerichtet wie eine App-Aufforderung.
+          </li>
+        </ul>
+        <p>
+          Beides sind Seitenelemente, deshalb kommt ein Content-Blocker an sie heran. Und deshalb bricht
+          das Ausblenden auch nichts: Nimmt man den Streifen weg, ist der Artikel darunter genau wie
+          vorher.
+        </p>
+
+        <div class="callout callout-info">
+          <p>
+            <strong>Kurz gesagt:</strong> Öffnen Sie AdFence, bleiben Sie im Tab
+            <strong>General</strong> und schalten Sie unter <strong>Other Settings</strong>
+            <strong>App Banners</strong> ein. Laden Sie die Seite in Safari neu. Zeichnet eine Website
+            ihr eigenes Panel, blenden Sie dieses Element mit <strong>Custom Element Blocker</strong>
+            für diese Adresse aus.
+          </p>
+        </div>
+
+        <h2>Einschalten</h2>
+        <ol>
+          <li>Öffnen Sie AdFence und bleiben Sie im Tab <strong>General</strong>.</li>
+          <li>Schalten Sie unter <strong>Other Settings</strong> <strong>App Banners</strong> ein.</li>
+          <li>Kehren Sie zu Safari zurück und laden Sie die Seite neu.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="Die Liste Other Settings in AdFence auf dem iPhone: Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons und Custom Web Fonts, jeweils mit eigenem Schalter."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            App Banners steht in den Other Settings zwischen Block Pop-ups und Distractions.
+          </figcaption>
+        </figure>
+
+        <p>
+          Er arbeitet neben den anderen: Werbefilter, Pop-up-Schalter und Cookie-Schalter machen ihre
+          Arbeit weiter. Diesen einzuschalten ändert sie nicht.
+        </p>
+
+        <h2>Was er ausblendet — und was er nicht tut</h2>
+        <p>
+          Der Schalter blendet den Banner aus. Er ändert nicht, was beim Antippen eines Links passiert,
+          und er hält keine bereits installierte App davon ab, sich zu öffnen:
+        </p>
+        <ul>
+          <li>
+            <strong>Ausgeblendet:</strong> der Streifen selbst — die App-Store-Leiste, das
+            Download-Panel, die „In der App öffnen“-Box über dem Artikel.
+          </li>
+          <li>
+            <strong>Passiert weiterhin:</strong> ein normaler Link, den die Website so eingerichtet hat,
+            dass er ihre App öffnet. Das ist ein Link, und iOS folgt ihm. Der Schalter nimmt die
+            Aufforderung, nicht die Wahl.
+          </li>
+          <li>
+            <strong>Nicht betroffen:</strong> die App-Store-Seite, wenn Sie sie selbst aufrufen, und der
+            Browser in einer anderen App. Dort laufen keine Safari-Erweiterungen.
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>Wenn der Banner bleibt</h2>
+        <p>
+          Eine Website mit eigenem Panel kann ihr Markup schneller ändern als eine mit der App
+          ausgelieferte Regelliste. Dafür ist das Werkzeug pro Seite richtig: Öffnen Sie die
+          <strong>Site Settings</strong> für die Adresse, wählen Sie
+          <strong>Custom Element Blocker</strong> und fügen Sie das Element hinzu. Die Regel sammelt
+          sich im Tab <strong>Custom</strong> und gilt nur für diese Seite.
+        </p>
+        <p>
+          Zwei andere Fälle sollten zuerst ausgeschlossen werden. Ein Panel, das nach Cookies fragt,
+          gehört zu <strong>Hide Cookie Notices</strong>, nicht hierher. Eine schwebende Chatblase oder
+          ein klebendes Teilen-Widget gehört zu <strong>Distractions</strong>. Wenn das, was
+          verschwinden soll, trotz eingeschaltetem Schalter zurückkommt, prüfen Sie, welches der drei es
+          wirklich ist.
+        </p>
+
+        <h2>Warum Websites es weiter tun</h2>
+        <p>
+          App-Installationen sind ein eigenes Geschäft. Eine Website mit Webversion und App hat einen
+          finanziellen Grund, Menschen in die App zu drängen, wo die Sitzung länger dauert und der
+          Store-Eintrag einen Download mehr bekommt. Der Banner ist billig hinzuzufügen und leicht zu
+          messen, also bleibt er. Den Schalter gibt es, weil die Seite nicht der Ort für dieses Argument
+          ist.
+        </p>
+
+        <h2>Wenn trotzdem Banner erscheinen</h2>
+        <p>
+          Prüfen Sie der Reihe nach — die ersten beiden lösen die meisten Fälle:
+        </p>
+        <ol>
+          <li>
+            <strong>Die Erweiterung ist in Safari eingeschaltet.</strong> Die Prüfung in 30 Sekunden
+            steht <a href="why-safari-ad-blocker-not-working.html">in diesem Beitrag</a>.
+          </li>
+          <li>
+            <strong>App Banners ist an.</strong> Sehen Sie in den <strong>Other Settings</strong> nach;
+            eine Neuinstallation kann ihn ausschalten.
+          </li>
+          <li>
+            <strong>Der Hauptschalter ist an.</strong> <strong>Blocking</strong> oben im Tab
+            <strong>General</strong> muss eingeschaltet sein, sonst lädt jede Erweiterung eine leere
+            Regelliste.
+          </li>
+          <li>
+            <strong>Es ist ein anderes Panel.</strong> Cookie-Einwilligung, Chat-Widgets und Pop-ups
+            haben eigene Schalter.
+          </li>
+          <li>
+            <strong>Die Seite ist nicht pausiert.</strong> Der Tab <strong>Custom</strong> listet
+            pausierte Seiten.
+          </li>
+        </ol>
+
+        <h2>Häufig gestellte Fragen</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Verhindert App Banners, dass sich die App öffnet?</summary>
+            <div class="answer">
+              <p>Nein. Er blendet den Banner aus. Tippen Sie bewusst auf eine „In der App öffnen“-
+              Schaltfläche in der Seite, öffnet sich die App trotzdem — das sind der Link der Website
+              und iOS, nicht der Banner. Der Schalter nimmt die Aufforderung, nicht die Wahl.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Ein „In der App öffnen“-Panel erscheint trotzdem. Warum?</summary>
+            <div class="answer">
+              <p>Vom Betreiber gezeichnete Zwischenseiten sind Seitenelemente wie jedes andere. Fügen
+              Sie dieses Element mit <strong>Custom Element Blocker</strong> in den
+              <strong>Site Settings</strong> hinzu, dann bleibt es für diese Adresse ausgeblendet.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Erscheinen App-Banner auch auf dem Mac?</summary>
+            <div class="answer">
+              <p>Smart App Banners sind eine iPhone- und iPad-Funktion, auf dem Mac also selten. Der
+              Schalter gilt überall, aber das meiste, was er ausblendet, erscheint in Safari auf dem
+              iPhone und iPad.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Ist App Banners derselbe Schalter wie Distractions oder Block Pop-ups?</summary>
+            <div class="answer">
+              <p>Nein. Pop-ups sind Fenster, Distractions blendet schwebende Widgets und Steuerelemente
+              aus, und App Banners blendet Download-Streifen aus. Jeder ist ein eigener Schalter im Tab
+              General.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Bricht das Ausblenden die Website?</summary>
+            <div class="answer">
+              <p>Nein. Der Banner liegt über der Seite; ihn auszublenden gibt den Platz zurück und
+              lässt alles andere weiterlaufen. Wenn eine Website ihre App wirklich für eine Funktion
+              braucht, sagt die Webseite das selbst.</p>
+            </div>
+          </details>
+        </div>
+

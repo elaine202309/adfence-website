@@ -1,0 +1,179 @@
+        <p>
+          AdFence には <strong>App Banners</strong> というスイッチがあります。役割は狭く、はっきり
+          言う価値があります。サイトがページの上に重ねるダウンロード帯と「アプリで開く」の案内を
+          隠します。何かをタップしたときにどのアプリが開くかを決めるのは iOS であり、このスイッチの
+          仕事ではありません。サイトをアプリに変えることもしません。バナーが使っていた空間を
+          ページに返すだけです。
+        </p>
+
+        <h2>アプリバナーと呼ばれるものは 2 種類</h2>
+        <ul>
+          <li>
+            <strong>Apple の Smart App Banner。</strong> サイトが小さなマークアップ —— 自分の
+            App Store ページを指す <em>meta</em> タグ —— を 1 行加え、Safari が帯を描きます。ページ
+            上部に「開く」ボタン付きで表示されます。
+          </li>
+          <li>
+            <strong>サイトが自分で描くバナー。</strong> 下部の固定帯、全幅パネル、数秒後に出る
+            「アプリで続ける」ボックスなどです。普通のマークアップとスタイルを、アプリの案内に
+            見えるように整えたものです。
+          </li>
+        </ul>
+        <p>
+          どちらもページの要素なので、コンテンツブロッカーが届きます。だから隠しても壊れません。
+          帯を消しても、下の記事はまったくそのままです。
+        </p>
+
+        <div class="callout callout-info">
+          <p>
+            <strong>結論から言うと：</strong>AdFence を開き、<strong>General</strong> タブで
+            <strong>Other Settings</strong> の <strong>App Banners</strong> をオンにし、Safari で
+            ページを再読み込みします。サイトが独自のパネルを描いている場合は、そのアドレスで
+            <strong>Custom Element Blocker</strong> を使ってその要素を隠してください。
+          </p>
+        </div>
+
+        <h2>オンにする</h2>
+        <ol>
+          <li>AdFence を開き、<strong>General</strong> タブのままでいます。</li>
+          <li><strong>Other Settings</strong> で <strong>App Banners</strong> をオンにします。</li>
+          <li>Safari に戻ってページを再読み込みします。</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="iPhone の AdFence の Other Settings 一覧：Block Adult Sites、Hide Cookie Notices、Block Pop-ups、App Banners、Distractions、Hide Comments、Block Social Buttons、Custom Web Fonts が、それぞれ独立したスイッチで並んでいる。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            App Banners は Other Settings の Block Pop-ups と Distractions の間にあります。
+          </figcaption>
+        </figure>
+
+        <p>
+          ほかのスイッチと並行して働きます。広告フィルター、ポップアップのスイッチ、Cookie の
+          スイッチはそのまま機能します。これをオンにしても、それらは変わりません。
+        </p>
+
+        <h2>何を隠し、何をしないか</h2>
+        <p>
+          このスイッチはバナーを隠します。リンクをタップしたときの挙動は変えず、すでに入っている
+          アプリが開くのを止めることもありません。
+        </p>
+        <ul>
+          <li>
+            <strong>隠れるもの：</strong> 帯そのもの —— App Store の帯、ダウンロードパネル、記事に
+            かぶさる「アプリで開く」ボックス。
+          </li>
+          <li>
+            <strong>そのまま起きること：</strong> サイトがアプリを開くように設定した普通のリンクを
+            タップする。それはリンクであり、iOS がそれに従います。スイッチが取り除くのは案内で
+            あって、選択ではありません。
+          </li>
+          <li>
+            <strong>影響しないもの：</strong> 自分で開いた App Store のページ、そして別のアプリの
+            内蔵ブラウザ。Safari の機能拡張はそこでは動きません。
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>バナーが残る場合</h2>
+        <p>
+          独自パネルを作るサイトは、アプリに同梱されたルールより速くマークアップを変えられます。
+          そういう場合はサイト単位の道具が適しています。そのアドレスの
+          <strong>Site Settings</strong> を開き、<strong>Custom Element Blocker</strong> を選んで
+          その要素を追加してください。ルールは <strong>Custom</strong> タブにまとまり、そのサイト
+          だけに適用されます。
+        </p>
+        <p>
+          先に除外したいケースが 2 つあります。Cookie や同意について尋ねるパネルは
+          <strong>Hide Cookie Notices</strong> の担当で、このスイッチではありません。浮いている
+          チャットの吹き出しや固定された共有ウィジェットは <strong>Distractions</strong> です。
+          オンにしても消えないものがあれば、3 つのどれなのかを確かめてください。
+        </p>
+
+        <h2>サイトがやめない理由</h2>
+        <p>
+          App のインストールはそれ自体がビジネスです。Web 版とアプリの両方を持つサイトには、
+          利用者をアプリへ押しやる金銭的な理由があります。セッションが長く続き、ストアの一覧が
+          ダウンロードをもう 1 件得るからです。バナーは追加が安く、効果も測りやすいので残ります。
+          このスイッチがあるのは、ページがその主張をする場所ではないからです。
+        </p>
+
+        <h2>それでもバナーが出る場合</h2>
+        <p>
+          次の順に確認してください —— 最初の 2 つでほとんどのケースは解決します。
+        </p>
+        <ol>
+          <li>
+            <strong>Safari の拡張機能がオン。</strong> 30 秒でできる確認は
+            <a href="why-safari-ad-blocker-not-working.html">こちらの記事</a>にあります。
+          </li>
+          <li>
+            <strong>App Banners がオン。</strong> <strong>Other Settings</strong> を見てください。
+            再インストールでオフになっていることがあります。
+          </li>
+          <li>
+            <strong>総合スイッチがオン。</strong> <strong>General</strong> タブ上部の
+            <strong>Blocking</strong> がオンでないと、どの拡張機能も空のルールリストを読み込み
+            ます。
+          </li>
+          <li>
+            <strong>別のパネルではない。</strong> Cookie の同意、チャットウィジェット、ポップアップ
+            ウィンドウにはそれぞれ専用のスイッチがあります。
+          </li>
+          <li>
+            <strong>サイトが一時停止されていない。</strong> <strong>Custom</strong> タブに一時停止
+            中のサイトが並びます。
+          </li>
+        </ol>
+
+        <h2>よくある質問</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>App Banners をオンにするとアプリが開かなくなりますか？</summary>
+            <div class="answer">
+              <p>いいえ。バナーを隠すだけです。ページ内の「アプリで開く」ボタンを自分でタップすれば、
+              アプリは開きます。それはサイトのリンクと iOS の動作であり、バナーではありません。
+              スイッチが取り除くのは案内で、選択ではありません。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>「アプリで開く」パネルがまだ出ます。なぜですか？</summary>
+            <div class="answer">
+              <p>サイトが描く独自のパネルも、ほかと同じページ要素です。<strong>Site Settings</strong>
+              の <strong>Custom Element Blocker</strong> でその要素を追加すれば、そのアドレスでは
+              隠されたままになります。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Mac でもアプリバナーは出ますか？</summary>
+            <div class="answer">
+              <p>Smart App Banner は iPhone と iPad の機能なので、Mac ではほとんど見ません。
+              スイッチはどこでも有効ですが、隠すものの大半はモバイルの Safari に現れます。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>App Banners は Distractions や Block Pop-ups と同じスイッチですか？</summary>
+            <div class="answer">
+              <p>いいえ。ポップアップはウィンドウ、Distractions は浮遊するウィジェットと操作要素、
+              App Banners はダウンロード帯を隠します。それぞれ General タブの別々のスイッチです。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>バナーを隠すとサイトが壊れますか？</summary>
+            <div class="answer">
+              <p>いいえ。バナーはページの上に載っているだけです。隠せばその空間が戻り、ほかは
+              そのまま動きます。サイトが本当にアプリを必要とする機能を持っているなら、Web ページ
+              自身がそう伝えてくれます。</p>
+            </div>
+          </details>
+        </div>
+

@@ -1,0 +1,180 @@
+
+
+        <p>
+          AdFence has a switch called <strong>App Banners</strong>. Its job is narrow and worth
+          stating plainly: it hides the download and “open in our app” strips that sites put over
+          their pages. It does not decide which app opens when you tap something — that is iOS — and it
+          does not turn a website into an app. What it does is give the page back the space the banner
+          was using.
+        </p>
+
+        <h2>Two things get called an app banner</h2>
+        <ul>
+          <li>
+            <strong>Apple’s Smart App Banner.</strong> The site adds a small line of markup — a
+            <em>meta</em> tag naming its App Store listing — and Safari draws the bar itself. It
+            appears at the top of the page with an Open button.
+          </li>
+          <li>
+            <strong>A custom banner drawn by the site.</strong> A fixed strip at the bottom, a
+            full-width panel, or a “continue in the app” box that appears after a few seconds. This is
+            ordinary page markup and styling, made to look like an app prompt.
+          </li>
+        </ul>
+        <p>
+          Both are page elements, which is why a content blocker can reach them. They are also why
+          hiding them does not break anything: remove the strip and the article underneath is exactly
+          as it was.
+        </p>
+
+        <div class="callout callout-info">
+          <p>
+            <strong>The short version:</strong> open AdFence, stay on <strong>General</strong>, and
+            under <strong>Other Settings</strong> switch on <strong>App Banners</strong>. Reload the
+            page in Safari. If one site draws its own panel, hide that element with
+            <strong>Custom Element Blocker</strong> for that address.
+          </p>
+        </div>
+
+        <h2>Turning it on</h2>
+        <ol>
+          <li>Open AdFence and stay on the <strong>General</strong> tab.</li>
+          <li>Under <strong>Other Settings</strong>, switch on <strong>App Banners</strong>.</li>
+          <li>Return to Safari and reload the page.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="AdFence's Other Settings list on iPhone: Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons and Custom Web Fonts, each with its own switch."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            App Banners sits between Block Pop-ups and Distractions in Other Settings.
+          </figcaption>
+        </figure>
+
+        <p>
+          It works alongside the rest: the ad filters, the pop-up switch and the cookie switch keep
+          doing their jobs. Turning this one on does not change them.
+        </p>
+
+        <h2>What it hides, and what it doesn’t do</h2>
+        <p>
+          The switch hides the banner. It does not change what happens when you tap a link, and it does
+          not stop an app you already have from opening:
+        </p>
+        <ul>
+          <li>
+            <strong>Hidden:</strong> the strip itself — the App Store bar, the download panel, the
+            “open in app” box that sits over the article.
+          </li>
+          <li>
+            <strong>Still happens:</strong> tapping a normal link that the site has set up to open its
+            app. That is a link, and iOS follows it. The switch removes the prompt, not the choice.
+          </li>
+          <li>
+            <strong>Not affected:</strong> the App Store page if you choose to visit it, and the
+            browser inside another app. Safari extensions do not run there.
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>When the banner survives</h2>
+        <p>
+          A site that builds its own panel can update its markup faster than a shipped list of rules.
+          For those, the per-site tool is the right one: open <strong>Site Settings</strong> for the
+          address, choose <strong>Custom Element Blocker</strong>, and add the element. The rule
+          collects on the <strong>Custom</strong> tab and applies only to that site.
+        </p>
+        <p>
+          Two other cases are worth ruling out first. A panel that asks about cookies or consent is
+          covered by <strong>Hide Cookie Notices</strong>, not this switch. A floating chat bubble or
+          a sticky share widget is <strong>Distractions</strong>. If the thing you want gone keeps
+          coming back after the switch is on, check which of the three it actually is.
+        </p>
+
+        <h2>Why sites keep doing it</h2>
+        <p>
+          App installs are a business on their own. A site with a web version and an app has a
+          financial reason to push people into the app, where the session lasts longer and the store
+          listing gets another download. The banner is cheap to add and easy to measure, so it stays.
+          The switch exists because the page is not the place for that argument.
+        </p>
+
+        <h2>If banners still appear</h2>
+        <p>
+          Check these in order — the first two solve most cases:
+        </p>
+        <ol>
+          <li>
+            <strong>The extension is on in Safari.</strong> The 30-second check is
+            <a href="why-safari-ad-blocker-not-working.html">in this post</a>.
+          </li>
+          <li>
+            <strong>App Banners is on.</strong> Look in <strong>Other Settings</strong>; a reinstall
+            can leave it off.
+          </li>
+          <li>
+            <strong>The master switch is on.</strong> <strong>Blocking</strong> at the top of the
+            <strong>General</strong> tab has to be on, or every extension loads an empty rule list.
+          </li>
+          <li>
+            <strong>It is not a different panel.</strong> Cookie consent, chat widgets and pop-up
+            windows have their own switches.
+          </li>
+          <li>
+            <strong>The site is not paused.</strong> The <strong>Custom</strong> tab lists paused
+            sites.
+          </li>
+        </ol>
+
+        <h2>Frequently asked questions</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Does the App Banners switch stop the app from opening?</summary>
+            <div class="answer">
+              <p>No. It hides the banner. If you deliberately tap an in-page “open in app” button, the
+              app still opens — that is the site’s link and iOS handling it, not the banner. The switch
+              removes the prompt, not the choice.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>One “open in app” panel still appears. Why?</summary>
+            <div class="answer">
+              <p>Custom interstitials drawn by the site are page elements like any other. Add that
+              element with <strong>Custom Element Blocker</strong> in <strong>Site Settings</strong>,
+              and it stays hidden for that address.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Do app banners appear on the Mac too?</summary>
+            <div class="answer">
+              <p>Smart App Banners are an iPhone and iPad feature, so they are rare on the Mac. The
+              switch applies everywhere, but most of what it hides shows up on mobile Safari.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Is App Banners the same switch as Distractions or Block Pop-ups?</summary>
+            <div class="answer">
+              <p>No. Pop-ups are windows, Distractions hides floating widgets and controls, and App
+              Banners hides download strips. Each is a separate switch on the General tab.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Will hiding the banner break the site?</summary>
+            <div class="answer">
+              <p>No. The banner sits over the page; hiding it returns the space and keeps everything
+              else working. If a site genuinely needs its app for some feature, the web page itself
+              says so.</p>
+            </div>
+          </details>
+        </div>
+
+      

@@ -139,6 +139,14 @@ const HOWTO_SHOTS = [
    checkPages() throws if the counts disagree. */
 const POSTS = [
   {
+    slug: 'how-to-block-app-banners-on-iphone-safari',
+    url: 'blog/how-to-block-app-banners-on-iphone-safari.html',
+    title: 'How to block app banners on iPhone Safari',
+    excerpt: '“Open in the app” bars and download strips come from two different places. The App ' +
+      'Banners switch hides the page’s own, and here is what it cannot stop.',
+    date: '2026-11-27'
+  },
+  {
     slug: 'do-ad-blockers-see-what-you-browse',
     url: 'blog/do-ad-blockers-see-what-you-browse.html',
     title: 'Do ad blockers see what you browse?',

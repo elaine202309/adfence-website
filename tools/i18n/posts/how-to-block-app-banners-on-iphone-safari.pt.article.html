@@ -1,0 +1,181 @@
+        <p>
+          O AdFence tem um interruptor chamado <strong>App Banners</strong>. A tarefa é estreita e vale
+          a pena dizê-la com clareza: esconde as faixas de descarregamento e os avisos «abrir na nossa
+          app» que os sites colocam por cima das páginas. Não decide que app abre quando toca em algo
+          — isso é o iOS — e não transforma um site numa app. Devolve à página o espaço que o banner
+          ocupava.
+        </p>
+
+        <h2>Duas coisas chamam-se banner de app</h2>
+        <ul>
+          <li>
+            <strong>O Smart App Banner da Apple.</strong> O site acrescenta uma pequena linha de
+            marcação — uma etiqueta <em>meta</em> com a sua ficha na App Store — e o Safari desenha a
+            barra. Aparece no topo da página com um botão Abrir.
+          </li>
+          <li>
+            <strong>Um banner desenhado pelo site.</strong> Uma faixa fixa no fundo, um painel a toda
+            a largura, ou uma caixa «continuar na app» que aparece ao fim de alguns segundos. É
+            marcação e estilo comuns, arrumados para parecer um convite da app.
+          </li>
+        </ul>
+        <p>
+          Ambos são elementos de página, e é por isso que um bloqueador de conteúdos lhes chega. É
+          também por isso que os esconder não estraga nada: retire a faixa e o artigo por baixo fica
+          exatamente como estava.
+        </p>
+
+        <div class="callout callout-info">
+          <p>
+            <strong>Em resumo:</strong> abra o AdFence, fique no separador <strong>General</strong> e,
+            em <strong>Other Settings</strong>, ative <strong>App Banners</strong>. Recarregue a página
+            no Safari. Se um site desenhar o próprio painel, esconda esse elemento com
+            <strong>Custom Element Blocker</strong> para esse endereço.
+          </p>
+        </div>
+
+        <h2>Ativá-lo</h2>
+        <ol>
+          <li>Abra o AdFence e fique no separador <strong>General</strong>.</li>
+          <li>Em <strong>Other Settings</strong>, ative <strong>App Banners</strong>.</li>
+          <li>Volte ao Safari e recarregue a página.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="A lista Other Settings do AdFence no iPhone: Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons e Custom Web Fonts, cada uma com o seu interruptor."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            O App Banners fica entre Block Pop-ups e Distractions, em Other Settings.
+          </figcaption>
+        </figure>
+
+        <p>
+          Convive com os outros: os filtros de anúncios, o interruptor dos pop-ups e o dos cookies
+          continuam a fazer o seu trabalho. Ativar este não os altera.
+        </p>
+
+        <h2>O que esconde e o que não faz</h2>
+        <p>
+          O interruptor esconde o banner. Não muda o que acontece quando toca num link e não impede uma
+          app já instalada de abrir:
+        </p>
+        <ul>
+          <li>
+            <strong>Escondido:</strong> a faixa em si — a barra da App Store, o painel de
+            descarregamento, a caixa «abrir na app» por cima do artigo.
+          </li>
+          <li>
+            <strong>Acontece na mesma:</strong> tocar num link normal que o site configurou para abrir
+            a sua app. É um link, e o iOS segue-o. O interruptor retira o convite, não a escolha.
+          </li>
+          <li>
+            <strong>Não afetado:</strong> a página da App Store se escolher visitá-la, e o navegador
+            dentro de outra app. As extensões do Safari não correm lá.
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>Quando o banner sobrevive</h2>
+        <p>
+          Um site que constrói o próprio painel pode mudar a marcação mais depressa do que uma lista de
+          regras incluída na app. Para esses, a ferramenta certa é por site: abra as
+          <strong>Site Settings</strong> do endereço, escolha
+          <strong>Custom Element Blocker</strong> e acrescente o elemento. A regra reúne-se no
+          separador <strong>Custom</strong> e aplica-se só a esse site.
+        </p>
+        <p>
+          Vale a pena excluir primeiro dois outros casos. Um painel que pergunta sobre cookies ou
+          consentimento é do <strong>Hide Cookie Notices</strong>, não deste interruptor. Um balão de
+          chat flutuante ou um widget de partilha fixo é do <strong>Distractions</strong>. Se o que
+          quer ver desaparecer voltar depois de ativar, verifique qual dos três é realmente.
+        </p>
+
+        <h2>Porque os sites continuam a fazê-lo</h2>
+        <p>
+          As instalações de apps são um negócio à parte. Um site com versão web e app tem uma razão
+          financeira para empurrar as pessoas para a app, onde a sessão dura mais e a ficha na loja
+          ganha mais um descarregamento. O banner é barato de acrescentar e fácil de medir, por isso
+          fica. O interruptor existe porque a página não é o lugar para esse argumento.
+        </p>
+
+        <h2>Se aparecerem banners na mesma</h2>
+        <p>
+          Verifique por esta ordem — os dois primeiros resolvem a maioria dos casos:
+        </p>
+        <ol>
+          <li>
+            <strong>A extensão está ativa no Safari.</strong> A verificação de 30 segundos está
+            <a href="why-safari-ad-blocker-not-working.html">neste artigo</a>.
+          </li>
+          <li>
+            <strong>O App Banners está ativo.</strong> Veja em <strong>Other Settings</strong>; uma
+            reinstalação pode deixá-lo desligado.
+          </li>
+          <li>
+            <strong>O interruptor principal está ativo.</strong> <strong>Blocking</strong> no topo do
+            separador <strong>General</strong> tem de estar ligado, senão cada extensão carrega uma
+            lista de regras vazia.
+          </li>
+          <li>
+            <strong>É outro painel.</strong> Consentimento de cookies, widgets de chat e janelas
+            pop-up têm os seus próprios interruptores.
+          </li>
+          <li>
+            <strong>O site não está em pausa.</strong> O separador <strong>Custom</strong> lista os
+            sites em pausa.
+          </li>
+        </ol>
+
+        <h2>Perguntas frequentes</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>O interruptor App Banners impede a app de abrir?</summary>
+            <div class="answer">
+              <p>Não. Esconde o banner. Se tocar deliberadamente num botão «abrir na app» dentro da
+              página, a app abre na mesma — é o link do site e o iOS, não o banner. O interruptor
+              retira o convite, não a escolha.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Ainda aparece um painel «abrir na app». Porquê?</summary>
+            <div class="answer">
+              <p>As telas desenhadas pelo site são elementos de página como quaisquer outros.
+              Acrescente esse elemento com <strong>Custom Element Blocker</strong> nas
+              <strong>Site Settings</strong> e fica escondido para esse endereço.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Os banners de apps também aparecem no Mac?</summary>
+            <div class="answer">
+              <p>Os Smart App Banners são uma funcionalidade de iPhone e iPad, por isso são raros no
+              Mac. O interruptor aplica-se em todo o lado, mas a maior parte do que esconde aparece no
+              Safari em mobilidade.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>O App Banners é o mesmo interruptor que Distractions ou Block Pop-ups?</summary>
+            <div class="answer">
+              <p>Não. Os pop-ups são janelas, o Distractions esconde widgets e controlos flutuantes, e
+              o App Banners esconde as faixas de descarregamento. Cada um é um interruptor separado no
+              separador General.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Esconder o banner pode estragar o site?</summary>
+            <div class="answer">
+              <p>Não. O banner está por cima da página; escondê-lo devolve o espaço e deixa tudo o resto
+              a funcionar. Se um site precisar mesmo da sua app para alguma funcionalidade, a própria
+              página diz isso.</p>
+            </div>
+          </details>
+        </div>
+
