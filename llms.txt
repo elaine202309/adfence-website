@@ -38,6 +38,10 @@
   contact address.
 - [Blog](https://adfence.mxcode.com/blog.html): Notes on how Safari content
   blocking actually behaves.
+- [How to block trackers on iPhone Safari](https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html):
+  Trackers are reporting requests, not ads. The Block Trackers switch, the
+  Privacy & Tracking extension, and the one-site exception for a login that
+  depends on a third-party script.
 - [How to block app banners on iPhone Safari](https://adfence.mxcode.com/blog/how-to-block-app-banners-on-iphone-safari.html):
   Smart App Banners and custom “open in app” strips are page elements; the App
   Banners switch hides them without changing what a tap does.

@@ -1,0 +1,205 @@
+        <p>
+          A maioria das pessoas encontra os rastreadores através da publicidade e assume que são a mesma
+          coisa. Não são. Um anúncio pede uma imagem; um rastreador pede um registo. A imagem dá um
+          certo aspeto à página, e o registo diz a outra pessoa o que leu, quando e em que tipo de
+          dispositivo. Retirar a imagem não retira o registo, e é por isso que o AdFence mantém os dois
+          em interruptores separados.
+        </p>
+
+        <h2>O que é, na realidade, um rastreador</h2>
+        <p>
+          A palavra cobre três arranjos que se comportam de forma semelhante:
+        </p>
+        <ul>
+          <li>
+            <strong>Um script de terceiros.</strong> Um pequeno ficheiro do endereço de outra empresa,
+            carregado pela página, que envia informação quando é executado — normalmente o endereço da
+            página, um horário aproximado e um identificador guardado num cookie.
+          </li>
+          <li>
+            <strong>Um pixel.</strong> Uma imagem de um pixel que só existe para que o pedido aconteça.
+            Nunca a vê; o servidor registra que foi pedida.
+          </li>
+          <li>
+            <strong>O próprio identificador.</strong> Um cookie definido pelo script, para que o site
+            seguinte que usa o mesmo serviço ligue as duas visitas. É isto que torna possível um perfil
+            entre sites.
+          </li>
+        </ul>
+        <p>
+          Nada disto é visível na página. É esse o ponto: um rastreador é feito para não se notar, por
+          isso «não vejo nada de errado» não é um teste útil.
+        </p>
+
+        <h2>Ativar o bloqueio</h2>
+        <ol>
+          <li>Abra o AdFence e fique no separador <strong>General</strong>.</li>
+          <li>Em <strong>Blocking List</strong>, ative <strong>Block Trackers</strong>.</li>
+          <li>Volte ao Safari e recarregue a página.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-general-settings.png"
+                 alt="O separador General do AdFence: o interruptor principal Blocking no topo e, em Blocking List, os interruptores Block Ads, Bypass Anti-Adblock, Safe Browsing e Block Trackers."
+                 width="600" height="1301" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            O Block Trackers é o quarto interruptor da Blocking List.
+          </figcaption>
+        </figure>
+
+        <p>
+          As mesmas regras também vão como uma das oito extensões. Se desligou a extensão no Safari
+          para testar algo, o interruptor não tem o que aplicar; o separador
+          <strong>Plugins</strong> mostra se o <strong>Privacy &amp; Tracking</strong> está ativo.
+        </p>
+
+        <h2>Porque não é o interruptor dos anúncios</h2>
+        <p>
+          Muito rastreio acontece onde não há anúncio, e muitos anúncios são servidos sem rastreio
+          significativo. Mantê-los separados deixa-o escolher: bloquear os anúncios e deixar a medição,
+          ou o contrário. Também significa que uma página que se avaria quando os anúncios são
+          bloqueados pode continuar a funcionar quando só o rastreio é bloqueado — e vice-versa.
+        </p>
+        <p>
+          Os cookies merecem uma nota própria aqui. <strong>Hide Cookie Notices</strong> esconde o
+          painel de consentimento; não decide o que o site registra. Se o painel é respondido ou
+          contornado e um rastreador carrega na mesma, bloqueá-lo é tarefa deste interruptor, não do
+          interruptor dos cookies.
+        </p>
+
+<!--PROMO-->
+
+        <h2>Quando um site precisa de um rastreador</h2>
+        <p>
+          Alguns fluxos de início de sessão, pagamento e chat dependem de um script de terceiros. Se o
+          bloquear o deixa preso numa página de início de sessão, não desative a funcionalidade em todo
+          o lado. Abra as <strong>Site Settings</strong> desse endereço e, em
+          <strong>Site Overrides</strong>, ative <strong>Allow Tracking Scripts</strong>. Aplica-se
+          apenas a esse site; tudo o resto continua bloqueado.
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="O painel Site Settings do AdFence para um site: Block Website e Pause Blocking no topo e a lista Site Overrides abaixo, com Allow Tracking Scripts."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            O Allow Tracking Scripts aplica-se a um endereço, não à web inteira.
+          </figcaption>
+        </figure>
+
+        <p>
+          Se for a página inteira a portar-se mal e não apenas uma funcionalidade,
+          <strong>Pause Blocking</strong> é a ferramenta mais ampla. Ambas as entradas ficam nas suas
+          listas até as remover; vale a pena espreitar o separador <strong>Custom</strong> quando um site
+          esquecido começa a carregar devagar.
+        </p>
+
+        <h2>O que não consegue fazer</h2>
+        <ul>
+          <li>
+            <strong>Parar os registos do próprio site.</strong> Uma medição first-party a correr no
+            endereço do site é muito mais difícil de separar da página. Bloqueá-la é uma decisão, não
+            um ganho óbvio.
+          </li>
+          <li>
+            <strong>Vencer o fingerprinting.</strong> Um site pode inferir muito do ecrã, dos tipos de
+            letra, do fuso horário e do comportamento sem guardar nada no seu telemóvel. Nenhum
+            bloqueador de conteúdos retira isso.
+          </li>
+          <li>
+            <strong>Esconder o seu endereço IP.</strong> O site continua a ver de que rede se liga. A
+            redução de perfil é real; o anonimato é outra promessa.
+          </li>
+          <li>
+            <strong>Chegar a outras apps.</strong> Os rastreadores dentro de apps correm na app, não no
+            Safari, e as extensões do Safari não correm lá.
+          </li>
+        </ul>
+
+        <h2>Se os rastreadores continuarem a passar</h2>
+        <p>
+          Verifique por esta ordem — os dois primeiros resolvem a maioria dos casos:
+        </p>
+        <ol>
+          <li>
+            <strong>A extensão está ativa no Safari.</strong> A verificação de 30 segundos está
+            <a href="why-safari-ad-blocker-not-working.html">neste artigo</a>.
+          </li>
+          <li>
+            <strong>O Block Trackers está ativo.</strong> Veja na <strong>Blocking List</strong>; uma
+            reinstalação pode deixá-lo desligado.
+          </li>
+          <li>
+            <strong>O interruptor principal está ativo.</strong> <strong>Blocking</strong> no topo do
+            separador <strong>General</strong> tem de estar ligado, senão cada extensão carrega uma
+            lista de regras vazia.
+          </li>
+          <li>
+            <strong>O site tem uma exceção.</strong> O <strong>Allow Tracking Scripts</strong> nas
+            <strong>Site Settings</strong> deixa-os passar de propósito.
+          </li>
+          <li>
+            <strong>O script vem do endereço do próprio site.</strong> É o caso first-party acima, e
+            nenhuma lista apanha tudo.
+          </li>
+        </ol>
+        <p>
+          Se encontrar um rastreador de terceiros que ainda carrega, escreva para
+          <a href="mailto:support@mxcode.com">support@mxcode.com</a> com a página e o que viu.
+        </p>
+
+        <h2>Perguntas frequentes</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Bloquear rastreadores é o mesmo que bloquear anúncios?</summary>
+            <div class="answer">
+              <p>Não. Os anúncios são pedidos de criativos; os rastreadores são pedidos de informação
+              sobre si. Muitos rastreadores chegam sem qualquer anúncio visível, por isso o AdFence
+              mantém-nos em interruptores separados — <strong>Block Ads</strong> e
+              <strong>Block Trackers</strong> — e pode usar só um deles.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Os scripts de análise contam como rastreadores?</summary>
+            <div class="answer">
+              <p>A análise de terceiros de outras empresas costuma contar, porque reporta em muitos
+              sites. A medição first-party de um site é diferente, e bloqueá-la é uma troca e não um
+              ganho evidente.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Porque é que um site deixou de me deixar iniciar sessão depois de bloquear rastreadores?</summary>
+            <div class="answer">
+              <p>Alguns fluxos de início de sessão e de pagamento dependem de um script de terceiros.
+              Abra as <strong>Site Settings</strong> desse endereço, depois
+              <strong>Site Overrides</strong>, e ative <strong>Allow Tracking Scripts</strong> só para
+              esse site; o resto da web continua bloqueado.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Bloquear rastreadores torna-me anónimo?</summary>
+            <div class="answer">
+              <p>Não. Remove muitos pedidos de terceiros e os cookies que eles definem, mas os sites
+              continuam a ver o seu endereço IP, onde inicia sessão e o que conseguem inferir. Reduz a
+              criação de perfis; não o esconde.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Funciona também no Mac?</summary>
+            <div class="answer">
+              <p>Sim. O interruptor <strong>Block Trackers</strong> e a extensão
+              <strong>Privacy &amp; Tracking</strong> são os mesmos na app para Mac, e as ferramentas
+              por site funcionam da mesma forma em todas as plataformas.</p>
+            </div>
+          </details>
+        </div>
+

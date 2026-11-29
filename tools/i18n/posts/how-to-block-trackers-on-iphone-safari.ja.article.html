@@ -1,0 +1,204 @@
+        <p>
+          多くの人は広告を通してトラッカーに出会い、同じものだと思っています。そうではありません。
+          広告が求めるのは画像、トラッカーが求めるのは記録です。画像はページの見た目を決め、記録は
+          あなたが何を、いつ、どんな端末で読んだかを誰かに伝えます。画像を消しても記録は消えません
+          —— だから AdFence はこの二つを別々のスイッチにしています。
+        </p>
+
+        <h2>トラッカーとは何か</h2>
+        <p>
+          この言葉は、似たように振る舞う三つの仕組みを指します。
+        </p>
+        <ul>
+          <li>
+            <strong>サードパーティスクリプト。</strong> 別の会社のアドレスから届き、ページが読み込む
+            小さなファイルで、実行時に結果を送り返します —— 通常はページのアドレス、おおよその
+            時刻、Cookie に保存された識別子を伴います。
+          </li>
+          <li>
+            <strong>ピクセル。</strong> リクエストを発生させるためだけに存在する 1 ピクセルの画像。
+            あなたには見えません。サーバーは取得されたことを記録します。
+          </li>
+          <li>
+            <strong>識別子そのもの。</strong> スクリプトが設定する Cookie で、同じサービスを使う
+            次のサイトが二回の訪問を結びつけられます。サイトをまたぐプロファイルはこうして
+            成り立ちます。
+          </li>
+        </ul>
+        <p>
+          どれもページ上には見えません。それが狙いです。トラッカーは気づかれないように作られて
+          いるので、「おかしなところは見当たらない」は有効な確認方法ではありません。
+        </p>
+
+        <h2>ブロックをオンにする</h2>
+        <ol>
+          <li>AdFence を開き、<strong>General</strong> タブのままでいます。</li>
+          <li><strong>Blocking List</strong> で <strong>Block Trackers</strong> をオンにします。</li>
+          <li>Safari に戻ってページを再読み込みします。</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-general-settings.png"
+                 alt="AdFence の General タブ：上部に Blocking の総合スイッチ、その下の Blocking List に Block Ads、Bypass Anti-Adblock、Safe Browsing、Block Trackers が並ぶ。"
+                 width="600" height="1301" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Block Trackers は Blocking List の 4 つ目のスイッチです。
+          </figcaption>
+        </figure>
+
+        <p>
+          同じルールは 8 つの拡張機能の 1 つとしても配布されます。テストのために Safari 側で拡張機能
+          をオフにしていた場合、このスイッチには適用先がありません。App の
+          <strong>Plugins</strong> タブで <strong>Privacy &amp; Tracking</strong> が有効かを確認
+          できます。
+        </p>
+
+        <h2>広告のスイッチと違う理由</h2>
+        <p>
+          広告が表示されていない場所でも多くの追跡が行われ、意味のある追跡なしに配信される広告も
+          たくさんあります。分けておけば選べます。広告は止めて計測は残す、あるいはその逆。広告を
+          止めると壊れるページが、追跡だけを止めたときは動き続けることもあります —— 逆も
+          同様です。
+        </p>
+        <p>
+          Cookie には別の注記が必要です。<strong>Hide Cookie Notices</strong> は同意パネルを隠す
+          だけで、サイトが何を記録するかは決めません。パネルに答えた、あるいは回避したのに
+          トラッカーが読み込まれるなら、それを止めるのはこのスイッチの仕事で、Cookie のスイッチの
+          仕事ではありません。
+        </p>
+
+<!--PROMO-->
+
+        <h2>サイトがトラッカーを 1 つ必要とする場合</h2>
+        <p>
+          ログイン、決済、チャットの流れの一部はサードパーティスクリプトに依存しています。それを
+          止めたせいでログイン画面から進めないなら、機能を全体でオフにしないでください。そのアドレス
+          の <strong>Site Settings</strong> を開き、<strong>Site Overrides</strong> で
+          <strong>Allow Tracking Scripts</strong> をオンにします。効くのはそのサイトだけで、ほかは
+          止まったままです。
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence の 1 サイト用 Site Settings シート：上部に Block Website と Pause Blocking、その下に Site Overrides の一覧があり、Allow Tracking Scripts が含まれる。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Allow Tracking Scripts は 1 つのアドレスに効きます。ウェブ全体ではありません。
+          </figcaption>
+        </figure>
+
+        <p>
+          機能ではなくページ全体の挙動がおかしいなら、<strong>Pause Blocking</strong> のほうが
+          広い道具です。どちらの項目も削除するまでリストに残るので、忘れていたサイトの読み込みが
+          急に遅くなったときは <strong>Custom</strong> タブを見てください。
+        </p>
+
+        <h2>できないこと</h2>
+        <ul>
+          <li>
+            <strong>サイト自身の記録を止める。</strong> サイト自身のアドレスで動くファーストパーティ
+            計測は、ページ本体と切り離すのがずっと難しいものです。止めるかどうかは判断の話で、
+            明らかな利得ではありません。
+          </li>
+          <li>
+            <strong>フィンガープリンティングに勝つ。</strong> サイトは端末に何も保存せずに、画面、
+            フォント、タイムゾーン、行動から多くを推測できます。どのコンテンツブロッカーもそれを
+            消せません。
+          </li>
+          <li>
+            <strong>IP アドレスを隠す。</strong> サイトはどのネットワークから接続したかを依然として
+            見ています。プロファイルが減るのは事実ですが、匿名は別の約束です。
+          </li>
+          <li>
+            <strong>ほかのアプリに届く。</strong> アプリ内のトラッカーはアプリで動き、Safari では
+            ありません。Safari の機能拡張もそこでは動きません。
+          </li>
+        </ul>
+
+        <h2>それでもトラッカーが通る場合</h2>
+        <p>
+          次の順に確認してください —— 最初の 2 つでほとんどのケースは解決します。
+        </p>
+        <ol>
+          <li>
+            <strong>Safari の拡張機能がオン。</strong> 30 秒でできる確認は
+            <a href="why-safari-ad-blocker-not-working.html">こちらの記事</a>にあります。
+          </li>
+          <li>
+            <strong>Block Trackers がオン。</strong> <strong>Blocking List</strong> を見てください。
+            再インストールでオフになっていることがあります。
+          </li>
+          <li>
+            <strong>総合スイッチがオン。</strong> <strong>General</strong> タブ上部の
+            <strong>Blocking</strong> がオンでないと、どの拡張機能も空のルールリストを読み込み
+            ます。
+          </li>
+          <li>
+            <strong>サイトに例外がある。</strong> <strong>Site Settings</strong> の
+            <strong>Allow Tracking Scripts</strong> は、意図的に通しています。
+          </li>
+          <li>
+            <strong>スクリプトがサイト自身のアドレスから来ている。</strong> 上のファーストパーティの
+            ケースで、どのリストも完全には捉えられません。
+          </li>
+        </ol>
+        <p>
+          それでも読み込まれるサードパーティのトラッカーを見つけたら、ページと見たものを添えて
+          <a href="mailto:support@mxcode.com">support@mxcode.com</a> までご連絡ください。
+        </p>
+
+        <h2>よくある質問</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>トラッカーを止めるのは広告を止めるのと同じですか？</summary>
+            <div class="answer">
+              <p>いいえ。広告は素材を求めるリクエスト、トラッカーはあなたに関する情報を求める
+              リクエストです。多くのトラッカーは目に見える広告なしで届くので、AdFence は別々の
+              スイッチにしています —— <strong>Block Ads</strong> と
+              <strong>Block Trackers</strong> —— どちらか一方だけでも使えます。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>分析スクリプトはトラッカーに入りますか？</summary>
+            <div class="answer">
+              <p>他社によるサードパーティ分析は通常入ります。多くのサイトをまたいで報告するから
+              です。サイト自身のファーストパーティ計測は別で、止めるかどうかは明確な利得ではなく
+              トレードオフです。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>トラッカーを止めたらサイトにログインできなくなりました。なぜ？</summary>
+            <div class="answer">
+              <p>ログインや決済の流れの一部はサードパーティスクリプトに依存しています。そのアドレス
+              の <strong>Site Settings</strong> を開き、<strong>Site Overrides</strong> で、その
+              サイトだけ <strong>Allow Tracking Scripts</strong> をオンにしてください。ほかの
+              ウェブは止まったままです。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>トラッカーを止めれば匿名になりますか？</summary>
+            <div class="answer">
+              <p>いいえ。多くのサードパーティリクエストと、それらが設定する Cookie を取り除き
+              ますが、サイトは依然としてあなたの IP アドレス、ログイン先、推測できることを見ています。
+              プロファイリングを減らすだけで、隠すわけではありません。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Mac でも同じように使えますか？</summary>
+            <div class="answer">
+              <p>はい。<strong>Block Trackers</strong> スイッチと
+              <strong>Privacy &amp; Tracking</strong> 拡張機能は Mac App でも同じで、サイト単位の
+              道具も各プラットフォームで同じように動きます。</p>
+            </div>
+          </details>
+        </div>
+

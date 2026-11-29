@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>How to block trackers on iPhone Safari — AdFence Blog</title>
+<meta name="description" content="Trackers are not ads: they report what you read. The Block Trackers switch, the Privacy & Tracking extension, and the per-site exception when a login needs one.">
+<link rel="canonical" href="https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="en" href="https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://adfence.mxcode.com/zh-hans/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://adfence.mxcode.com/zh-hant/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="fr" href="https://adfence.mxcode.com/fr/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="de" href="https://adfence.mxcode.com/de/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="it" href="https://adfence.mxcode.com/it/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="ja" href="https://adfence.mxcode.com/ja/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="ko" href="https://adfence.mxcode.com/ko/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="pt-PT" href="https://adfence.mxcode.com/pt/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="es-ES" href="https://adfence.mxcode.com/es/blog/how-to-block-trackers-on-iphone-safari.html">
+<link rel="alternate" hreflang="x-default" href="https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html">
+<meta name="theme-color" content="#4b34b8">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to block trackers on iPhone Safari">
+<meta property="og:description" content="Trackers are not ads: they report what you read. The Block Trackers switch, the Privacy & Tracking extension, and the per-site exception when a login needs one.">
+<meta property="og:url" content="https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html">
+<meta property="og:site_name" content="AdFence">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://adfence.mxcode.com/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AdFence — a Safari ad blocker for iPhone, iPad and Mac">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to block trackers on iPhone Safari">
+<meta name="twitter:description" content="Trackers are not ads: they report what you read. The Block Trackers switch, the Privacy & Tracking extension, and the per-site exception when a login needs one.">
+<meta name="twitter:image" content="https://adfence.mxcode.com/images/og-card.png">
+<meta property="article:published_time" content="2026-11-29">
+<meta property="article:modified_time" content="2026-11-29">
+<meta property="article:section" content="Tracking">
+
+<link rel="icon" href="../images/favicon.png" type="image/png">
+<link rel="stylesheet" href="../css/style.css?v=10">
+
+<!-- GA4 (G-3GFDY4TL3R), loaded after the visitor accepts. See js/analytics.js. -->
+<script src="../js/analytics.js" defer></script>
+
+<!-- Google Search Console — URL-prefix property for https://adfence.mxcode.com/ -->
+<meta name="google-site-verification" content="CRHi3cdgHMZ8cqNCuEHcq3Tx8T6GM1eVscF2Gkbzag0">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adfence.mxcode.com/#organization",
+      "name": "AdFence",
+      "url": "https://adfence.mxcode.com/",
+      "logo": { "@type": "ImageObject", "url": "https://adfence.mxcode.com/images/logo.png", "width": 1024, "height": 1024 },
+      "disambiguatingDescription": "AdFence is a Safari ad-blocking app for iPhone, iPad and macOS, published on the Apple App Store under App ID 6825119569. In this context the name refers only to this app.",
+      "email": "support@mxcode.com",
+      "sameAs": [ "https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://adfence.mxcode.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://adfence.mxcode.com/blog.html" },
+        { "@type": "ListItem", "position": 3, "name": "How to block trackers on iPhone Safari", "item": "https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html#article",
+      "headline": "How to block trackers on iPhone Safari",
+      "description": "Trackers are not ads: they report what you read. The Block Trackers switch, the Privacy & Tracking extension, and the per-site exception when a login needs one.",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": { "@id": "https://adfence.mxcode.com/#organization" },
+      "publisher": { "@id": "https://adfence.mxcode.com/#organization" },
+      "image": "https://adfence.mxcode.com/images/adfence-general-settings.png",
+      "inLanguage": "en",
+      "articleSection": "Tracking",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://adfence.mxcode.com/blog/how-to-block-trackers-on-iphone-safari.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is blocking trackers the same as blocking ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ads are requests for creative; trackers are requests for information about you. Many trackers arrive without any visible ad, so AdFence keeps them on separate switches — Block Ads and Block Trackers — and you can use either one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do analytics scripts count as trackers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Third-party analytics from other companies usually do, because they report across many sites. A site's own first-party measurement is different, and blocking it is a trade-off rather than a clear win."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did a site stop signing me in after I blocked trackers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some sign-in and checkout flows depend on a third-party script. Open Site Settings for that address, then Site Overrides, and switch on Allow Tracking Scripts for that site alone; the rest of the web stays blocked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does blocking trackers make me anonymous?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It removes many third-party requests and the cookies they set, but sites still see your IP address, what you sign in to, and what they can infer. It reduces profiling; it does not hide you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on the Mac as well as the iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Block Trackers switch and the Privacy & Tracking extension are the same in the Mac app, and the per-site tools work the same way on every platform."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="../index.html">
+        <img class="brand-mark" src="../images/logo-mark.png" alt="" width="30" height="30">
+        <span class="brand-text">
+          <span class="brand-name">AdFence</span>
+          <span class="brand-desc">Ad &amp; Tracker Blocker</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu">
+        <div class="nav-links">
+          <a href="../index.html#features">Features</a>
+          <a href="../how-to-use.html">How to use</a>
+          <a href="../support.html">Support</a>
+          <a href="../blog.html" class="active">Blog</a>
+        </div>
+        <details class="lang">
+          <summary aria-label="English">EN</summary>
+          <ul>
+            <li><a href="how-to-block-trackers-on-iphone-safari.html" hreflang="en" lang="en" aria-current="page">English</a></li>
+            <li><a href="../zh-hans/blog/how-to-block-trackers-on-iphone-safari.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+            <li><a href="../zh-hant/blog/how-to-block-trackers-on-iphone-safari.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+            <li><a href="../fr/blog/how-to-block-trackers-on-iphone-safari.html" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="../de/blog/how-to-block-trackers-on-iphone-safari.html" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="../it/blog/how-to-block-trackers-on-iphone-safari.html" hreflang="it" lang="it">Italiano</a></li>
+            <li><a href="../ja/blog/how-to-block-trackers-on-iphone-safari.html" hreflang="ja" lang="ja">日本語</a></li>
+            <li><a href="../ko/blog/how-to-block-trackers-on-iphone-safari.html" hreflang="ko" lang="ko">한국어</a></li>
+            <li><a href="../pt/blog/how-to-block-trackers-on-iphone-safari.html" hreflang="pt-PT" lang="pt-PT">Português</a></li>
+            <li><a href="../es/blog/how-to-block-trackers-on-iphone-safari.html" hreflang="es-ES" lang="es-ES">Español</a></li>
+          </ul>
+        </details>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" target="_blank" rel="noopener">Download</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ======================= HEADER ======================= -->
+  <section class="section section-tight article-intro">
+    <div class="container">
+      <div class="article-head">
+        <span class="post-meta">Tracking · 29 November 2026 · 5 min read</span>
+        <h1>How to block trackers on iPhone Safari</h1>
+        <p class="article-lede">
+          A tracker is not an ad. It is a small request whose only job is to report that you were
+          here — and it has its own switch.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= BODY ======================= -->
+  <section class="section section-tight article-body">
+    <div class="container">
+      <article class="article">
+
+        <p>
+          Most people meet trackers through advertising and assume they are the same thing. They are
+          not. An ad asks for a picture; a tracker asks for a record. The picture makes the page look a
+          certain way, and the record tells someone else what you read, when, and on what kind of
+          device. Removing the picture does not remove the record, which is why AdFence keeps the two
+          on separate switches.
+        </p>
+
+        <h2>What a tracker actually is</h2>
+        <p>
+          The word covers three arrangements that behave similarly:
+        </p>
+        <ul>
+          <li>
+            <strong>A third-party script.</strong> A small file from another company's address,
+            loaded by the page, which reports back when it runs — usually with the page address, a
+            rough timestamp and an identifier stored in a cookie.
+          </li>
+          <li>
+            <strong>A pixel.</strong> A one-pixel image that exists only so the request happens. You
+            never see it; the server logs that it was fetched.
+          </li>
+          <li>
+            <strong>The identifier itself.</strong> A cookie set by the script, so the next site using
+            the same service can connect the two visits. This is what makes a profile across sites
+            possible.
+          </li>
+        </ul>
+        <p>
+          None of it is visible in the page. That is the point: a tracker is designed to be
+          unnoticeable, so “I don’t see anything wrong” is not a useful test.
+        </p>
+
+        <h2>Turning blocking on</h2>
+        <ol>
+          <li>Open AdFence and stay on the <strong>General</strong> tab.</li>
+          <li>Under <strong>Blocking List</strong>, switch on <strong>Block Trackers</strong>.</li>
+          <li>Return to Safari and reload the page.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../images/adfence-general-settings.png"
+                 alt="AdFence's General tab: the Blocking master switch at the top, then Block Ads, Bypass Anti-Adblock, Safe Browsing and Block Trackers under Blocking List."
+                 width="600" height="1301" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Block Trackers is the fourth switch in the Blocking List.
+          </figcaption>
+        </figure>
+
+        <p>
+          The same rules also ship as one of the eight extensions. If you turned the extension off in
+          Safari while testing something, the switch has nothing to apply; the app’s <strong>Plugins</strong>
+          tab shows whether <strong>Privacy &amp; Tracking</strong> is active.
+        </p>
+
+        <h2>Why it is not the same switch as ads</h2>
+        <p>
+          Plenty of tracking happens where no ad is shown, and plenty of ads are served without any
+          meaningful tracking. Keeping them apart lets you choose: block the ads and leave the
+          measurement alone, or the reverse. It also means a page that breaks when ads are blocked can
+          keep working when only tracking is blocked — and the other way round.
+        </p>
+        <p>
+          Cookies deserve their own note here. <strong>Hide Cookie Notices</strong> hides the consent
+          panel; it does not decide what the site records. If the panel is answered or bypassed and a
+          tracker still loads, blocking it is this switch’s job, not the cookie switch’s.
+        </p>
+
+        <!-- In-article download card, not a banner. -->
+        <aside class="article-promo">
+          <p>
+            <strong>Block Trackers</strong> is one of the switches in <strong>AdFence</strong> — a
+            Safari ad and tracker blocker for iPhone, iPad and Mac.
+          </p>
+          <a class="btn-store" href="https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" target="_blank" rel="noopener">
+
+            <svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v11m0 0 4-4m-4 4-4-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 16.5V19a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+
+            <span>Download on the App Store</span>
+
+          </a>
+        </aside>
+
+        <h2>When a site needs one tracker</h2>
+        <p>
+          Some sign-in, checkout and chat flows run on a third-party script. If blocking it leaves you
+          stuck on a login page, do not disable the feature everywhere. Open
+          <strong>Site Settings</strong> for that address and, under
+          <strong>Site Overrides</strong>, switch on <strong>Allow Tracking Scripts</strong>. It applies
+          to that site alone; everything else stays blocked.
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../images/adfence-site-settings.png"
+                 alt="AdFence's Site Settings sheet for one website, with Block Website and Pause Blocking at the top and the Site Overrides list below, including Allow Tracking Scripts."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Allow Tracking Scripts applies to one address, not to the whole web.
+          </figcaption>
+        </figure>
+
+        <p>
+          If the whole page misbehaves rather than one feature, <strong>Pause Blocking</strong> is the
+          broader tool. Both entries stay on their lists until you remove them, so it is worth a look
+          in the <strong>Custom</strong> tab when a site you forgot about starts loading slowly.
+        </p>
+
+        <h2>What it cannot do</h2>
+        <ul>
+          <li>
+            <strong>Stop the site’s own records.</strong> A first-party analytics system running on the
+            site’s own address is much harder to separate from the page itself. Blocking it is a
+            judgement call, not an obvious win.
+          </li>
+          <li>
+            <strong>Beat fingerprinting.</strong> A site can infer a lot from your screen, fonts, time
+            zone and behaviour without storing anything on your phone. No content blocker removes that.
+          </li>
+          <li>
+            <strong>Hide your IP address.</strong> The site still sees which network you connect from.
+            Reduction in profiling is real; anonymity is a different promise.
+          </li>
+          <li>
+            <strong>Reach other apps.</strong> Trackers inside apps run in the app, not in Safari, and
+            Safari extensions do not run there.
+          </li>
+        </ul>
+
+        <h2>If trackers still get through</h2>
+        <p>
+          Check these in order — the first two solve most cases:
+        </p>
+        <ol>
+          <li>
+            <strong>The extension is on in Safari.</strong> The 30-second check is
+            <a href="why-safari-ad-blocker-not-working.html">in this post</a>.
+          </li>
+          <li>
+            <strong>Block Trackers is on.</strong> Look in <strong>Blocking List</strong>; a
+            reinstall can leave it off.
+          </li>
+          <li>
+            <strong>The master switch is on.</strong> <strong>Blocking</strong> at the top of the
+            <strong>General</strong> tab has to be on, or every extension loads an empty rule list.
+          </li>
+          <li>
+            <strong>The site has an override.</strong> <strong>Allow Tracking Scripts</strong> in
+            <strong>Site Settings</strong> deliberately lets them through.
+          </li>
+          <li>
+            <strong>The script comes from the site’s own address.</strong> That is the first-party case
+            above, and no list catches all of it.
+          </li>
+        </ol>
+        <p>
+          If you find a third-party tracker that still loads, email
+          <a href="mailto:support@mxcode.com">support@mxcode.com</a> with the page and what you saw.
+        </p>
+
+        <h2>Frequently asked questions</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Is blocking trackers the same as blocking ads?</summary>
+            <div class="answer">
+              <p>No. Ads are requests for creative; trackers are requests for information about you.
+              Many trackers arrive without any visible ad, so AdFence keeps them on separate switches —
+              <strong>Block Ads</strong> and <strong>Block Trackers</strong> — and you can use either
+              one.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Do analytics scripts count as trackers?</summary>
+            <div class="answer">
+              <p>Third-party analytics from other companies usually do, because they report across many
+              sites. A site’s own first-party measurement is different, and blocking it is a trade-off
+              rather than a clear win.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Why did a site stop signing me in after I blocked trackers?</summary>
+            <div class="answer">
+              <p>Some sign-in and checkout flows depend on a third-party script. Open
+              <strong>Site Settings</strong> for that address, then <strong>Site Overrides</strong>, and
+              switch on <strong>Allow Tracking Scripts</strong> for that site alone; the rest of the web
+              stays blocked.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does blocking trackers make me anonymous?</summary>
+            <div class="answer">
+              <p>No. It removes many third-party requests and the cookies they set, but sites still see
+              your IP address, what you sign in to, and what they can infer. It reduces profiling; it
+              does not hide you.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does it work on the Mac as well as the iPhone?</summary>
+            <div class="answer">
+              <p>Yes. The <strong>Block Trackers</strong> switch and the
+              <strong>Privacy &amp; Tracking</strong> extension are the same in the Mac app, and the
+              per-site tools work the same way on every platform.</p>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <div class="article-foot">
+        <span>Written 29 November 2026 · AdFence</span>
+        <a href="../blog.html">← All posts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CTA ======================= -->
+  <section class="section section-tight" id="get">
+    <div class="container">
+      <div class="cta-band">
+        <h2>Ready when you are</h2>
+        <p>AdFence for iPhone, iPad and Mac. No account, no sign-up — enable the extension in Safari once and you're done.</p>
+        <a class="btn-store" href="https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" target="_blank" rel="noopener">
+
+          <svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v11m0 0 4-4m-4 4-4-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 16.5V19a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+
+          <span>Download on the App Store</span>
+
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">
+          <img class="brand-mark" src="../images/logo-mark.png" alt="" width="30" height="30">
+          AdFence
+        </a>
+        <p>An ad and tracker blocker for Safari on iPhone, iPad and Mac.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="../index.html#features">Features</a></li>
+          <li><a href="../how-to-use.html">How to use</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="https://apps.apple.com/us/app/adfence-safari-ad-blocker/id6825119569" target="_blank" rel="noopener">Download</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><button type="button" class="linklike" data-consent-reset>Cookie settings</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:support@mxcode.com">support@mxcode.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> AdFence. All rights reserved.</span>
+      <span>Made for Safari on iOS, iPadOS and macOS.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

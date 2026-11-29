@@ -1,0 +1,206 @@
+        <p>
+          Die meisten begegnen Trackern über Werbung und halten beides für dasselbe. Ist es nicht. Eine
+          Anzeige fragt nach einem Bild; ein Tracker fragt nach einem Datensatz. Das Bild bestimmt, wie
+          die Seite aussieht, und der Datensatz sagt jemand anderem, was Sie gelesen haben, wann und auf
+          welcher Art Gerät. Das Bild zu entfernen entfernt den Datensatz nicht — deshalb hält AdFence
+          beides auf getrennten Schaltern.
+        </p>
+
+        <h2>Was ein Tracker wirklich ist</h2>
+        <p>
+          Das Wort umfasst drei Anordnungen, die sich ähnlich verhalten:
+        </p>
+        <ul>
+          <li>
+            <strong>Ein Drittanbieter-Skript.</strong> Eine kleine Datei von der Adresse eines anderen
+            Unternehmens, von der Seite geladen, die beim Ausführen zurückmeldet — meist die
+            Seitenadresse, einen ungefähren Zeitstempel und eine Kennung in einem Cookie.
+          </li>
+          <li>
+            <strong>Ein Pixel.</strong> Ein Bild von einem Pixel, das nur existiert, damit die Anfrage
+            stattfindet. Sie sehen es nie; der Server notiert, dass es abgerufen wurde.
+          </li>
+          <li>
+            <strong>Die Kennung selbst.</strong> Ein Cookie, das das Skript setzt, damit die nächste
+            Website mit demselben Dienst die beiden Besuche verbinden kann. So entsteht ein Profil über
+            Websites hinweg.
+          </li>
+        </ul>
+        <p>
+          Nichts davon ist in der Seite sichtbar. Das ist der Punkt: Ein Tracker ist darauf ausgelegt,
+          unauffällig zu sein, also ist „ich sehe nichts Falsches“ kein brauchbarer Test.
+        </p>
+
+        <h2>Blockieren einschalten</h2>
+        <ol>
+          <li>Öffnen Sie AdFence und bleiben Sie im Tab <strong>General</strong>.</li>
+          <li>Schalten Sie unter <strong>Blocking List</strong> <strong>Block Trackers</strong> ein.</li>
+          <li>Kehren Sie zu Safari zurück und laden Sie die Seite neu.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-general-settings.png"
+                 alt="Der Tab General in AdFence: oben der Hauptschalter Blocking, darunter unter Blocking List Block Ads, Bypass Anti-Adblock, Safe Browsing und Block Trackers."
+                 width="600" height="1301" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Block Trackers ist der vierte Schalter in der Blocking List.
+          </figcaption>
+        </figure>
+
+        <p>
+          Dieselben Regeln kommen auch als eine der acht Erweiterungen. Wenn Sie die Erweiterung in
+          Safari zum Testen ausgeschaltet haben, hat der Schalter nichts anzuwenden; der Tab
+          <strong>Plugins</strong> zeigt, ob <strong>Privacy &amp; Tracking</strong> aktiv ist.
+        </p>
+
+        <h2>Warum es nicht der Werbe-Schalter ist</h2>
+        <p>
+          Viel Tracking findet statt, wo keine Anzeige erscheint, und viele Anzeigen werden ohne
+          nennenswertes Tracking ausgeliefert. Getrennt zu halten lässt Sie wählen: Werbung blockieren
+          und die Messung in Ruhe lassen, oder umgekehrt. Es bedeutet auch, dass eine Seite, die beim
+          Werbeblockieren kaputtgeht, bei reinem Tracker-Blockieren weiterlaufen kann — und umgekehrt.
+        </p>
+        <p>
+          Cookies verdienen hier eine eigene Anmerkung. <strong>Hide Cookie Notices</strong> blendet
+          das Einwilligungspanel aus; es entscheidet nicht, was die Website aufzeichnet. Wird das Panel
+          beantwortet oder umgangen und ein Tracker lädt trotzdem, ist das Blockieren Aufgabe dieses
+          Schalters, nicht des Cookie-Schalters.
+        </p>
+
+<!--PROMO-->
+
+        <h2>Wenn eine Website einen Tracker braucht</h2>
+        <p>
+          Manche Anmelde-, Bezahl- und Chat-Abläufe laufen über ein Drittanbieter-Skript. Wenn das
+          Blockieren Sie auf einer Anmeldeseite festhält, schalten Sie die Funktion nicht überall ab.
+          Öffnen Sie die <strong>Site Settings</strong> für diese Adresse und aktivieren Sie unter
+          <strong>Site Overrides</strong> <strong>Allow Tracking Scripts</strong>. Es gilt nur für diese
+          Seite; alles andere bleibt blockiert.
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="Das Blatt Site Settings von AdFence für eine Website: oben Block Website und Pause Blocking, darunter die Liste Site Overrides mit Allow Tracking Scripts."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Allow Tracking Scripts gilt für eine Adresse, nicht für das ganze Web.
+          </figcaption>
+        </figure>
+
+        <p>
+          Wenn die ganze Seite sich falsch verhält und nicht nur eine Funktion, ist
+          <strong>Pause Blocking</strong> das breitere Werkzeug. Beide Einträge bleiben auf ihren
+          Listen, bis Sie sie entfernen; ein Blick in den Tab <strong>Custom</strong> lohnt sich, wenn
+          eine vergessene Seite plötzlich langsam lädt.
+        </p>
+
+        <h2>Was es nicht kann</h2>
+        <ul>
+          <li>
+            <strong>Die eigenen Aufzeichnungen der Website stoppen.</strong> Eine First-Party-Messung
+            auf der Adresse der Website selbst ist viel schwerer von der Seite zu trennen. Sie zu
+            blockieren ist eine Abwägung, kein offensichtlicher Gewinn.
+          </li>
+          <li>
+            <strong>Fingerprinting schlagen.</strong> Eine Website kann aus Bildschirm, Schriften,
+            Zeitzone und Verhalten viel ableiten, ohne etwas auf Ihrem Telefon zu speichern. Kein
+            Content-Blocker nimmt ihr das.
+          </li>
+          <li>
+            <strong>Ihre IP-Adresse verbergen.</strong> Die Website sieht weiterhin, aus welchem Netz
+            Sie kommen. Weniger Profilbildung ist real; Anonymität ist ein anderes Versprechen.
+          </li>
+          <li>
+            <strong>Andere Apps erreichen.</strong> Tracker in Apps laufen in der App, nicht in Safari,
+            und Safari-Erweiterungen laufen dort nicht.
+          </li>
+        </ul>
+
+        <h2>Wenn Tracker trotzdem durchkommen</h2>
+        <p>
+          Prüfen Sie der Reihe nach — die ersten beiden lösen die meisten Fälle:
+        </p>
+        <ol>
+          <li>
+            <strong>Die Erweiterung ist in Safari eingeschaltet.</strong> Die Prüfung in 30 Sekunden
+            steht <a href="why-safari-ad-blocker-not-working.html">in diesem Beitrag</a>.
+          </li>
+          <li>
+            <strong>Block Trackers ist an.</strong> Sehen Sie in der <strong>Blocking List</strong>
+            nach; eine Neuinstallation kann ihn ausschalten.
+          </li>
+          <li>
+            <strong>Der Hauptschalter ist an.</strong> <strong>Blocking</strong> oben im Tab
+            <strong>General</strong> muss eingeschaltet sein, sonst lädt jede Erweiterung eine leere
+            Regelliste.
+          </li>
+          <li>
+            <strong>Die Seite hat eine Ausnahme.</strong> <strong>Allow Tracking Scripts</strong> in den
+            <strong>Site Settings</strong> lässt sie absichtlich durch.
+          </li>
+          <li>
+            <strong>Das Skript kommt von der Adresse der Website selbst.</strong> Das ist der
+            First-Party-Fall oben, und keine Liste fängt ihn vollständig.
+          </li>
+        </ol>
+        <p>
+          Wenn Sie einen Drittanbieter-Tracker finden, der trotzdem lädt, schreiben Sie an
+          <a href="mailto:support@mxcode.com">support@mxcode.com</a> mit der Seite und dem, was Sie
+          gesehen haben.
+        </p>
+
+        <h2>Häufig gestellte Fragen</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Ist Tracker-Blockieren dasselbe wie Werbe-Blockieren?</summary>
+            <div class="answer">
+              <p>Nein. Werbung sind Anfragen nach Werbemitteln; Tracker sind Anfragen nach Informationen
+              über Sie. Viele Tracker kommen ohne sichtbare Anzeige, deshalb hält AdFence sie auf
+              getrennten Schaltern — <strong>Block Ads</strong> und <strong>Block Trackers</strong> — und
+              Sie können nur einen davon nutzen.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Zählen Analyse-Skripte als Tracker?</summary>
+            <div class="answer">
+              <p>Drittanbieter-Analyse anderer Firmen meist ja, weil sie über viele Seiten hinweg
+              berichtet. Die First-Party-Messung einer Website ist etwas anderes, und sie zu blockieren
+              ist eine Abwägung statt eines klaren Gewinns.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Warum lässt mich eine Seite nach dem Blockieren nicht mehr anmelden?</summary>
+            <div class="answer">
+              <p>Manche Anmelde- und Bezahlabläufe hängen von einem Drittanbieter-Skript ab. Öffnen Sie
+              die <strong>Site Settings</strong> für diese Adresse, dann
+              <strong>Site Overrides</strong>, und schalten Sie <strong>Allow Tracking Scripts</strong>
+              nur für diese Seite ein; der Rest des Webs bleibt blockiert.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Macht mich Tracker-Blockieren anonym?</summary>
+            <div class="answer">
+              <p>Nein. Es entfernt viele Drittanbieter-Anfragen und die Cookies, die sie setzen, aber
+              Websites sehen weiterhin Ihre IP-Adresse, wo Sie sich anmelden, und was sie ableiten
+              können. Es verringert Profilbildung; es versteckt Sie nicht.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Funktioniert das auch auf dem Mac?</summary>
+            <div class="answer">
+              <p>Ja. Der Schalter <strong>Block Trackers</strong> und die Erweiterung
+              <strong>Privacy &amp; Tracking</strong> sind in der Mac-App dieselben, und die Werkzeuge
+              pro Seite funktionieren auf allen Plattformen gleich.</p>
+            </div>
+          </details>
+        </div>
+

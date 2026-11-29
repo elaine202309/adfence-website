@@ -1,0 +1,201 @@
+        <p>
+          대부분은 광고를 통해 트래커를 만나고, 둘이 같은 것이라고 생각합니다. 그렇지 않습니다.
+          광고가 요구하는 것은 이미지이고, 트래커가 요구하는 것은 기록입니다. 이미지는 페이지의
+          모습을 정하고, 기록은 당신이 무엇을, 언제, 어떤 기기에서 읽었는지를 다른 누군가에게
+          알려 줍니다. 이미지를 없앤다고 기록이 없어지지는 않습니다 — 그래서 AdFence는 둘을 다른
+          스위치에 두었습니다.
+        </p>
+
+        <h2>트래커란 무엇인가</h2>
+        <p>
+          이 단어는 비슷하게 동작하는 세 가지를 아우릅니다.
+        </p>
+        <ul>
+          <li>
+            <strong>서드파티 스크립트.</strong> 다른 회사 주소에서 오는 작은 파일로, 페이지가 불러오고
+            실행될 때 결과를 되돌려 보냅니다 — 보통 페이지 주소, 대략적인 시각, 쿠키에 저장된
+            식별자를 함께 보냅니다.
+          </li>
+          <li>
+            <strong>픽셀.</strong> 요청이 일어나게 하려고만 존재하는 1픽셀 이미지입니다. 당신은 절대
+            보지 못하지만, 서버는 그것이 요청되었다고 기록합니다.
+          </li>
+          <li>
+            <strong>식별자 자체.</strong> 스크립트가 설정하는 쿠키로, 같은 서비스를 쓰는 다음
+            사이트가 두 방문을 연결할 수 있게 합니다. 사이트를 넘나드는 프로필은 이렇게
+            만들어집니다.
+          </li>
+        </ul>
+        <p>
+          어느 것도 페이지에 보이지 않습니다. 그것이 핵심입니다. 트래커는 눈에 띄지 않도록 설계되므로
+          “이상한 게 안 보인다”는 유효한 확인 방법이 아닙니다.
+        </p>
+
+        <h2>차단 켜기</h2>
+        <ol>
+          <li>AdFence를 열고 <strong>General</strong> 탭에 그대로 있습니다.</li>
+          <li><strong>Blocking List</strong>에서 <strong>Block Trackers</strong>를 켭니다.</li>
+          <li>Safari로 돌아가 페이지를 새로고침합니다.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-general-settings.png"
+                 alt="AdFence의 General 탭: 맨 위에 Blocking 기본 스위치, 그 아래 Blocking List에 Block Ads, Bypass Anti-Adblock, Safe Browsing, Block Trackers가 있음."
+                 width="600" height="1301" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Block Trackers는 Blocking List의 네 번째 스위치입니다.
+          </figcaption>
+        </figure>
+
+        <p>
+          같은 규칙이 여덟 개 확장 프로그램 중 하나로도 제공됩니다. 테스트를 위해 Safari에서 확장
+          프로그램을 꺼 두었다면 이 스위치는 적용할 것이 없습니다. 앱의
+          <strong>Plugins</strong> 탭에서 <strong>Privacy &amp; Tracking</strong>이 활성인지 확인할
+          수 있습니다.
+        </p>
+
+        <h2>광고 스위치와 다른 이유</h2>
+        <p>
+          광고가 보이지 않는 곳에서도 많은 추적이 일어나고, 의미 있는 추적 없이 제공되는 광고도
+          많습니다. 둘을 분리하면 선택할 수 있습니다. 광고는 막고 측정은 두거나, 그 반대로. 광고를
+          막으면 깨지는 페이지가 추적만 막으면 계속 동작할 수도 있고 — 그 반대도 마찬가지입니다.
+        </p>
+        <p>
+          쿠키는 여기서 따로 짚을 만합니다. <strong>Hide Cookie Notices</strong>는 동의 패널을 숨길
+          뿐, 사이트가 무엇을 기록하는지 정하지 않습니다. 패널에 답했거나 우회했는데도 트래커가
+          로드된다면, 그것을 막는 것은 이 스위치의 일이고 쿠키 스위치의 일이 아닙니다.
+        </p>
+
+<!--PROMO-->
+
+        <h2>사이트에 트래커 하나가 필요한 경우</h2>
+        <p>
+          일부 로그인, 결제, 채팅 흐름은 서드파티 스크립트에 의존합니다. 그것을 막아 로그인 화면에서
+          멈춘다면, 기능을 모든 곳에서 끄지 마세요. 그 주소의 <strong>Site Settings</strong>를 열고
+          <strong>Site Overrides</strong>에서 <strong>Allow Tracking Scripts</strong>를 켭니다. 그
+          사이트에만 적용되고 나머지는 계속 차단됩니다.
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence의 단일 사이트 Site Settings 시트: 위쪽에 Block Website와 Pause Blocking, 아래에 Site Overrides 목록이 있고 Allow Tracking Scripts가 포함되어 있음."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Allow Tracking Scripts는 주소 하나에 적용됩니다. 웹 전체가 아닙니다.
+          </figcaption>
+        </figure>
+
+        <p>
+          기능 하나가 아니라 페이지 전체가 이상하다면 <strong>Pause Blocking</strong>이 더 넓은
+          도구입니다. 두 항목 모두 삭제할 때까지 목록에 남으므로, 잊고 있던 사이트가 갑자기 느려지면
+          <strong>Custom</strong> 탭을 확인해 보세요.
+        </p>
+
+        <h2>할 수 없는 일</h2>
+        <ul>
+          <li>
+            <strong>사이트 자체의 기록 막기.</strong> 사이트 자체 주소에서 도는 퍼스트파티 측정은
+            페이지 본체와 분리하기가 훨씬 어렵습니다. 막는 것은 판단의 문제이고 분명한 이득은
+            아닙니다.
+          </li>
+          <li>
+            <strong>핑거프린팅 이기기.</strong> 사이트는 기기에 아무것도 저장하지 않고도 화면, 글꼴,
+            시간대, 행동에서 많은 것을 추론할 수 있습니다. 어떤 콘텐츠 차단기도 그것을 없애지
+            못합니다.
+          </li>
+          <li>
+            <strong>IP 주소 숨기기.</strong> 사이트는 여전히 어느 네트워크에서 연결했는지 봅니다.
+            프로파일링 감소는 사실이지만 익명은 다른 약속입니다.
+          </li>
+          <li>
+            <strong>다른 앱에 닿기.</strong> 앱 안의 트래커는 앱에서 돌고 Safari가 아니며, Safari
+            확장 프로그램도 거기서 실행되지 않습니다.
+          </li>
+        </ul>
+
+        <h2>트래커가 여전히 통과한다면</h2>
+        <p>
+          다음 순서로 확인하세요 — 앞의 두 가지로 대부분 해결됩니다.
+        </p>
+        <ol>
+          <li>
+            <strong>Safari에서 확장 프로그램이 켜져 있음.</strong> 30초 점검은
+            <a href="why-safari-ad-blocker-not-working.html">이 글</a>에 있습니다.
+          </li>
+          <li>
+            <strong>Block Trackers가 켜져 있음.</strong> <strong>Blocking List</strong>를 보세요.
+            재설치로 꺼져 있을 수 있습니다.
+          </li>
+          <li>
+            <strong>기본 스위치가 켜져 있음.</strong> <strong>General</strong> 탭 맨 위의
+            <strong>Blocking</strong>이 켜져 있어야 합니다. 그렇지 않으면 모든 확장 프로그램이 빈
+            규칙 목록을 불러옵니다.
+          </li>
+          <li>
+            <strong>사이트에 예외가 있음.</strong> <strong>Site Settings</strong>의
+            <strong>Allow Tracking Scripts</strong>는 일부러 통과시킵니다.
+          </li>
+          <li>
+            <strong>스크립트가 사이트 자체 주소에서 옴.</strong> 위에서 말한 퍼스트파티 경우이고,
+            어떤 목록도 완전히 잡지 못합니다.
+          </li>
+        </ol>
+        <p>
+          여전히 로드되는 서드파티 트래커를 발견했다면 페이지와 본 내용을 적어
+          <a href="mailto:support@mxcode.com">support@mxcode.com</a>으로 보내 주세요.
+        </p>
+
+        <h2>자주 묻는 질문</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>트래커 차단은 광고 차단과 같은 것인가요?</summary>
+            <div class="answer">
+              <p>아니요. 광고는 소재를 요구하는 요청이고, 트래커는 당신에 대한 정보를 요구하는
+              요청입니다. 많은 트래커가 보이는 광고 없이 도착하므로 AdFence는 이들을 다른 스위치에
+              둡니다 — <strong>Block Ads</strong>와 <strong>Block Trackers</strong> — 둘 중 하나만
+              써도 됩니다.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>분석 스크립트도 트래커인가요?</summary>
+            <div class="answer">
+              <p>다른 회사의 서드파티 분석은 보통 그렇습니다. 많은 사이트를 넘나들며 보고하기
+              때문입니다. 사이트 자체의 퍼스트파티 측정은 다르고, 그것을 막는 것은 분명한 이득이
+              아니라 거래입니다.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>트래커를 막은 뒤 사이트에 로그인할 수 없게 되었습니다. 왜인가요?</summary>
+            <div class="answer">
+              <p>일부 로그인과 결제 흐름은 서드파티 스크립트에 의존합니다. 그 주소의
+              <strong>Site Settings</strong>를 열고 <strong>Site Overrides</strong>에서 그 사이트만
+              <strong>Allow Tracking Scripts</strong>를 켜세요. 나머지 웹은 계속 차단됩니다.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>트래커를 막으면 익명이 되나요?</summary>
+            <div class="answer">
+              <p>아니요. 많은 서드파티 요청과 그것이 설정하는 쿠키를 없애지만, 사이트는 여전히
+              여러분의 IP 주소, 로그인한 곳, 그리고 추론할 수 있는 것을 봅니다. 프로파일링을 줄일 뿐
+              숨겨 주지는 않습니다.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Mac에서도 똑같이 되나요?</summary>
+            <div class="answer">
+              <p>네. <strong>Block Trackers</strong> 스위치와 <strong>Privacy &amp; Tracking</strong>
+              확장 프로그램은 Mac 앱에서도 같고, 사이트별 도구도 모든 플랫폼에서 같게
+              동작합니다.</p>
+            </div>
+          </details>
+        </div>
+

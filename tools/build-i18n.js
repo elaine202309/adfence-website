@@ -139,6 +139,14 @@ const HOWTO_SHOTS = [
    checkPages() throws if the counts disagree. */
 const POSTS = [
   {
+    slug: 'how-to-block-trackers-on-iphone-safari',
+    url: 'blog/how-to-block-trackers-on-iphone-safari.html',
+    title: 'How to block trackers on iPhone Safari',
+    excerpt: 'A tracker is a request that reports what you read, not an ad. The Block Trackers ' +
+      'switch, the Privacy & Tracking extension, and the per-site exception when a login needs one.',
+    date: '2026-11-29'
+  },
+  {
     slug: 'how-to-block-app-banners-on-iphone-safari',
     url: 'blog/how-to-block-app-banners-on-iphone-safari.html',
     title: 'How to block app banners on iPhone Safari',

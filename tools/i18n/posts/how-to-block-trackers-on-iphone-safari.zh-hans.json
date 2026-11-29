@@ -1,0 +1,14 @@
+{
+  "title": "如何在 iPhone Safari 中拦截追踪器 — 博客 — AdFence，广告与追踪拦截器",
+  "headline": "如何在 iPhone Safari 中拦截追踪器",
+  "description": "追踪器不是广告，它是回传你读了什么的请求。Block Trackers 开关、Privacy & Tracking 扩展，以及登录依赖它时只放行一个站点的方法。",
+  "teaser": "追踪器不给你看图片，只负责回传记录 —— 所以它和广告是两个开关。这里说清它是什么、怎么拦，以及网站登录被拦坏时只放行一个站点的方法。",
+  "lede": "追踪器不是广告。它是一条小小的请求，唯一的工作是报告你来过 —— 而它有自己独立的开关。",
+  "metaLine": "追踪 · 2026 年 11 月 29 日 · 5 分钟阅读",
+  "section": "追踪",
+  "written": "写于 2026 年 11 月 29 日 · AdFence",
+  "allPosts": "← 全部文章",
+  "crumbBlog": "博客",
+  "promo": "<strong>Block Trackers</strong> 是 <strong>AdFence</strong> 里的开关之一 —— 一款适用于 iPhone、iPad 和 Mac 的 Safari 广告与追踪拦截器。",
+  "image": "adfence-general-settings.png"
+}

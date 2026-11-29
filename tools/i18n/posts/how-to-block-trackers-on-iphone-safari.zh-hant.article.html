@@ -1,0 +1,189 @@
+        <p>
+          大多數人是在廣告裡遇到追蹤器的，於是以為兩者是一回事。並不是。廣告要的是一張圖片；
+          追蹤器要的是一筆紀錄。圖片決定頁面長什麼樣，紀錄告訴別人你讀了什麼、什麼時候、在什麼
+          裝置上。去掉圖片不會去掉紀錄 —— 這就是 AdFence 把兩者分成兩個開關的原因。
+        </p>
+
+        <h2>追蹤器到底是什麼</h2>
+        <p>
+          這個詞涵蓋三種行為類似的東西：
+        </p>
+        <ul>
+          <li>
+            <strong>第三方腳本。</strong>來自另一家公司位址的小檔案，由頁面載入，執行時回傳 ——
+            通常帶頁面位址、大致時間和存在 Cookie 裡的識別碼。
+          </li>
+          <li>
+            <strong>像素。</strong>一張只有 1 像素的圖片，存在的唯一目的是讓請求發生。你永遠看不到
+            它；伺服器記錄了它被取走。
+          </li>
+          <li>
+            <strong>識別碼本身。</strong>腳本設定的 Cookie，讓下一個使用同一服務的網站把兩次造訪
+            連起來。跨站輪廓就是這樣形成的。
+          </li>
+        </ul>
+        <p>
+          這些在頁面上都看不見。這正是重點：追蹤器被設計成不引人注意，所以「我沒看出哪裡不對」不是
+          有效的檢驗。
+        </p>
+
+        <h2>開啟攔截</h2>
+        <ol>
+          <li>開啟 AdFence，留在 <strong>General</strong> 標籤頁。</li>
+          <li>在 <strong>Blocking List</strong> 下開啟 <strong>Block Trackers</strong>。</li>
+          <li>回到 Safari，重新載入頁面。</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-general-settings.png"
+                 alt="AdFence 的 General 標籤頁：頂部是 Blocking 總開關，Blocking List 下有 Block Ads、Bypass Anti-Adblock、Safe Browsing 和 Block Trackers。"
+                 width="600" height="1301" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Block Trackers 是 Blocking List 裡的第四個開關。
+          </figcaption>
+        </figure>
+
+        <p>
+          同一套規則也作為八個擴充功能之一下發。如果你在 Safari 裡為了測試關過擴充功能，這個開關就
+          沒有東西可套用；App 的 <strong>Plugins</strong> 標籤頁會顯示
+          <strong>Privacy &amp; Tracking</strong> 是否處於活躍狀態。
+        </p>
+
+        <h2>為什麼它和廣告不是同一個開關</h2>
+        <p>
+          很多追蹤發生在沒有廣告的地方，也有許多廣告完全不涉及有意義的追蹤。分開就能選擇：攔廣告、
+          放過統計，或者反過來。這也意味著，廣告被攔後壞掉的頁面，在只攔追蹤時可能仍然正常 ——
+          反之亦然。
+        </p>
+        <p>
+          Cookie 在這裡值得單獨說一句。<strong>Hide Cookie Notices</strong> 隱藏同意面板，不決定
+          網站記錄什麼。如果面板被回答或繞過、追蹤器仍然載入，攔它是這個開關的活，不是 Cookie
+          開關的。
+        </p>
+
+<!--PROMO-->
+
+        <h2>當網站需要某一個追蹤器</h2>
+        <p>
+          有些登入、結帳和聊天流程依賴第三方腳本。如果攔住它讓你卡在登入頁，不要把所有地方的這項
+          功能都關掉。開啟該位址的 <strong>Site Settings</strong>，在
+          <strong>Site Overrides</strong> 下開啟 <strong>Allow Tracking Scripts</strong>。它只對
+          那個網站生效，其他地方繼續被攔。
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence 針對單一網站的 Site Settings 面板：頂部是 Block Website 和 Pause Blocking，下面是 Site Overrides 列表，其中有 Allow Tracking Scripts。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Allow Tracking Scripts 作用於一個位址，不是整個網路。
+          </figcaption>
+        </figure>
+
+        <p>
+          如果整頁都不對勁而不只是一個功能，<strong>Pause Blocking</strong> 是範圍更大的工具。兩個
+          項目都會留在列表裡直到你刪除，所以當你早已忘記的某個網站開始載入變慢時，值得去
+          <strong>Custom</strong> 標籤頁看一眼。
+        </p>
+
+        <h2>它做不到什麼</h2>
+        <ul>
+          <li>
+            <strong>阻止網站自己的紀錄。</strong> 執行在網站自己位址上的一方統計，很難和頁面本身
+            分開。攔它是判斷題，不是明顯的勝利。
+          </li>
+          <li>
+            <strong>對抗指紋辨識。</strong> 網站可以從螢幕、字型、時區和行為推斷出很多，而不在你的
+            手機上存任何東西。任何內容封鎖器都拿不掉這個。
+          </li>
+          <li>
+            <strong>隱藏你的 IP 位址。</strong> 網站仍然看得出你從哪個網路連過來。輪廓減少是真的；
+            匿名是另一個承諾。
+          </li>
+          <li>
+            <strong>觸及別的 App。</strong> App 裡的追蹤器在 App 裡執行，不在 Safari 裡，Safari
+            擴充功能在那裡也不執行。
+          </li>
+        </ul>
+
+        <h2>追蹤器還是漏過</h2>
+        <p>
+          按順序檢查 —— 前兩項能解決大多數情況：
+        </p>
+        <ol>
+          <li>
+            <strong>Safari 裡的擴充功能開著。</strong> 30 秒檢查寫在這
+            <a href="why-safari-ad-blocker-not-working.html">篇文章裡</a>。
+          </li>
+          <li>
+            <strong>Block Trackers 開著。</strong> 去 <strong>Blocking List</strong> 看一眼；重裝
+            可能讓它變成關閉。
+          </li>
+          <li>
+            <strong>總開關開著。</strong> <strong>General</strong> 標籤頁頂部的
+            <strong>Blocking</strong> 必須開啟，否則所有擴充功能載入的都是空規則列表。
+          </li>
+          <li>
+            <strong>網站有覆寫設定。</strong> <strong>Site Settings</strong> 裡的
+            <strong>Allow Tracking Scripts</strong> 會故意放行它們。
+          </li>
+          <li>
+            <strong>腳本來自網站自己的位址。</strong> 那是上面說的一方統計的情況，沒有任何列表能
+            全部覆蓋。
+          </li>
+        </ol>
+        <p>
+          如果你發現仍會載入的第三方追蹤器，寫信到
+          <a href="mailto:support@mxcode.com">support@mxcode.com</a> 附上頁面和你看到的情況。
+        </p>
+
+        <h2>常見問題</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>攔截追蹤器和攔截廣告是一回事嗎？</summary>
+            <div class="answer">
+              <p>不是。廣告要的是素材，追蹤器要的是關於你的資訊。很多追蹤器沒有任何可見廣告也會
+              到達，所以 AdFence 把它們放在不同的開關上 —— <strong>Block Ads</strong> 和
+              <strong>Block Trackers</strong> —— 你可以只用其中一個。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>分析腳本算追蹤器嗎？</summary>
+            <div class="answer">
+              <p>來自其他公司的第三方分析通常算，因為它們跨很多網站回傳。網站自己的一方統計不一樣，
+              攔它是取捨，不是明顯的收益。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>為什麼攔了追蹤器之後網站不能登入了？</summary>
+            <div class="answer">
+              <p>有些登入和結帳流程依賴第三方腳本。開啟該位址的 <strong>Site Settings</strong>，再進
+              <strong>Site Overrides</strong>，只給那個網站開啟
+              <strong>Allow Tracking Scripts</strong>；網路的其他部分繼續被攔。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>攔追蹤器會讓我匿名嗎？</summary>
+            <div class="answer">
+              <p>不會。它去掉大量第三方請求和它們設定的 Cookie，但網站仍然看得到你的 IP 位址、你
+              登入了什麼，以及能推斷出的一切。它減少輪廓，不隱藏你。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Mac 上也和 iPhone 一樣嗎？</summary>
+            <div class="answer">
+              <p>是。<strong>Block Trackers</strong> 開關和 <strong>Privacy &amp; Tracking</strong>
+              擴充功能在 Mac App 裡也一樣，按網站的工具在各平台用法一致。</p>
+            </div>
+          </details>
+        </div>
+
