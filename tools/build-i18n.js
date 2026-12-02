@@ -139,6 +139,14 @@ const HOWTO_SHOTS = [
    checkPages() throws if the counts disagree. */
 const POSTS = [
   {
+    slug: 'why-does-a-website-make-my-iphone-hot',
+    url: 'blog/why-does-a-website-make-my-iphone-hot.html',
+    title: 'Why does a website make my iPhone hot?',
+    excerpt: 'Heat on one site is work the page asked for: scripts, autoplay, ads and occasionally a ' +
+      'miner. The three switches that remove it, and what they cannot fix.',
+    date: '2026-12-02'
+  },
+  {
     slug: 'how-to-block-trackers-on-iphone-safari',
     url: 'blog/how-to-block-trackers-on-iphone-safari.html',
     title: 'How to block trackers on iPhone Safari',

@@ -1,0 +1,197 @@
+        <p>
+          Un téléphone chauffe quand le processeur travaille dur, quand l’écran est lumineux ou quand la
+          radio cellulaire transmet beaucoup en peu de temps. Une page web lourde peut provoquer les
+          trois à la fois : scripts qui tournent en boucle, décodage vidéo, publicités qui se rechargent,
+          nombreuses petites requêtes sur le réseau. Rien de tout cela n’est une panne. C’est la page qui
+          demande du travail, et le travail a un coût.
+        </p>
+
+        <p>
+          Il existe un cas où le travail est délibéré et inutile pour vous : un script de minage.
+          Certaines pages ont, à diverses époques, utilisé le téléphone des visiteurs pour calculer de
+          la cryptomonnaie. C’est plus rare que les gros titres ne le laissaient croire, mais cela
+          existe, et c’est la chose la plus coûteuse qu’une page puisse demander en silence.
+        </p>
+
+        <h2>Trois interrupteurs, trois types de travail</h2>
+        <p>
+          Les trois sont sous <strong>Other Settings</strong> dans l’onglet <strong>General</strong>, et
+          chacun retire une charge différente :
+        </p>
+        <ul>
+          <li>
+            <strong>Block Miners.</strong> Bloque les scripts connus pour miner de la cryptomonnaie
+            dans le navigateur. C’est ciblé : il arrête les requêtes qu’il reconnaît, pas tous les
+            scripts de la page.
+          </li>
+          <li>
+            <strong>Disable Scripts.</strong> Empêche JavaScript de s’exécuter du tout. C’est l’option
+            lourde : elle économise le plus de travail et casse le plus de pages, donc pour une page
+            autrement illisible, pas comme réglage permanent.
+          </li>
+          <li>
+            <strong>Block Images.</strong> Arrête le téléchargement des images. Cela réduit les données
+            et l’usage de la radio — utile sur une connexion faible — au prix de l’apparence de la page.
+          </li>
+        </ul>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="La liste Other Settings d’AdFence sur iPhone : Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons et Custom Web Fonts, chacune avec son interrupteur."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Le blocage qui compte le plus pour la chaleur — Block Miners — se trouve plus bas dans la même liste.
+          </figcaption>
+        </figure>
+
+        <h2>Ce qui fait chauffer une page, par ordre</h2>
+        <p>
+          Avant de couper les scripts partout, il vaut la peine de savoir à laquelle de ces causes vous
+          avez affaire :
+        </p>
+        <ol>
+          <li>
+            <strong>La vidéo.</strong> Lire ou laisser jouer une vidéo est la cause la plus fréquente,
+            car le décodage est un travail constant. Une page qui démarre une vidéo d’elle-même
+            réchauffe le téléphone sans aucune interaction.
+          </li>
+          <li>
+            <strong>Les scripts qui mettent la page à jour.</strong> Scores en direct, fenêtres de
+            chat, fils de commentaires interrogés, carrousels qui s’animent hors écran. Chacun est
+            petit ; ensemble, ils gardent le processeur éveillé.
+          </li>
+          <li>
+            <strong>La publicité et les traqueurs qui se rechargent.</strong> Une page à nombreux
+            emplacements publicitaires les renouvelle souvent, ce qui garde la radio occupée et le
+            processeur à sa suite.
+          </li>
+          <li>
+            <strong>Le minage.</strong> En dernier, mais le pire à la minute : le téléphone calcule en
+            continu au profit de quelqu’un d’autre.
+          </li>
+        </ol>
+
+        <h2>Activer les interrupteurs</h2>
+        <ol>
+          <li>Ouvrez AdFence et restez sur l’onglet <strong>General</strong>.</li>
+          <li>Sous <strong>Other Settings</strong>, activez <strong>Block Miners</strong>.</li>
+          <li>Si une page chauffe encore, revenez activer <strong>Disable Scripts</strong> aussi
+          longtemps que nécessaire, puis désactivez-le.</li>
+        </ol>
+
+<!--PROMO-->
+
+        <h2>Trouver la page responsable</h2>
+        <p>
+          Si le téléphone chauffe dans Safari mais pas dans les autres apps, la page est en cause. Pour
+          cerner, essayez le même site dans une fenêtre privée : une session propre charge la page sans
+          l’état enregistré, et si la chaleur disparaît, un réglage sauvegardé ou une vue connectée
+          fait partie de la charge. Essayez ensuite la même page avec <strong>Disable Scripts</strong>
+          activé. Si elle reste froide sans scripts, le travail était dans les scripts ; si elle chauffe
+          toujours, la vidéo est la cause la plus probable, et aucun bloqueur de contenu ne peut
+          arrêter le décodage.
+        </p>
+
+        <h2>Ce que rien de tout cela ne corrige</h2>
+        <ul>
+          <li>
+            <strong>Le décodage vidéo.</strong> Un bloqueur de contenu peut empêcher une vidéo de se
+            charger, mais si vous en regardez une, le téléphone chauffera. C’est le matériel qui fait
+            son travail.
+          </li>
+          <li>
+            <strong>Un signal faible.</strong> La radio travaille plus et chauffe davantage le
+            téléphone. Rien sur la page n’est en cause.
+          </li>
+          <li>
+            <strong>La luminosité.</strong> L’écran est une source de chaleur à lui seul, et la baisser
+            aide plus que n’importe quel interrupteur.
+          </li>
+          <li>
+            <strong>Charger en naviguant.</strong> La charge réchauffe déjà le téléphone ; ajoutez une
+            page occupée et les deux effets se cumulent.
+          </li>
+        </ul>
+        <p>
+          Ce que font les interrupteurs, c’est retirer des causes précises là où elles existent. C’est
+          une promesse plus étroite que « votre téléphone ne chauffera plus », et c’est celle qui tient.
+        </p>
+
+        <h2>Si le téléphone chauffe encore</h2>
+        <p>
+          Vérifiez dans cet ordre :
+        </p>
+        <ol>
+          <li>
+            <strong>L’extension est active dans Safari.</strong> La vérification en 30 secondes est
+            <a href="why-safari-ad-blocker-not-working.html">dans cet article</a>.
+          </li>
+          <li>
+            <strong>Block Miners est actif.</strong> Regardez dans <strong>Other Settings</strong> ; une
+            réinstallation peut le laisser désactivé.
+          </li>
+          <li>
+            <strong>La page ne joue pas de vidéo.</strong> Les médias en lecture automatique sont le
+            coupable habituel, et c’est le choix du site.
+          </li>
+          <li>
+            <strong>Le site n’est pas en pause.</strong> Un site en pause dans l’onglet
+            <strong>Custom</strong> n’est pas filtré du tout.
+          </li>
+          <li>
+            <strong>Vous êtes dans Safari.</strong> Un navigateur intégré ne reçoit aucun filtrage, la
+            chaleur y vient donc de la page telle quelle.
+          </li>
+        </ol>
+
+        <h2>Questions fréquentes</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Un iPhone qui chauffe, est-ce toujours une page de minage ?</summary>
+            <div class="answer">
+              <p>Non. Le décodage vidéo, les scripts lourds et un écran laissé à pleine luminosité
+              réchauffent un téléphone plus souvent que le minage. <strong>Block Miners</strong> couvre
+              le cas précis ; les autres travaux demandent les autres interrupteurs, ou la fermeture de
+              l’onglet.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Que bloque exactement Block Miners ?</summary>
+            <div class="answer">
+              <p>Des scripts connus pour miner de la cryptomonnaie dans le navigateur. C’est une liste de
+              règles, comme le reste d’AdFence : elle arrête les requêtes qu’elle reconnaît et ne fait
+              rien contre du JavaScript seulement inefficace.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Faut-il désactiver les scripts partout pour économiser la batterie ?</summary>
+            <div class="answer">
+              <p><strong>Disable Scripts</strong> est un interrupteur large et beaucoup de sites ne
+              fonctionneront pas avec. Utilisez-le comme mesure temporaire sur une page qui se comporte
+              mal, pas comme réglage permanent.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Bloquer les images aidera-t-il ?</summary>
+            <div class="answer">
+              <p>Cela réduit les données et l’activité radio, ce qui compte sur une connexion faible,
+              mais cela change l’apparence des pages. C’est un compromis, pas une recommandation par
+              défaut.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Le téléphone refroidit-il immédiatement ?</summary>
+            <div class="answer">
+              <p>Pas toujours. Le travail s’arrête dès que la page est rechargée sans lui, mais le
+              boîtier doit dissiper la chaleur déjà produite, ce qui prend quelques minutes.</p>
+            </div>
+          </details>
+        </div>
+

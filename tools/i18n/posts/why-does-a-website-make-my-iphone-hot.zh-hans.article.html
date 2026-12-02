@@ -1,0 +1,176 @@
+        <p>
+          手机发热，是因为处理器在拼命工作、屏幕很亮，或者蜂窝网络在短时间里发送了大量数据。一个
+          沉重的网页可以同时造成这三种情况：脚本在循环运行、视频在解码、广告在自我刷新、大量小请求
+          在网络上往返。这些都不是故障。是页面在索取工作量，而工作量是有代价的。
+        </p>
+
+        <p>
+          只有一种情况是刻意的、对你毫无意义的工作：挖矿脚本。有些页面曾经在访客的手机上计算
+          加密货币。它比新闻标题说的要少见，但确实存在，而且是一个页面能让手机悄悄做的最昂贵的事。
+        </p>
+
+        <h2>三个开关，三种工作量</h2>
+        <p>
+          三个都在 <strong>General</strong> 标签页的 <strong>Other Settings</strong> 下，各自去掉
+          一种不同的负担：
+        </p>
+        <ul>
+          <li>
+            <strong>Block Miners。</strong> 拦截已知的浏览器挖矿脚本。它有针对性：只停止它认识的
+            请求，不是页面上的每一个脚本。
+          </li>
+          <li>
+            <strong>Disable Scripts。</strong> 完全停止 JavaScript 运行。这是重手段：省得最多，也
+            破坏得最多，所以适合用在否则无法阅读的页面上，不适合当常设设置。
+          </li>
+          <li>
+            <strong>Block Images。</strong> 停止下载图片。这减少了数据和无线电占用 —— 弱网时有用
+            —— 代价是页面的样子。
+          </li>
+        </ul>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="iPhone 上 AdFence 的 Other Settings 列表：Block Adult Sites、Hide Cookie Notices、Block Pop-ups、App Banners、Distractions、Hide Comments、Block Social Buttons 和 Custom Web Fonts，每项各有一个开关。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            对发热最重要的一项 —— Block Miners —— 在同一个列表的更下方。
+          </figcaption>
+        </figure>
+
+        <h2>通常是什么让页面发烫，按顺序说</h2>
+        <p>
+          在全站关掉脚本之前，值得先分清遇到的是哪一种：
+        </p>
+        <ol>
+          <li>
+            <strong>视频。</strong> 播放或自动播放视频是最常见的原因，因为解码是持续的工作。自己
+            开始播放视频的页面，在你没做任何操作时也会让手机变热。
+          </li>
+          <li>
+            <strong>不断更新页面的脚本。</strong> 实时比分、聊天框、评论轮询、屏幕外还在动的轮播。
+            每个都不大；合在一起就能让处理器一直醒着。
+          </li>
+          <li>
+            <strong>广告和追踪器反复刷新。</strong> 广告位多的页面常常不断续载，无线电一直忙，CPU
+            也跟着转。
+          </li>
+          <li>
+            <strong>挖矿。</strong> 排在最后，但每分钟最糟：手机在为别人的利益持续计算。
+          </li>
+        </ol>
+
+        <h2>打开这些开关</h2>
+        <ol>
+          <li>打开 AdFence，留在 <strong>General</strong> 标签页。</li>
+          <li>在 <strong>Other Settings</strong> 下打开 <strong>Block Miners</strong>。</li>
+          <li>如果某个页面仍然发烫，回来打开 <strong>Disable Scripts</strong>，需要多久开多久，
+          用完再关掉。</li>
+        </ol>
+
+<!--PROMO-->
+
+        <h2>找出是哪个页面造成的</h2>
+        <p>
+          如果手机在 Safari 里发热、在其他 App 里不热，那就是页面的问题。要缩小范围，用无痕窗口
+          打开同一个站点：干净的会话不带着已保存的状态加载页面，如果热感消失，说明保存的设置或
+          登录后的视图是负担的一部分。然后用打开 <strong>Disable Scripts</strong> 的状态再试同一页。
+          关掉脚本后不烫了，工作就在脚本里；仍然发烫，视频更可能是原因，而任何内容拦截器都无法
+          阻止解码。
+        </p>
+
+        <h2>这些开关都解决不了的事</h2>
+        <ul>
+          <li>
+            <strong>视频解码。</strong> 内容拦截器可以阻止视频加载，但你正在看视频时，手机就会变热。
+            那是硬件在正常工作。
+          </li>
+          <li>
+            <strong>信号弱。</strong> 无线电要更用力，手机就更热。页面本身没有错。
+          </li>
+          <li>
+            <strong>亮度。</strong> 屏幕本身就是热源，把它调暗比任何开关都管用。
+          </li>
+          <li>
+            <strong>边充电边浏览。</strong> 充电本身就在让手机变热；再叠加一个繁忙的页面，两种效应
+            会互相放大。
+          </li>
+        </ul>
+        <p>
+          这些开关做的是：在存在特定原因的地方，把那个原因去掉。这比「你的手机不会再发烫」要窄，
+          但它是站得住的承诺。
+        </p>
+
+        <h2>手机还是烫</h2>
+        <p>
+          按顺序检查：
+        </p>
+        <ol>
+          <li>
+            <strong>Safari 里的扩展开着。</strong> 30 秒检查写在这
+            <a href="why-safari-ad-blocker-not-working.html">篇文章里</a>。
+          </li>
+          <li>
+            <strong>Block Miners 开着。</strong> 去 <strong>Other Settings</strong> 看一眼；重装
+            可能让它变成关闭。
+          </li>
+          <li>
+            <strong>页面没有在播放视频。</strong> 自动播放的媒体通常是元凶，而那是网站自己的选择。
+          </li>
+          <li>
+            <strong>网站没有被暂停。</strong> <strong>Custom</strong> 标签页里被暂停的网站，完全
+            没有被过滤。
+          </li>
+          <li>
+            <strong>你在 Safari 里。</strong> App 内浏览器没有任何过滤，那里的发热就是那个 App 的
+            页面原样造成的。
+          </li>
+        </ol>
+
+        <h2>常见问题</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>手机发烫一定是挖矿页面吗？</summary>
+            <div class="answer">
+              <p>不是。视频解码、沉重的脚本、一直开着的满亮度屏幕，都比挖矿更容易让手机变热。
+              <strong>Block Miners</strong> 处理的是那个特定情况；其他工作要靠其他开关，或者关掉
+              标签页。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Block Miners 到底拦什么？</summary>
+            <div class="answer">
+              <p>已知会在浏览器里进行加密货币挖矿的脚本。它和 AdFence 的其他部分一样是一份规则
+              列表：只停止它认识的请求，对只是效率低的 JavaScript 不做任何事。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>为了省电应该全局关掉脚本吗？</summary>
+            <div class="answer">
+              <p><strong>Disable Scripts</strong> 是个很大的开关，开着的状态下很多网站都用不了。
+              把它当作对出问题页面的临时手段，而不是常设设置。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>拦截图片会有帮助吗？</summary>
+            <div class="answer">
+              <p>它减少数据和无线电占用，弱网时有用，但会改变页面的样子。那是一个取舍，不是默认
+              推荐。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>手机马上就会凉下来吗？</summary>
+            <div class="answer">
+              <p>不一定。重新加载页面、去掉那些工作后，工作马上就停了，但机身要把已经产生的热量
+              散掉，需要几分钟。</p>
+            </div>
+          </details>
+        </div>
+

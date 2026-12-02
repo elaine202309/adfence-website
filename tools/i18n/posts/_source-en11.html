@@ -1,0 +1,194 @@
+
+
+        <p>
+          A phone gets warm when the processor runs hard, when the screen is bright, or when the
+          cellular radio transmits a lot in a short time. A heavy web page can cause all three at once:
+          scripts running in a loop, video decoding, ads reloading themselves, many small requests over
+          the network. None of this is a fault. It is the page asking for work, and the work has a
+          cost.
+        </p>
+
+        <p>
+          There is one case where the work is deliberate and pointless for you: a mining script. Some
+          pages have, at various times, used visitors’ phones to compute cryptocurrency. It is rarer
+          than headlines suggested, but it exists, and it is the most expensive thing a page can ask a
+          phone to do quietly.
+        </p>
+
+        <h2>Three switches, three kinds of work</h2>
+        <p>
+          All three live under <strong>Other Settings</strong> on the <strong>General</strong> tab, and
+          each removes a different kind of load:
+        </p>
+        <ul>
+          <li>
+            <strong>Block Miners.</strong> Blocks scripts known to mine cryptocurrency in the browser.
+            It is targeted: it stops the requests it recognises, not every script on the page.
+          </li>
+          <li>
+            <strong>Disable Scripts.</strong> Stops JavaScript from running at all. This is the heavy
+            option: it saves the most work and breaks the most pages, so it is for a page you cannot
+            otherwise read, not a permanent setting.
+          </li>
+          <li>
+            <strong>Block Images.</strong> Stops image downloads. That reduces data and radio use —
+            useful on a weak connection — at the cost of how the page looks.
+          </li>
+        </ul>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="AdFence's Other Settings list on iPhone: Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons and Custom Web Fonts, each with its own switch."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            The block that matters most for heat — Block Miners — sits further down the same list.
+          </figcaption>
+        </figure>
+
+        <h2>What usually heats a page, in order</h2>
+        <p>
+          Before switching off scripts everywhere, it is worth knowing which of these you are dealing
+          with:
+        </p>
+        <ol>
+          <li>
+            <strong>Video.</strong> Playing or autoplaying video is the most common cause, because
+            decoding is constant work. A page that starts a video by itself will warm the phone
+            without any interaction.
+          </li>
+          <li>
+            <strong>Scripts updating the page.</strong> Live scores, chat boxes, comment threads
+            polling, carousels animating off-screen. Each is small; together they keep the processor
+            awake.
+          </li>
+          <li>
+            <strong>Ads and trackers reloading.</strong> A page with many ad slots often renews them,
+            which keeps the radio busy and the CPU following along.
+          </li>
+          <li>
+            <strong>Mining.</strong> Last, but the worst per minute: the phone computes continuously
+            for someone else’s benefit.
+          </li>
+        </ol>
+
+        <h2>Turning on the switches</h2>
+        <ol>
+          <li>Open AdFence and stay on the <strong>General</strong> tab.</li>
+          <li>Under <strong>Other Settings</strong>, switch on <strong>Block Miners</strong>.</li>
+          <li>If one page still runs hot, come back and switch on <strong>Disable Scripts</strong> for
+          as long as you need it, then turn it off again.</li>
+        </ol>
+
+<!--PROMO-->
+
+        <h2>Finding the page that does it</h2>
+        <p>
+          If the phone heats up in Safari but not in other apps, the page is the cause. To narrow it
+          down, try the same site in a private window: a clean session loads the page without the
+          stored state, and if the heat disappears, a saved setting or a logged-in view is part of the
+          load. Then try the same page with <strong>Disable Scripts</strong> on. If it stays cool with
+          scripts off, the work was in the scripts; if it stays hot, video is the likelier cause and no
+          content blocker can stop decoding.
+        </p>
+
+        <h2>What none of it can fix</h2>
+        <ul>
+          <li>
+            <strong>Video decoding.</strong> A content blocker can stop a video from loading, but if
+            you are watching one, the phone will warm up. That is the hardware doing its job.
+          </li>
+          <li>
+            <strong>A weak signal.</strong> The radio works harder and heats the phone more. Nothing
+            on the page is at fault.
+          </li>
+          <li>
+            <strong>Brightness.</strong> The screen is a heat source on its own, and lowering it helps
+            more than any switch.
+          </li>
+          <li>
+            <strong>Charging while browsing.</strong> Charging already warms the phone; add a busy
+            page and the two effects compound.
+          </li>
+        </ul>
+        <p>
+          What the switches do is remove specific causes where they exist. That is a narrower promise
+          than “your phone will stop getting hot”, and it is the one that holds.
+        </p>
+
+        <h2>If the phone is still hot</h2>
+        <p>
+          Check these in order:
+        </p>
+        <ol>
+          <li>
+            <strong>The extension is on in Safari.</strong> The 30-second check is
+            <a href="why-safari-ad-blocker-not-working.html">in this post</a>.
+          </li>
+          <li>
+            <strong>Block Miners is on.</strong> Look in <strong>Other Settings</strong>; a reinstall
+            can leave it off.
+          </li>
+          <li>
+            <strong>The page is not playing video.</strong> Autoplaying media is the usual culprit,
+            and it is the site’s choice.
+          </li>
+          <li>
+            <strong>The site is not paused.</strong> A paused site in the <strong>Custom</strong> tab
+            is not being filtered at all.
+          </li>
+          <li>
+            <strong>You are in Safari.</strong> An in-app browser gets no filtering, so heat there is
+            the app’s page as-is.
+          </li>
+        </ol>
+
+        <h2>Frequently asked questions</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Is a hot iPhone always a mining page?</summary>
+            <div class="answer">
+              <p>No. Video decoding, heavy scripts and a screen left at full brightness heat a phone
+              more often than mining does. <strong>Block Miners</strong> covers the specific case; the
+              other work needs the other switches, or closing the tab.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>What does Block Miners actually block?</summary>
+            <div class="answer">
+              <p>Scripts known to run cryptocurrency mining in the browser. It is a rule list, like the
+              rest of AdFence: it stops the requests it recognises and does nothing about JavaScript
+              that is merely inefficient.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Should I turn off scripts everywhere to save battery?</summary>
+            <div class="answer">
+              <p><strong>Disable Scripts</strong> is a broad switch and many sites will not work with
+              it on. Use it as a temporary measure on a page that misbehaves, not as a permanent
+              setting.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Will blocking images help?</summary>
+            <div class="answer">
+              <p>It reduces data and radio activity, which matters on a weak connection, but it changes
+              how pages look. It is a trade-off, not a default recommendation.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does the phone cool down immediately?</summary>
+            <div class="answer">
+              <p>Not always. The work stops as soon as the page is reloaded without it, but the case
+              has to shed the heat it already produced, which takes a few minutes.</p>
+            </div>
+          </details>
+        </div>
+
+      
