@@ -38,6 +38,9 @@
   contact address.
 - [Blog](https://adfence.mxcode.com/blog.html): Notes on how Safari content
   blocking actually behaves.
+- [How to hide comments on iPhone Safari](https://adfence.mxcode.com/blog/how-to-hide-comments-on-iphone-safari.html):
+  The Hide Comments switch, the one-site Whitelist Comments exception for forums,
+  and how it differs from Distractions.
 - [Why does a website make my iPhone hot?](https://adfence.mxcode.com/blog/why-does-a-website-make-my-iphone-hot.html):
   What heats a phone on one page, what Block Miners, Disable Scripts and Block
   Images each remove, and which causes no content blocker can touch.

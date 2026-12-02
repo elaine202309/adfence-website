@@ -1,0 +1,162 @@
+
+
+        <p>
+          Comment sections arrived as a way to keep readers on a page. They have since grown into
+          threads with sorting controls, reply editors, notification prompts and often their own ad
+          slots — several screens of page that have nothing to do with what you came to read. AdFence
+          has a switch for exactly that block: <strong>Hide Comments</strong>.
+        </p>
+
+        <p>
+          It works the way the other page-level switches do. The rule list names the containers that
+          hold comment threads and reply boxes; Safari hides them as the page renders. Nothing is
+          blocked at the network level, and the article itself is untouched.
+        </p>
+
+        <h2>Turning it on</h2>
+        <ol>
+          <li>Open AdFence and stay on the <strong>General</strong> tab.</li>
+          <li>Under <strong>Other Settings</strong>, switch on <strong>Hide Comments</strong>.</li>
+          <li>Return to Safari and reload the page.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="AdFence's Other Settings list on iPhone: Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons and Custom Web Fonts, each with its own switch."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Hide Comments sits with the other page-level switches, just below Distractions.
+          </figcaption>
+        </figure>
+
+        <h2>Where it helps, and where it gets in the way</h2>
+        <p>
+          On a news site, a recipe page or a product review, the comment thread is optional material
+          and hiding it is a pure gain. On a forum, a Q&amp;A site or a community page, the discussion
+          <em>is</em> the page — and a rule that hides comment containers will hide the thing you were
+          looking for. That is why the app has a per-site exception for it.
+        </p>
+        <p>
+          Open <strong>Site Settings</strong> for the address, and under
+          <strong>Site Overrides</strong> switch on <strong>Whitelist Comments</strong>. Comments stay
+          visible on that site; every other site keeps them hidden. The entry stays until you remove
+          it, so it is worth checking the <strong>Custom</strong> tab after a few months.
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence's Site Settings sheet for one website, with Pause Blocking at the top and the Site Overrides list below, including Whitelist Comments."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Whitelist Comments brings the thread back for one address only.
+          </figcaption>
+        </figure>
+
+        <h2>What it does not do</h2>
+        <ul>
+          <li>
+            <strong>It does not silence a comment system inside an app.</strong> Comments drawn inside
+            an app run in that app, and Safari extensions do not reach them.
+          </li>
+          <li>
+            <strong>It does not decide what is a comment.</strong> The rules match known containers. A
+            site that renames them will keep its thread until the next list update, and a site that
+            places replies in a new wrapper is the same case.
+          </li>
+          <li>
+            <strong>It is not the switch for chat bubbles.</strong> A floating “chat with us” widget or
+            a sticky share bar belongs to <strong>Distractions</strong>. If the wrong thing
+            disappears, the two are worth telling apart.
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>Embedded comment services</h2>
+        <p>
+          Many sites rent their comment system — Disqus and similar services render an iframe or a
+          script-built block near the end of the article. Those are page elements too, so they are part
+          of what this switch targets. When one survives, it is usually because the site changed the
+          wrapper after the rules were written; the next update is what catches it.
+        </p>
+
+        <h2>If comments still appear</h2>
+        <p>
+          Check these in order — the first three solve most cases:
+        </p>
+        <ol>
+          <li>
+            <strong>The extension is on in Safari.</strong> The 30-second check is
+            <a href="why-safari-ad-blocker-not-working.html">in this post</a>.
+          </li>
+          <li>
+            <strong>Hide Comments is on.</strong> Look in <strong>Other Settings</strong>; a reinstall
+            can leave it off.
+          </li>
+          <li>
+            <strong>The master switch is on.</strong> <strong>Blocking</strong> at the top of the
+            <strong>General</strong> tab has to be on, or every extension loads an empty rule list.
+          </li>
+          <li>
+            <strong>The site is whitelisted for comments.</strong> <strong>Whitelist Comments</strong>
+            in <strong>Site Settings</strong> deliberately shows them.
+          </li>
+          <li>
+            <strong>The thread is drawn by an app.</strong> Comments inside an app are outside Safari's
+            reach.
+          </li>
+        </ol>
+
+        <h2>Frequently asked questions</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Does Hide Comments break a forum where comments are the content?</summary>
+            <div class="answer">
+              <p>It can, because a forum’s discussion is the page. Open <strong>Site Settings</strong>
+              for that address and switch on <strong>Whitelist Comments</strong> under
+              <strong>Site Overrides</strong>; comments stay visible there and hidden everywhere
+              else.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does it hide Disqus or other embedded comment systems?</summary>
+            <div class="answer">
+              <p>Usually yes, because the embedded block is a page element like any other. Where it does
+              not, the site’s markup has changed and the next rule update is what catches it.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Will reader replies to a poll or quiz disappear too?</summary>
+            <div class="answer">
+              <p>Possibly, since the reply list sits in the same block as comments on some sites. If a
+              page needs its replies, whitelist comments for that one site.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Is this the same switch as Distractions?</summary>
+            <div class="answer">
+              <p>No. <strong>Distractions</strong> hides floating widgets, chat bubbles and sticky
+              controls; <strong>Hide Comments</strong> targets comment threads and reply boxes. They are
+              separate switches.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does hiding comments make pages load faster?</summary>
+            <div class="answer">
+              <p>Often a little: the thread, its scripts and often a few ad slots are not rendered. It
+              is not a speed feature, though — the visible gain is the page itself, shorter and
+              quieter.</p>
+            </div>
+          </details>
+        </div>
+
+      

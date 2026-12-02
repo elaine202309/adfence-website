@@ -1,0 +1,159 @@
+        <p>
+          댓글 영역은 독자를 페이지에 붙잡아 두려고 생겨났습니다. 그 뒤로는 정렬 컨트롤, 답글 편집기,
+          알림 안내, 그리고 종종 자체 광고 지면까지 갖춘 긴 블록이 되었습니다 — 읽으러 온 내용과는
+          아무 관련 없는 화면이 여러 개 이어집니다. AdFence에는 바로 그 블록을 위한 스위치가 있습니다.
+          <strong>Hide Comments</strong>입니다.
+        </p>
+
+        <p>
+          다른 페이지 단위 스위치와 같은 방식으로 동작합니다. 규칙 목록이 댓글 스레드와 답글 상자를
+          담는 컨테이너를 지정하고, Safari가 페이지를 그리면서 숨깁니다. 네트워크 계층에서 막히는
+          것은 없고, 기사 자체는 전혀 영향을 받지 않습니다.
+        </p>
+
+        <h2>켜기</h2>
+        <ol>
+          <li>AdFence를 열고 <strong>General</strong> 탭에 그대로 있습니다.</li>
+          <li><strong>Other Settings</strong>에서 <strong>Hide Comments</strong>를 켭니다.</li>
+          <li>Safari로 돌아가 페이지를 새로고침합니다.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="iPhone의 AdFence Other Settings 목록: Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons, Custom Web Fonts가 각각 별도 스위치로 있음."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Hide Comments는 페이지 단위 스위치들과 함께, Distractions 바로 아래에 있습니다.
+          </figcaption>
+        </figure>
+
+        <h2>도움이 되는 곳과 방해가 되는 곳</h2>
+        <p>
+          뉴스 사이트, 레시피, 제품 리뷰에서는 댓글 스레드가 있어도 그만인 요소이고 숨기면 순수한
+          이득입니다. 포럼, Q&amp;A 사이트, 커뮤니티 페이지에서는 토론<em>이 곧</em> 페이지입니다 —
+          댓글 컨테이너를 숨기는 규칙은 찾고 있던 것까지 숨깁니다. 그래서 앱에는 사이트별 예외가
+          있습니다.
+        </p>
+        <p>
+          그 주소의 <strong>Site Settings</strong>를 열고 <strong>Site Overrides</strong>에서
+          <strong>Whitelist Comments</strong>를 켭니다. 그 사이트에서는 댓글이 보이고, 다른 모든
+          사이트에서는 계속 숨겨집니다. 항목은 삭제할 때까지 남으므로 몇 달 뒤에
+          <strong>Custom</strong> 탭을 확인해 볼 만합니다.
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence의 단일 사이트 Site Settings 시트: 위쪽에 Pause Blocking, 아래에 Site Overrides 목록이 있고 Whitelist Comments가 포함되어 있음."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Whitelist Comments는 주소 하나에만 스레드를 되살립니다.
+          </figcaption>
+        </figure>
+
+        <h2>하지 않는 일</h2>
+        <ul>
+          <li>
+            <strong>앱 안의 댓글 시스템은 막지 못합니다.</strong> 앱 안에서 그려지는 댓글은 그 앱에서
+            돌고, Safari 확장 프로그램은 거기에 닿지 않습니다.
+          </li>
+          <li>
+            <strong>무엇이 댓글인지 판단하지 않습니다.</strong> 규칙은 알려진 컨테이너에 맞춥니다.
+            이름을 바꾼 사이트는 다음 목록 업데이트까지 스레드가 남고, 답글을 새 래퍼에 넣은
+            사이트도 마찬가지입니다.
+          </li>
+          <li>
+            <strong>채팅 풍선용 스위치가 아닙니다.</strong> 떠 있는 ‘채팅 상담’ 위젯이나 고정된
+            공유 바는 <strong>Distractions</strong> 담당입니다. 사라진 것이 다른 것이라면 둘을
+            구분해 둘 가치가 있습니다.
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>내장 댓글 서비스</h2>
+        <p>
+          많은 사이트가 댓글 시스템을 빌려 씁니다. Disqus 같은 서비스가 기사 끝 근처에 iframe이나
+          스크립트로 만든 블록을 그립니다. 그것도 페이지 요소이므로 이 스위치의 대상입니다. 남는
+          경우는 보통 규칙을 쓴 뒤 사이트가 래퍼를 바꿨기 때문이고, 다음 업데이트가 따라잡습니다.
+        </p>
+
+        <h2>댓글이 여전히 보인다면</h2>
+        <p>
+          다음 순서로 확인하세요 — 앞의 세 가지로 대부분 해결됩니다.
+        </p>
+        <ol>
+          <li>
+            <strong>Safari에서 확장 프로그램이 켜져 있음.</strong> 30초 점검은
+            <a href="why-safari-ad-blocker-not-working.html">이 글</a>에 있습니다.
+          </li>
+          <li>
+            <strong>Hide Comments가 켜져 있음.</strong> <strong>Other Settings</strong>를 보세요.
+            재설치로 꺼져 있을 수 있습니다.
+          </li>
+          <li>
+            <strong>기본 스위치가 켜져 있음.</strong> <strong>General</strong> 탭 맨 위의
+            <strong>Blocking</strong>이 켜져 있어야 합니다. 그렇지 않으면 모든 확장 프로그램이 빈
+            규칙 목록을 불러옵니다.
+          </li>
+          <li>
+            <strong>사이트에 댓글이 허용됨.</strong> <strong>Site Settings</strong>의
+            <strong>Whitelist Comments</strong>가 일부러 보여 주고 있습니다.
+          </li>
+          <li>
+            <strong>스레드를 앱이 그리고 있음.</strong> 앱 안의 댓글은 Safari의 손이 닿지 않는
+            곳에 있습니다.
+          </li>
+        </ol>
+
+        <h2>자주 묻는 질문</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>댓글이 곧 콘텐츠인 포럼이 깨지나요?</summary>
+            <div class="answer">
+              <p>그럴 수 있습니다. 포럼의 토론이 곧 페이지이기 때문입니다. 그 주소의
+              <strong>Site Settings</strong>를 열고 <strong>Site Overrides</strong>에서
+              <strong>Whitelist Comments</strong>를 켜세요. 그 포럼에서는 댓글이 보이고 다른 곳에서는
+              계속 숨겨집니다.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Disqus 같은 내장 댓글 시스템도 숨기나요?</summary>
+            <div class="answer">
+              <p>대개 숨깁니다. 내장 블록도 다른 페이지 요소와 같기 때문입니다. 숨기지 못할 때는
+              사이트의 마크업이 바뀐 것이고, 다음 규칙 업데이트가 따라잡습니다.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>투표나 퀴즈에 달린 독자 답글도 사라지나요?</summary>
+            <div class="answer">
+              <p>사라질 수 있습니다. 일부 사이트에서는 답글 목록이 댓글과 같은 블록에 있기 때문입니다.
+              그 답글이 필요한 페이지라면 그 한 사이트만 댓글을 허용하세요.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Distractions와 같은 스위치인가요?</summary>
+            <div class="answer">
+              <p>아니요. <strong>Distractions</strong>는 떠 있는 위젯, 채팅 풍선, 고정된 컨트롤을
+              숨기고, <strong>Hide Comments</strong>는 댓글 스레드와 답글 상자를 대상으로 합니다.
+              별개의 스위치입니다.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>댓글을 숨기면 페이지가 더 빨리 로드되나요?</summary>
+            <div class="answer">
+              <p>종종 조금 빨라집니다. 스레드와 그 스크립트, 그리고 흔히 몇 개의 광고 지면이 그려지지
+              않습니다. 다만 속도 기능은 아닙니다 — 눈에 보이는 이득은 페이지 자체가 짧고 조용해지는
+              것입니다.</p>
+            </div>
+          </details>
+        </div>
+

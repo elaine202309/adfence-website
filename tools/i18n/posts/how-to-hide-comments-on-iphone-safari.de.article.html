@@ -1,0 +1,163 @@
+        <p>
+          Kommentarbereiche entstanden, um Leser auf einer Seite zu halten. Inzwischen sind sie zu
+          Threads mit Sortiersteuerung, Antwort-Editoren, Benachrichtigungshinweisen und oft eigenen
+          Werbeplätzen gewachsen — mehrere Bildschirmlängen, die nichts mit dem zu tun haben, was Sie
+          lesen wollten. AdFence hat dafür einen Schalter: <strong>Hide Comments</strong>.
+        </p>
+
+        <p>
+          Er funktioniert wie die anderen Schalter auf Seitenebene. Die Regelliste benennt die
+          Container, die Kommentar-Threads und Antwortfelder enthalten; Safari blendet sie beim Rendern
+          aus. Auf Netzwerkebene wird nichts blockiert, und der Artikel selbst bleibt unberührt.
+        </p>
+
+        <h2>Einschalten</h2>
+        <ol>
+          <li>Öffnen Sie AdFence und bleiben Sie im Tab <strong>General</strong>.</li>
+          <li>Schalten Sie unter <strong>Other Settings</strong> <strong>Hide Comments</strong> ein.</li>
+          <li>Kehren Sie zu Safari zurück und laden Sie die Seite neu.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="Die Liste Other Settings in AdFence auf dem iPhone: Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons und Custom Web Fonts, jeweils mit eigenem Schalter."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Hide Comments steht bei den anderen Schaltern auf Seitenebene, direkt unter Distractions.
+          </figcaption>
+        </figure>
+
+        <h2>Wo er hilft und wo er im Weg steht</h2>
+        <p>
+          Auf einer Nachrichtenseite, einem Rezept oder einem Produkttest ist der Kommentar-Thread
+          freiwilliges Beiwerk, und ihn auszublenden ist reiner Gewinn. In einem Forum, auf einer
+          Frage-Antwort-Seite oder einer Community-Seite <em>ist</em> die Diskussion die Seite — und eine
+          Regel, die Kommentar-Container ausblendet, blendet das aus, wonach Sie gesucht haben. Deshalb
+          hat die App dafür eine Ausnahme pro Seite.
+        </p>
+        <p>
+          Öffnen Sie die <strong>Site Settings</strong> für die Adresse und schalten Sie unter
+          <strong>Site Overrides</strong> <strong>Whitelist Comments</strong> ein. Kommentare bleiben
+          auf dieser Seite sichtbar; überall sonst bleiben sie ausgeblendet. Der Eintrag bleibt, bis Sie
+          ihn entfernen, ein Blick in den Tab <strong>Custom</strong> nach einigen Monaten lohnt sich.
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="Das Blatt Site Settings von AdFence für eine Website: oben Pause Blocking, darunter die Liste Site Overrides mit Whitelist Comments."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Whitelist Comments holt den Thread für eine einzige Adresse zurück.
+          </figcaption>
+        </figure>
+
+        <h2>Was er nicht tut</h2>
+        <ul>
+          <li>
+            <strong>Er stellt ein Kommentarsystem in einer App nicht still.</strong> Kommentare, die in
+            einer App gezeichnet werden, laufen in dieser App, und Safari-Erweiterungen kommen dort
+            nicht hin.
+          </li>
+          <li>
+            <strong>Er entscheidet nicht, was ein Kommentar ist.</strong> Die Regeln passen zu bekannten
+            Containern. Eine Seite, die sie umbenennt, behält ihren Thread bis zum nächsten
+            Listen-Update; dasselbe gilt für eine Seite, die Antworten in einen neuen Wrapper legt.
+          </li>
+          <li>
+            <strong>Er ist nicht der Schalter für Chatblasen.</strong> Ein schwebendes „Chatten Sie mit
+            uns“-Widget oder eine klebende Teilen-Leiste gehört zu <strong>Distractions</strong>. Wenn
+            das Falsche verschwindet, lohnt es sich, die beiden zu unterscheiden.
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>Eingebettete Kommentardienste</h2>
+        <p>
+          Viele Seiten mieten ihr Kommentarsystem — Disqus und ähnliche Dienste rendern einen iframe
+          oder einen skriptgebauten Block am Ende des Artikels. Auch das sind Seitenelemente, also Teil
+          dessen, was dieser Schalter anvisiert. Wenn eines überlebt, liegt es meist daran, dass die
+          Seite den Wrapper nach dem Schreiben der Regeln geändert hat; das nächste Update fängt es ein.
+        </p>
+
+        <h2>Wenn Kommentare trotzdem erscheinen</h2>
+        <p>
+          Prüfen Sie der Reihe nach — die ersten drei lösen die meisten Fälle:
+        </p>
+        <ol>
+          <li>
+            <strong>Die Erweiterung ist in Safari eingeschaltet.</strong> Die Prüfung in 30 Sekunden
+            steht <a href="why-safari-ad-blocker-not-working.html">in diesem Beitrag</a>.
+          </li>
+          <li>
+            <strong>Hide Comments ist an.</strong> Sehen Sie in den <strong>Other Settings</strong> nach;
+            eine Neuinstallation kann ihn ausschalten.
+          </li>
+          <li>
+            <strong>Der Hauptschalter ist an.</strong> <strong>Blocking</strong> oben im Tab
+            <strong>General</strong> muss eingeschaltet sein, sonst lädt jede Erweiterung eine leere
+            Regelliste.
+          </li>
+          <li>
+            <strong>Die Seite hat Kommentare erlaubt.</strong> <strong>Whitelist Comments</strong> in
+            den <strong>Site Settings</strong> zeigt sie absichtlich.
+          </li>
+          <li>
+            <strong>Der Thread wird von einer App gezeichnet.</strong> Kommentare in einer App liegen
+            außerhalb der Reichweite von Safari.
+          </li>
+        </ol>
+
+        <h2>Häufig gestellte Fragen</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Bricht Hide Comments ein Forum, in dem Kommentare der Inhalt sind?</summary>
+            <div class="answer">
+              <p>Das kann passieren, denn die Diskussion eines Forums ist die Seite. Öffnen Sie die
+              <strong>Site Settings</strong> für diese Adresse und schalten Sie
+              <strong>Whitelist Comments</strong> unter <strong>Site Overrides</strong> ein; dort
+              bleiben Kommentare sichtbar und überall sonst ausgeblendet.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Blendet er Disqus oder andere eingebettete Kommentarsysteme aus?</summary>
+            <div class="answer">
+              <p>Meist ja, denn der eingebettete Block ist ein Seitenelement wie jedes andere. Wo nicht,
+              hat sich das Markup der Seite geändert, und das nächste Regel-Update fängt es ein.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Verschwinden auch Leserantworten unter einer Umfrage?</summary>
+            <div class="answer">
+              <p>Möglicherweise, weil die Antwortliste auf manchen Seiten im selben Block wie die
+              Kommentare sitzt. Wenn eine Seite ihre Antworten braucht, erlauben Sie Kommentare für
+              genau diese Seite.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Ist das derselbe Schalter wie Distractions?</summary>
+            <div class="answer">
+              <p>Nein. <strong>Distractions</strong> blendet schwebende Widgets, Chatblasen und klebende
+              Steuerelemente aus; <strong>Hide Comments</strong> zielt auf Kommentar-Threads und
+              Antwortfelder. Es sind getrennte Schalter.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Laden Seiten schneller, wenn Kommentare ausgeblendet sind?</summary>
+            <div class="answer">
+              <p>Oft etwas: Der Thread, seine Skripte und häufig einige Werbeplätze werden nicht
+              gerendert. Es ist aber keine Geschwindigkeitsfunktion — der sichtbare Gewinn ist die Seite
+              selbst, kürzer und ruhiger.</p>
+            </div>
+          </details>
+        </div>
+

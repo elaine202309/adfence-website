@@ -1,0 +1,148 @@
+        <p>
+          留言區最初是為了把讀者留在頁面上。後來它們長成了帶排序控制項、回覆編輯器、通知提示，還常常
+          自帶廣告版位的一整塊 —— 好幾螢幕和你來讀的內容毫無關係的東西。AdFence 有專門針對這一塊的
+          開關：<strong>Hide Comments</strong>。
+        </p>
+
+        <p>
+          它和其他頁面級開關的運作方式一樣。規則列表裡寫著裝留言串和回覆框的容器；Safari 在頁面
+          繪製時把它們隱藏起來。網路層面什麼都沒有被攔，文章本身也完全不受影響。
+        </p>
+
+        <h2>開啟它</h2>
+        <ol>
+          <li>開啟 AdFence，留在 <strong>General</strong> 標籤頁。</li>
+          <li>在 <strong>Other Settings</strong> 下開啟 <strong>Hide Comments</strong>。</li>
+          <li>回到 Safari，重新載入頁面。</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="iPhone 上 AdFence 的 Other Settings 列表：Block Adult Sites、Hide Cookie Notices、Block Pop-ups、App Banners、Distractions、Hide Comments、Block Social Buttons 和 Custom Web Fonts，每項各有一個開關。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Hide Comments 和其他頁面級開關放在一起，就在 Distractions 下方。
+          </figcaption>
+        </figure>
+
+        <h2>它在哪裡有用，在哪裡擋路</h2>
+        <p>
+          在新聞站、食譜頁或商品評測裡，留言區是可看可不看的附加內容，隱藏它是純粹的收益。但在論壇、
+          問答站或社群頁面，討論<em>就是</em>頁面本身 —— 一條隱藏留言容器的規則，會把你要找的東西
+          一起藏掉。所以 App 給它留了一個按網站的例外。
+        </p>
+        <p>
+          開啟該位址的 <strong>Site Settings</strong>，在 <strong>Site Overrides</strong> 下開啟
+          <strong>Whitelist Comments</strong>。那個網站的留言保持可見，其他所有網站繼續隱藏。項目
+          會一直保留到你刪除，所以過幾個月值得去 <strong>Custom</strong> 標籤頁看一眼。
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence 針對單一網站的 Site Settings 面板：頂部是 Pause Blocking，下面是 Site Overrides 列表，其中有 Whitelist Comments。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Whitelist Comments 只把一個位址的留言串放回來。
+          </figcaption>
+        </figure>
+
+        <h2>它做不到的事</h2>
+        <ul>
+          <li>
+            <strong>它管不到 App 裡的留言系統。</strong> App 裡畫出來的留言在那個 App 裡執行，
+            Safari 擴充功能夠不到。
+          </li>
+          <li>
+            <strong>它不判斷什麼算留言。</strong> 規則比對的是已知的容器。改了容器名字的網站會一直
+            保留留言串，直到下一次列表更新；把回覆放進新包裝層的網站同理。
+          </li>
+          <li>
+            <strong>它不是聊天小工具的開關。</strong> 浮動的「聯絡我們」聊天窗或吸附的分享列屬於
+            <strong>Distractions</strong>。如果消失的不是你要的東西，值得把兩者分清楚。
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>嵌入式留言服務</h2>
+        <p>
+          很多網站的留言系統是租來的 —— Disqus 之類的服務會在文章末尾繪製一個 iframe 或腳本產生的
+          區塊。它們同樣是頁面元素，所以也在這個開關的範圍內。有漏網的時候，通常是網站在規則寫好之後
+          改了包裝層；下一次更新會補上。
+        </p>
+
+        <h2>留言還在出現</h2>
+        <p>
+          按順序檢查 —— 前三項能解決大多數情況：
+        </p>
+        <ol>
+          <li>
+            <strong>Safari 裡的擴充功能開著。</strong> 30 秒檢查寫在這
+            <a href="why-safari-ad-blocker-not-working.html">篇文章裡</a>。
+          </li>
+          <li>
+            <strong>Hide Comments 開著。</strong> 去 <strong>Other Settings</strong> 看一眼；重裝
+            可能讓它變成關閉。
+          </li>
+          <li>
+            <strong>總開關開著。</strong> <strong>General</strong> 標籤頁頂部的
+            <strong>Blocking</strong> 必須開啟，否則所有擴充功能載入的都是空規則列表。
+          </li>
+          <li>
+            <strong>網站被放行了留言。</strong> <strong>Site Settings</strong> 裡的
+            <strong>Whitelist Comments</strong> 會故意顯示它們。
+          </li>
+          <li>
+            <strong>留言串是 App 畫的。</strong> App 裡的留言不在 Safari 的觸及範圍內。
+          </li>
+        </ol>
+
+        <h2>常見問題</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Hide Comments 會讓留言即內容的論壇壞掉嗎？</summary>
+            <div class="answer">
+              <p>有可能，因為論壇的討論就是頁面。開啟該位址的 <strong>Site Settings</strong>，在
+              <strong>Site Overrides</strong> 下開啟 <strong>Whitelist Comments</strong>；那裡留言
+              保持可見，其他地方繼續隱藏。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>它會隱藏 Disqus 之類的嵌入式留言系統嗎？</summary>
+            <div class="answer">
+              <p>通常可以，因為嵌入的區塊和其他頁面元素一樣。做不到的時候，是網站的標記變了，下一次
+              規則更新會補上。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>投票或小測驗下面的讀者回覆也會消失嗎？</summary>
+            <div class="answer">
+              <p>可能會，因為在有些網站上，回覆列表和留言在同一個區塊裡。如果某個頁面需要它的回覆，
+              給那一個網站放行留言即可。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>它和 Distractions 是同一個開關嗎？</summary>
+            <div class="answer">
+              <p>不是。<strong>Distractions</strong> 隱藏浮動小工具、聊天泡泡和吸附控制項；
+              <strong>Hide Comments</strong> 針對留言串和回覆框。它們是各自獨立的開關。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>隱藏留言會讓頁面載入更快嗎？</summary>
+            <div class="answer">
+              <p>常常會快一點：留言串、它的腳本，往往還有幾個廣告版位都不會被繪製。但它不是加速
+              功能 —— 看得見的收益是頁面本身變短、變安靜。</p>
+            </div>
+          </details>
+        </div>
+

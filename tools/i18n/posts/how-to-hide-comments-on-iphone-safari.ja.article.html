@@ -1,0 +1,161 @@
+        <p>
+          コメント欄は、読者をページにつなぎとめるために生まれました。いまでは並べ替えの操作、返信
+          エディタ、通知の案内、そしてしばしば独自の広告枠まで備えた長いブロックになり、読みに来た
+          内容とは関係のない画面が何個も続くことになります。AdFence には、まさにそのブロックのための
+          スイッチがあります。<strong>Hide Comments</strong> です。
+        </p>
+
+        <p>
+          ほかのページ単位のスイッチと同じ仕組みです。ルールリストがコメントのスレッドと返信欄を
+          入れるコンテナを指定し、Safari がページの描画時に隠します。ネットワーク層では何も
+          ブロックされず、記事そのものは影響を受けません。
+        </p>
+
+        <h2>オンにする</h2>
+        <ol>
+          <li>AdFence を開き、<strong>General</strong> タブのままでいます。</li>
+          <li><strong>Other Settings</strong> で <strong>Hide Comments</strong> をオンにします。</li>
+          <li>Safari に戻ってページを再読み込みします。</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="iPhone の AdFence の Other Settings 一覧：Block Adult Sites、Hide Cookie Notices、Block Pop-ups、App Banners、Distractions、Hide Comments、Block Social Buttons、Custom Web Fonts が、それぞれ独立したスイッチで並んでいる。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Hide Comments はページ単位のスイッチと並び、Distractions のすぐ下にあります。
+          </figcaption>
+        </figure>
+
+        <h2>役に立つ場所と、邪魔になる場所</h2>
+        <p>
+          ニュースサイト、レシピ、商品レビューでは、コメント欄はあってもなくてもよい要素で、隠せば
+          純粋な利得です。フォーラム、Q&amp;A サイト、コミュニティのページでは、議論<em>そのもの</em>
+          がページです —— コメントのコンテナを隠すルールは、探していたものを一緒に隠します。だから
+          App にはサイト単位の例外があります。
+        </p>
+        <p>
+          そのアドレスの <strong>Site Settings</strong> を開き、<strong>Site Overrides</strong> で
+          <strong>Whitelist Comments</strong> をオンにします。そのサイトではコメントが表示された
+          まま、ほかのすべてのサイトでは隠されたままです。項目は削除するまで残るので、数か月後に
+          <strong>Custom</strong> タブを見ておく価値があります。
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence の 1 サイト用 Site Settings シート：上部に Pause Blocking、その下に Site Overrides の一覧があり、Whitelist Comments が含まれる。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Whitelist Comments は 1 つのアドレスだけスレッドを戻します。
+          </figcaption>
+        </figure>
+
+        <h2>できないこと</h2>
+        <ul>
+          <li>
+            <strong>アプリの中のコメントシステムは止められません。</strong> アプリ内で描かれる
+            コメントはそのアプリで動いており、Safari の機能拡張は届きません。
+          </li>
+          <li>
+            <strong>何がコメントかを判断はしません。</strong> ルールは既知のコンテナに一致します。
+            名前を変えたサイトは次のリスト更新までスレッドが残り、返信を新しいラッパーに入れた
+            サイトも同じです。
+          </li>
+          <li>
+            <strong>チャットの吹き出し用のスイッチではありません。</strong> 浮いている「チャットで
+            問い合わせ」や固定された共有バーは <strong>Distractions</strong> の担当です。消えたのが
+            違うものなら、この二つを区別しておく価値があります。
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>埋め込み型のコメントサービス</h2>
+        <p>
+          多くのサイトはコメントシステムを借りています。Disqus などのサービスは、記事の末尾近くに
+          iframe やスクリプトが組み立てたブロックを描きます。それもページ要素なので、このスイッチの
+          対象に入ります。残ってしまうときは、ルールを書いた後にサイトがラッパーを変えたのが
+          たいていの理由で、次の更新が追いつきます。
+        </p>
+
+        <h2>それでもコメントが出る場合</h2>
+        <p>
+          次の順に確認してください —— 最初の 3 つでほとんどのケースは解決します。
+        </p>
+        <ol>
+          <li>
+            <strong>Safari の拡張機能がオン。</strong> 30 秒でできる確認は
+            <a href="why-safari-ad-blocker-not-working.html">こちらの記事</a>にあります。
+          </li>
+          <li>
+            <strong>Hide Comments がオン。</strong> <strong>Other Settings</strong> を見てください。
+            再インストールでオフになっていることがあります。
+          </li>
+          <li>
+            <strong>総合スイッチがオン。</strong> <strong>General</strong> タブ上部の
+            <strong>Blocking</strong> がオンでないと、どの拡張機能も空のルールリストを読み込み
+            ます。
+          </li>
+          <li>
+            <strong>サイトでコメントが許可されている。</strong> <strong>Site Settings</strong> の
+            <strong>Whitelist Comments</strong> は意図的に表示しています。
+          </li>
+          <li>
+            <strong>スレッドをアプリが描いている。</strong> アプリ内のコメントは Safari の届かない
+            場所にあります。
+          </li>
+        </ol>
+
+        <h2>よくある質問</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>コメントが内容そのもののフォーラムでも壊れますか？</summary>
+            <div class="answer">
+              <p>壊れることがあります。フォーラムの議論はページそのものだからです。そのアドレスの
+              <strong>Site Settings</strong> を開き、<strong>Site Overrides</strong> で
+              <strong>Whitelist Comments</strong> をオンにしてください。そのフォーラムではコメントが
+              表示され、ほかでは隠されたままです。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Disqus などの埋め込みコメントも隠せますか？</summary>
+            <div class="answer">
+              <p>たいていは隠せます。埋め込みブロックもほかのページ要素と同じだからです。隠せない
+              ときはサイトのマークアップが変わっていて、次のルール更新が追いつきます。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>アンケートやクイズへの読者の返信も消えますか？</summary>
+            <div class="answer">
+              <p>消えることがあります。サイトによっては返信の一覧がコメントと同じブロックに
+              入っているためです。その返信が必要なページなら、その 1 サイトだけコメントを許可して
+              ください。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Distractions と同じスイッチですか？</summary>
+            <div class="answer">
+              <p>いいえ。<strong>Distractions</strong> は浮遊するウィジェット、チャットの吹き出し、
+              固定された操作要素を隠します。<strong>Hide Comments</strong> はコメントスレッドと
+              返信欄を対象にします。別々のスイッチです。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>コメントを隠すとページは速くなりますか？</summary>
+            <div class="answer">
+              <p>少し速くなることが多いです。スレッドとそのスクリプト、しばしばいくつかの広告枠が
+              描画されなくなります。ただし速度のための機能ではありません —— 目に見える利点は
+              ページそのものが短く静かになることです。</p>
+            </div>
+          </details>
+        </div>
+

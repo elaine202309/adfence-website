@@ -139,6 +139,14 @@ const HOWTO_SHOTS = [
    checkPages() throws if the counts disagree. */
 const POSTS = [
   {
+    slug: 'how-to-hide-comments-on-iphone-safari',
+    url: 'blog/how-to-hide-comments-on-iphone-safari.html',
+    title: 'How to hide comments on iPhone Safari',
+    excerpt: 'Article comments, reply boxes and “load more” threads are page elements, and the Hide ' +
+      'Comments switch removes them — with a one-site exception for forums and Disqus.',
+    date: '2026-12-02'
+  },
+  {
     slug: 'why-does-a-website-make-my-iphone-hot',
     url: 'blog/why-does-a-website-make-my-iphone-hot.html',
     title: 'Why does a website make my iPhone hot?',

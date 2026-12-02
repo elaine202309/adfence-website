@@ -1,0 +1,163 @@
+        <p>
+          As secções de comentários nasceram para manter os leitores numa página. Desde então tornaram-se
+          fios com controlos de ordenação, editores de resposta, avisos de notificação e, muitas vezes,
+          os seus próprios espaços publicitários — vários ecrãs que nada têm a ver com o que veio ler. O
+          AdFence tem um interruptor para exatamente esse bloco: <strong>Hide Comments</strong>.
+        </p>
+
+        <p>
+          Funciona como os outros interruptores ao nível da página. A lista de regras nomeia os
+          contentores que guardam fios de comentários e caixas de resposta; o Safari esconde-os enquanto
+          a página é desenhada. Nada é bloqueado ao nível da rede, e o artigo em si fica intacto.
+        </p>
+
+        <h2>Ativá-lo</h2>
+        <ol>
+          <li>Abra o AdFence e fique no separador <strong>General</strong>.</li>
+          <li>Em <strong>Other Settings</strong>, ative <strong>Hide Comments</strong>.</li>
+          <li>Volte ao Safari e recarregue a página.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="A lista Other Settings do AdFence no iPhone: Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons e Custom Web Fonts, cada uma com o seu interruptor."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            O Hide Comments fica com os outros interruptores de página, logo abaixo de Distractions.
+          </figcaption>
+        </figure>
+
+        <h2>Onde ajuda e onde atrapalha</h2>
+        <p>
+          Num site de notícias, numa receita ou numa análise de produto, o fio de comentários é material
+          opcional e escondê-lo é um ganho puro. Num fórum, num site de perguntas e respostas ou numa
+          página de comunidade, a discussão <em>é</em> a página — e uma regra que esconde contentores de
+          comentários esconde aquilo que procurava. É por isso que a app tem uma exceção por site.
+        </p>
+        <p>
+          Abra as <strong>Site Settings</strong> do endereço e, em <strong>Site Overrides</strong>,
+          ative <strong>Whitelist Comments</strong>. Os comentários ficam visíveis nesse site; em todos
+          os outros continuam escondidos. A entrada permanece até a remover, por isso vale a pena olhar
+          para o separador <strong>Custom</strong> ao fim de alguns meses.
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="O painel Site Settings do AdFence para um site: Pause Blocking no topo e a lista Site Overrides abaixo, com Whitelist Comments."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            O Whitelist Comments devolve o fio a um único endereço.
+          </figcaption>
+        </figure>
+
+        <h2>O que não faz</h2>
+        <ul>
+          <li>
+            <strong>Não silencia um sistema de comentários dentro de uma app.</strong> Comentários
+            desenhados numa app correm nessa app, e as extensões do Safari não chegam lá.
+          </li>
+          <li>
+            <strong>Não decide o que é um comentário.</strong> As regras correspondem a contentores
+            conhecidos. Um site que os renomeie mantém o fio até à próxima atualização da lista, e o
+            mesmo acontece com um site que coloque as respostas num novo contentor.
+          </li>
+          <li>
+            <strong>Não é o interruptor dos balões de chat.</strong> Um widget «fale connosco» flutuante
+            ou uma barra de partilha fixa pertencem ao <strong>Distractions</strong>. Se desaparecer o
+            que não devia, vale a pena distinguir os dois.
+          </li>
+        </ul>
+
+<!--PROMO-->
+
+        <h2>Serviços de comentários incorporados</h2>
+        <p>
+          Muitos sites alugam o seu sistema de comentários — o Disqus e serviços semelhantes desenham um
+          iframe ou um bloco construído por script perto do fim do artigo. Também são elementos de
+          página, por isso fazem parte do que este interruptor visa. Quando um sobrevive, é geralmente
+          porque o site mudou o contentor depois de as regras terem sido escritas; a próxima atualização
+          apanha-o.
+        </p>
+
+        <h2>Se os comentários continuarem a aparecer</h2>
+        <p>
+          Verifique por esta ordem — os três primeiros resolvem a maioria dos casos:
+        </p>
+        <ol>
+          <li>
+            <strong>A extensão está ativa no Safari.</strong> A verificação de 30 segundos está
+            <a href="why-safari-ad-blocker-not-working.html">neste artigo</a>.
+          </li>
+          <li>
+            <strong>O Hide Comments está ativo.</strong> Veja em <strong>Other Settings</strong>; uma
+            reinstalação pode deixá-lo desligado.
+          </li>
+          <li>
+            <strong>O interruptor principal está ativo.</strong> <strong>Blocking</strong> no topo do
+            separador <strong>General</strong> tem de estar ligado, senão cada extensão carrega uma
+            lista de regras vazia.
+          </li>
+          <li>
+            <strong>O site tem comentários autorizados.</strong> O <strong>Whitelist Comments</strong>
+            nas <strong>Site Settings</strong> mostra-os de propósito.
+          </li>
+          <li>
+            <strong>O fio é desenhado por uma app.</strong> Comentários dentro de uma app estão fora do
+            alcance do Safari.
+          </li>
+        </ol>
+
+        <h2>Perguntas frequentes</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>O Hide Comments estraga um fórum em que os comentários são o conteúdo?</summary>
+            <div class="answer">
+              <p>Pode estragar, porque a discussão de um fórum é a página. Abra as
+              <strong>Site Settings</strong> desse endereço e ative <strong>Whitelist Comments</strong>
+              em <strong>Site Overrides</strong>; os comentários ficam visíveis lá e escondidos em todo
+              o resto.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Esconde o Disqus ou outros sistemas de comentários incorporados?</summary>
+            <div class="answer">
+              <p>Normalmente sim, porque o bloco incorporado é um elemento de página como qualquer
+              outro. Quando não esconde, a marcação do site mudou e a próxima atualização das regras
+              apanha-o.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>As respostas dos leitores a uma sondagem também desaparecem?</summary>
+            <div class="answer">
+              <p>Possivelmente, porque em alguns sites a lista de respostas fica no mesmo bloco dos
+              comentários. Se uma página precisa das suas respostas, permita os comentários só para esse
+              site.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>É o mesmo interruptor que Distractions?</summary>
+            <div class="answer">
+              <p>Não. O <strong>Distractions</strong> esconde widgets flutuantes, balões de chat e
+              controlos fixos; o <strong>Hide Comments</strong> visa fios de comentários e caixas de
+              resposta. São interruptores separados.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Esconder comentários torna as páginas mais rápidas?</summary>
+            <div class="answer">
+              <p>Muitas vezes um pouco: o fio, os seus scripts e frequentemente alguns espaços
+              publicitários não são desenhados. Mas não é uma funcionalidade de velocidade — o ganho
+              visível é a própria página, mais curta e mais calma.</p>
+            </div>
+          </details>
+        </div>
+
