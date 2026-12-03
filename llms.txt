@@ -26,10 +26,10 @@
   [Español (España)](https://adfence.mxcode.com/es/): The homepage, how-to page,
   support page and blog index exist in these nine languages — replace the slug
   in any of the three URLs below, e.g. /fr/how-to-use.html or /ja/support.html.
-  Every blog post below is also translated into all nine, at the same path
-  under each language, e.g. /de/blog/how-to-block-popup-ads-on-iphone-safari.html
-  or /ja/blog/why-safari-ad-blocker-not-working.html. The two legal pages are
-  English-only.
+  Blog posts are translated into these languages in batches, at the same path
+  under each language, e.g. /de/blog/how-to-block-popup-ads-on-iphone-safari.html.
+  Older posts are available in all nine; the newest posts may be English-only
+  until their translations go live. The two legal pages are English-only.
 - [How to use](https://adfence.mxcode.com/how-to-use.html): A screenshot-by-
   screenshot walkthrough — enable the extension in Safari, choose filters, and
   tune or pause blocking for a single site.
@@ -38,6 +38,10 @@
   contact address.
 - [Blog](https://adfence.mxcode.com/blog.html): Notes on how Safari content
   blocking actually behaves.
+- [How to block social buttons on iPhone Safari](https://adfence.mxcode.com/blog/how-to-block-social-buttons-on-iphone-safari.html):
+  Share rows and follow widgets are social-network embeds; the Block Social
+  Buttons switch hides them, with a per-site exception for social login.
+  (English; translations follow in batches.)
 - [How to hide comments on iPhone Safari](https://adfence.mxcode.com/blog/how-to-hide-comments-on-iphone-safari.html):
   The Hide Comments switch, the one-site Whitelist Comments exception for forums,
   and how it differs from Distractions.

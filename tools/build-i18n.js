@@ -139,6 +139,14 @@ const HOWTO_SHOTS = [
    checkPages() throws if the counts disagree. */
 const POSTS = [
   {
+    slug: 'how-to-block-social-buttons-on-iphone-safari',
+    url: 'blog/how-to-block-social-buttons-on-iphone-safari.html',
+    title: 'How to block social buttons on iPhone Safari',
+    excerpt: 'Share rows, follow widgets and embedded posts load scripts from social networks on ' +
+      'every page. The Block Social Buttons switch hides them, with a per-site exception.',
+    date: '2026-12-03'
+  },
+  {
     slug: 'how-to-hide-comments-on-iphone-safari',
     url: 'blog/how-to-hide-comments-on-iphone-safari.html',
     title: 'How to hide comments on iPhone Safari',
@@ -277,8 +285,17 @@ function languageMenu(slug, page, up) {
     '      </details>';
 }
 
+/* Blog posts are translated in batches, so their hreflang list must only name
+   languages that actually have a translation — otherwise it points at 404s
+   until the next batch ships. Other pages exist in every language. */
 function alternates(page) {
-  const rows = LANGS.map(function (l) {
+  const m = /^blog\/(.+)\.html$/.exec(page);
+  const langs = m
+    ? LANGS.filter(function (l) {
+        return l.slug === '' || fs.existsSync(postJsonPath(l.slug, { slug: m[1] }));
+      })
+    : LANGS;
+  const rows = langs.map(function (l) {
     return '<link rel="alternate" hreflang="' + l.code + '" href="' + urlFor(l.slug, page) + '">';
   });
   rows.push('<link rel="alternate" hreflang="x-default" href="' + urlFor('', page) + '">');

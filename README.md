@@ -274,13 +274,15 @@ is both a legal problem and an App Store rejection risk.
    and `readTime` — to all nine `tools/i18n/pages/*.json`, then re-run the
    generator. The build throws if the counts disagree, which is the only thing
    stopping the nine localized blog indexes from going stale.
-7. Optionally translate it. Add `<slug>.<lang>.json` and
-   `<slug>.<lang>.article.html` to `tools/i18n/posts/` (start from
-   `_source-en.html`) and re-run the generator: it writes
-   `<lang>/blog/<slug>.html`, swaps the card's title and excerpt to the
-   translation, and wires the hreflang alternates. Shape and the rules for the
-   HTML fragment are in `tools/i18n/pages/SCHEMA.md`. Add the new URLs to
-   `sitemap.xml` too.
+7. Translate it in **batches**, not all at once. Add `<slug>.<lang>.json` and
+   `<slug>.<lang>.article.html` for one batch (for example zh-Hans, zh-Hant,
+   ja), re-run the generator, and add just those URLs to `sitemap.xml` plus the
+   matching `<link rel="alternate">` lines to the English post. The generator's
+   `alternates()` only lists languages whose `.json` exists, so unshipped
+   languages never get a hreflang pointing at a 404. Until a language ships,
+   the English post's language menu links to `<lang>/blog.html` instead of the
+   article. Shape and the rules for the HTML fragment are in
+   `tools/i18n/pages/SCHEMA.md`.
 
 There is no RSS feed and no build step; the index is hand-maintained on purpose,
 so what is on the page is exactly what exists.
