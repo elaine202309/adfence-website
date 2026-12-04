@@ -1,0 +1,148 @@
+        <p>
+          社群按鈕看起來像網站的一部分。它們不是。一排分享、一個追蹤元件、一則嵌入貼文，都是社群
+          網路的一塊 —— 它的腳本、樣式、追蹤 —— 由出版方放在頁面上。圖示由網路自己繪製，而網路
+          能記錄這個頁面被看過，哪怕你從不點它們。
+        </p>
+
+        <p>
+          所以 AdFence 把它們當作單獨的一類。<strong>Block Social Buttons</strong> 隱藏頁面畫出的
+          分享與追蹤元素，不碰正文、圖片或網站自己的導覽。
+        </p>
+
+        <h2>開啟它</h2>
+        <ol>
+          <li>開啟 AdFence，留在 <strong>General</strong> 標籤頁。</li>
+          <li>在 <strong>Other Settings</strong> 下開啟 <strong>Block Social Buttons</strong>。</li>
+          <li>回到 Safari，重新載入頁面。</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="iPhone 上 AdFence 的 Other Settings 列表：Block Adult Sites、Hide Cookie Notices、Block Pop-ups、App Banners、Distractions、Hide Comments、Block Social Buttons 和 Custom Web Fonts，每項各有自己的開關。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Block Social Buttons 在 Other Settings 的頁面級開關之間。
+          </figcaption>
+        </figure>
+
+        <h2>它隱藏什麼，放過什麼</h2>
+        <ul>
+          <li>
+            <strong>隱藏：</strong> 分享列、追蹤與按讚按鈕、嵌入的社群貼文和動態，以及正文上下
+            出現的「分享本文」列。
+          </li>
+          <li>
+            <strong>放過：</strong> 寫進文章裡的普通社群網站連結、網站自建的分享按鈕，以及工具列裡
+            Safari 自己的分享面板 —— 那屬於 iOS，不是頁面。
+          </li>
+          <li>
+            <strong>有時受影響：</strong> 社群登入。少數網站的「用 Facebook 登入」就在同一個區塊
+            裡，隱藏它會讓登入變難。
+          </li>
+        </ul>
+
+        <h2>網站需要自己的按鈕時</h2>
+        <p>
+          遇到登入的情況，或某個頁面的留言只有一則社群嵌入時，不要把開關在全域關掉。開啟該位址的
+          <strong>Site Settings</strong>，在 <strong>Site Overrides</strong> 下開啟
+          <strong>Allow Social Buttons</strong>。按鈕在那一站點回來，其他地方繼續隱藏。
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence 針對單一網站的 Site Settings 面板：頂部是 Pause Blocking，下面是 Site Overrides 列表，其中有 Allow Social Buttons。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Allow Social Buttons 作用於一個位址，不是整個網路。
+          </figcaption>
+        </figure>
+
+<!--PROMO-->
+
+        <h2>為什麼值得隱藏</h2>
+        <p>
+          三個理由，按出現的頻率排。這些按鈕讓每一次頁面瀏覽都持續向社群網路發請求，那是你沒要求的
+          追蹤。它們給本來只有文字的頁面增加重量，弱網時很明顯。它們佔掉正文上下的空間，在手機上會
+          把第一段往下推。
+        </p>
+        <p>
+          相比廣告封鎖，這是個不大的功能，但原則相同：頁面應該裝你來讀的東西，而不是出版方的合作
+          關係。
+        </p>
+
+        <h2>按鈕還在出現</h2>
+        <p>
+          按順序檢查：
+        </p>
+        <ol>
+          <li>
+            <strong>Safari 裡的擴充功能開著。</strong> 30 秒檢查寫在這
+            <a href="why-safari-ad-blocker-not-working.html">篇文章裡</a>。
+          </li>
+          <li>
+            <strong>Block Social Buttons 開著。</strong> 去 <strong>Other Settings</strong> 看一眼；
+            重裝可能讓它變成關閉。
+          </li>
+          <li>
+            <strong>總開關開著。</strong> <strong>General</strong> 標籤頁頂部的
+            <strong>Blocking</strong> 必須開啟，否則所有擴充功能載入的都是空規則列表。
+          </li>
+          <li>
+            <strong>網站放行了它們。</strong> <strong>Site Settings</strong> 裡的
+            <strong>Allow Social Buttons</strong> 會故意顯示它們。
+          </li>
+          <li>
+            <strong>它們是 App 畫的。</strong> App 裡的按鈕不在 Safari 的觸及範圍內。
+          </li>
+        </ol>
+
+        <h2>常見問題</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>攔截社群按鈕會讓我沒法分享頁面嗎？</summary>
+            <div class="answer">
+              <p>不會。這個開關隱藏的是頁面自己畫的按鈕。工具列裡 Safari 的分享面板在任何頁面上
+              都照常可用，複製位址也不受影響。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>用 Facebook 或 Google 登入會壞掉嗎？</summary>
+            <div class="answer">
+              <p>在把社群登入放進被規則隱藏的同一個區塊裡的網站上，可能會。開啟該位址的
+              <strong>Site Settings</strong>，再進 <strong>Site Overrides</strong>，只給那個網站開啟
+              <strong>Allow Social Buttons</strong>。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>它會隱藏 Facebook 留言或嵌入貼文嗎？</summary>
+            <div class="answer">
+              <p>常常會，因為嵌入內容和其餘社群元件一樣。如果某個頁面的留言只有一則社群嵌入，
+              給那個網站放行社群按鈕，而不是把所有地方的開關都關掉。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>它和 Block Trackers 是一回事嗎？</summary>
+            <div class="answer">
+              <p>不是，儘管有重疊。<strong>Block Trackers</strong> 拒絕已知的追蹤請求；
+              <strong>Block Social Buttons</strong> 隱藏分享與追蹤元素本身。兩者都可能攔下同一個
+              元件的一部分。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>iPad 和 Mac 上也一樣嗎？</summary>
+            <div class="answer">
+              <p>是。開關和按站點的 <strong>Allow Social Buttons</strong> 覆寫，在 iPad 和 Mac
+              App 裡都一樣。</p>
+            </div>
+          </details>
+        </div>
+

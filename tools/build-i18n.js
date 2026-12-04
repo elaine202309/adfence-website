@@ -271,9 +271,16 @@ function svg(inner) {
    '../' for the blog posts in <slug>/blog/x.html. */
 function languageMenu(slug, page, up) {
   up = up || '';
+  /* A post is translated in batches: until a language has its .json, the menu
+     entry for that language goes to its blog index instead of a missing page. */
+  const postM = /^blog\/(.+)\.html$/.exec(page);
   const items = LANGS.map(function (l) {
     const current = l.slug === slug ? ' aria-current="page"' : '';
-    return '          <li><a href="' + up + langHref(l.slug, page) + '" hreflang="' + l.code +
+    let target = page;
+    if (postM && l.slug !== '' && !fs.existsSync(postJsonPath(l.slug, { slug: postM[1] }))) {
+      target = 'blog.html';
+    }
+    return '          <li><a href="' + up + langHref(l.slug, target) + '" hreflang="' + l.code +
            '" lang="' + l.code + '"' + current + '>' + esc(l.label) + '</a></li>';
   }).join('\n');
 

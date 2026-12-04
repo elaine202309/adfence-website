@@ -1,0 +1,157 @@
+        <p>
+          ソーシャルボタンはサイトの一部に見えます。そうではありません。シェアの並び、フォローの
+          ウィジェット、埋め込まれた投稿は、SNS の一片です —— そのスクリプト、そのスタイル、その
+          追跡 —— を、発行元がページに置いています。アイコンは SNS 側が描いており、SNS はあなたが
+          一度も押さなくても、ページが表示されたことを記録できます。
+        </p>
+
+        <p>
+          だから AdFence はこれらを独立したカテゴリとして扱います。
+          <strong>Block Social Buttons</strong> はページが描くシェアとフォローの要素を隠し、記事、
+          画像、サイト自身のナビゲーションには触れません。
+        </p>
+
+        <h2>オンにする</h2>
+        <ol>
+          <li>AdFence を開き、<strong>General</strong> タブのままでいます。</li>
+          <li><strong>Other Settings</strong> で <strong>Block Social Buttons</strong> をオンに
+          します。</li>
+          <li>Safari に戻ってページを再読み込みします。</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="iPhone の AdFence の Other Settings 一覧：Block Adult Sites、Hide Cookie Notices、Block Pop-ups、App Banners、Distractions、Hide Comments、Block Social Buttons、Custom Web Fonts が、それぞれ独立したスイッチで並んでいる。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Block Social Buttons は Other Settings のページ単位のスイッチの中にあります。
+          </figcaption>
+        </figure>
+
+        <h2>何を隠し、何をそのままにするか</h2>
+        <ul>
+          <li>
+            <strong>隠すもの：</strong> シェアバー、フォローと「いいね」のボタン、埋め込まれた
+            ソーシャル投稿とフィード、本文の上下に出る「この記事をシェア」の行。
+          </li>
+          <li>
+            <strong>そのままにするもの：</strong> 記事の中に書かれた普通の SNS へのリンク、サイトが
+            自前で作ったシェアボタン、ツールバーにある Safari 自身のシェアシート —— それはページでは
+            なく iOS の一部です。
+          </li>
+          <li>
+            <strong>影響することがあるもの：</strong> ソーシャルログイン。一部のサイトでは「Facebook
+            でサインイン」が同じブロックに入っていて、隠すとサインインが難しくなります。
+          </li>
+        </ul>
+
+        <h2>サイトにボタンが必要な場合</h2>
+        <p>
+          ログインのケースや、コメントがソーシャル埋め込みだけのページでは、ウェブ全体でスイッチを
+          切らないでください。そのアドレスの <strong>Site Settings</strong> を開き、
+          <strong>Site Overrides</strong> で <strong>Allow Social Buttons</strong> をオンにします。
+          ボタンはそのサイトで戻り、ほかでは隠されたままです。
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence の 1 サイト用 Site Settings シート：上部に Pause Blocking、その下に Site Overrides の一覧があり、Allow Social Buttons が含まれる。"
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Allow Social Buttons は 1 つのアドレスに効きます。ウェブ全体ではありません。
+          </figcaption>
+        </figure>
+
+<!--PROMO-->
+
+        <h2>隠す価値がある理由</h2>
+        <p>
+          理由は 3 つ、よく効く順に。ボタンはページを表示するたびに SNS へのリクエストを続け、
+          それは頼んでいない追跡です。文字だけのページに重さを加え、回線が遅いときに目立ちます。
+          そして記事の上下の空間を取るので、スマートフォンでは最初の段落を押し下げます。
+        </p>
+        <p>
+          広告ブロックに比べれば小さな機能ですが、原則は同じです。ページには、読みに来たものが入って
+          いるべきで、発行元の提携関係ではありません。
+        </p>
+
+        <h2>ボタンがまだ出る場合</h2>
+        <p>
+          次の順に確認してください：
+        </p>
+        <ol>
+          <li>
+            <strong>Safari の拡張機能がオン。</strong> 30 秒でできる確認は
+            <a href="why-safari-ad-blocker-not-working.html">こちらの記事</a>にあります。
+          </li>
+          <li>
+            <strong>Block Social Buttons がオン。</strong> <strong>Other Settings</strong> を見て
+            ください。再インストールでオフになっていることがあります。
+          </li>
+          <li>
+            <strong>総合スイッチがオン。</strong> <strong>General</strong> タブ上部の
+            <strong>Blocking</strong> がオンでないと、どの拡張機能も空のルールリストを読み込み
+            ます。
+          </li>
+          <li>
+            <strong>サイトが許可している。</strong> <strong>Site Settings</strong> の
+            <strong>Allow Social Buttons</strong> は意図的に表示しています。
+          </li>
+          <li>
+            <strong>アプリが描いている。</strong> アプリ内のボタンは Safari の届かない場所に
+            あります。
+          </li>
+        </ol>
+
+        <h2>よくある質問</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>ソーシャルボタンを止めるとページをシェアできなくなりますか？</summary>
+            <div class="answer">
+              <p>いいえ。このスイッチが隠すのは、ページが描くボタンです。ツールバーの Safari 自身の
+              シェアシートはどのページでも使え、アドレスのコピーも影響を受けません。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Facebook や Google でのログインは壊れますか？</summary>
+            <div class="answer">
+              <p>ソーシャルログインを、ルールが隠すのと同じブロックに置いているサイトでは壊れる
+              ことがあります。そのアドレスの <strong>Site Settings</strong> を開き、次に
+              <strong>Site Overrides</strong> で、そのサイトだけ
+              <strong>Allow Social Buttons</strong> をオンにしてください。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Facebook のコメントや埋め込み投稿も隠れますか？</summary>
+            <div class="answer">
+              <p>たいてい隠れます。埋め込みもほかのソーシャルウィジェットと同じだからです。コメントが
+              ソーシャル埋め込みだけのページなら、全体のスイッチを切るのではなく、そのサイトだけ
+              ソーシャルボタンを許可してください。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Block Trackers と同じものですか？</summary>
+            <div class="answer">
+              <p>いいえ、ただし重なります。<strong>Block Trackers</strong> は既知の追跡リクエストを
+              拒否し、<strong>Block Social Buttons</strong> はシェアとフォローの要素そのものを隠し
+              ます。どちらも同じウィジェットの一部を捉えることがあります。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>iPad と Mac でも動きますか？</summary>
+            <div class="answer">
+              <p>はい。スイッチとサイト単位の <strong>Allow Social Buttons</strong> の上書きは、
+              iPad と Mac の App でも同じです。</p>
+            </div>
+          </details>
+        </div>
+

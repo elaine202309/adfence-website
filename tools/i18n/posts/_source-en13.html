@@ -1,0 +1,158 @@
+
+
+        <p>
+          Social buttons look like part of the site. They are not. A share row, a follow widget or an
+          embedded post is a piece of a social network — its script, its styles, its tracking — placed
+          on the page by the publisher. The icons are drawn by the network, and the network can record
+          that the page was viewed even if you never press them.
+        </p>
+
+        <p>
+          That is why AdFence treats them as their own category. <strong>Block Social Buttons</strong>
+          hides the share and follow elements a page draws, without touching the article, the images
+          or the site’s own navigation.
+        </p>
+
+        <h2>Turning it on</h2>
+        <ol>
+          <li>Open AdFence and stay on the <strong>General</strong> tab.</li>
+          <li>Under <strong>Other Settings</strong>, switch on <strong>Block Social Buttons</strong>.</li>
+          <li>Return to Safari and reload the page.</li>
+        </ol>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-other-settings.png"
+                 alt="AdFence's Other Settings list on iPhone: Block Adult Sites, Hide Cookie Notices, Block Pop-ups, App Banners, Distractions, Hide Comments, Block Social Buttons and Custom Web Fonts, each with its own switch."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Block Social Buttons sits among the page-level switches in Other Settings.
+          </figcaption>
+        </figure>
+
+        <h2>What it hides, and what it leaves alone</h2>
+        <ul>
+          <li>
+            <strong>Hidden:</strong> share bars, follow and like buttons, embedded social posts and
+            feeds, and the “share this article” rows that appear above and below text.
+          </li>
+          <li>
+            <strong>Left alone:</strong> ordinary links to a social site written into the article, the
+            site’s own share button if it is built in-house, and Safari’s own share sheet in the
+            toolbar — that one is part of iOS, not the page.
+          </li>
+          <li>
+            <strong>Sometimes affected:</strong> social login. On a few sites the “sign in with
+            Facebook” button sits inside the same block, and hiding it makes signing in harder.
+          </li>
+        </ul>
+
+        <h2>When a site needs its buttons</h2>
+        <p>
+          For the login case, or for a page whose only comments are a social embed, do not turn the
+          switch off for the whole web. Open <strong>Site Settings</strong> for the address and, under
+          <strong>Site Overrides</strong>, switch on <strong>Allow Social Buttons</strong>. The buttons
+          come back on that site and stay hidden everywhere else.
+        </p>
+
+        <figure class="shot howto-shot plain">
+          <div class="shot-screen">
+            <img src="../../images/adfence-site-settings.png"
+                 alt="AdFence's Site Settings sheet for one website, with Pause Blocking at the top and the Site Overrides list below, including Allow Social Buttons."
+                 width="520" height="1127" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            Allow Social Buttons applies to one address, not the whole web.
+          </figcaption>
+        </figure>
+
+<!--PROMO-->
+
+        <h2>Why it is worth hiding them</h2>
+        <p>
+          Three reasons, in order of how often they matter. The buttons keep requests going to the
+          social networks on every page view, which is tracking you did not ask for. They add weight
+          to a page that is otherwise text, which is noticeable on a slow connection. And they take up
+          space above and below the article, which on a phone can push the first paragraph down.
+        </p>
+        <p>
+          It is a modest feature next to ad blocking, but it is the same principle: the page should
+          contain what you came for, not the publisher’s partnerships.
+        </p>
+
+        <h2>If the buttons still appear</h2>
+        <p>
+          Check these in order:
+        </p>
+        <ol>
+          <li>
+            <strong>The extension is on in Safari.</strong> The 30-second check is
+            <a href="why-safari-ad-blocker-not-working.html">in this post</a>.
+          </li>
+          <li>
+            <strong>Block Social Buttons is on.</strong> Look in <strong>Other Settings</strong>; a
+            reinstall can leave it off.
+          </li>
+          <li>
+            <strong>The master switch is on.</strong> <strong>Blocking</strong> at the top of the
+            <strong>General</strong> tab has to be on, or every extension loads an empty rule list.
+          </li>
+          <li>
+            <strong>The site allows them.</strong> <strong>Allow Social Buttons</strong> in
+            <strong>Site Settings</strong> deliberately shows them.
+          </li>
+          <li>
+            <strong>They are drawn by an app.</strong> Buttons inside an app are outside Safari’s
+            reach.
+          </li>
+        </ol>
+
+        <h2>Frequently asked questions</h2>
+
+        <div class="faq">
+          <details open>
+            <summary>Does blocking social buttons stop me from sharing a page?</summary>
+            <div class="answer">
+              <p>No. The switch hides the buttons a page draws. Safari’s own share sheet, from the
+              toolbar, still works on any page, and copying the address is unaffected.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Will signing in with Facebook or Google break?</summary>
+            <div class="answer">
+              <p>It can, on sites that put social login inside the same block the rules hide. Open
+              <strong>Site Settings</strong> for that address, then <strong>Site Overrides</strong>, and
+              switch on <strong>Allow Social Buttons</strong> for that site alone.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does it hide Facebook comments or embedded posts?</summary>
+            <div class="answer">
+              <p>Often yes, because the embed is a social widget like the rest. If a page’s only
+              comments are a social embed, whitelist social buttons for that site instead of turning the
+              switch off everywhere.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Is this the same as Block Trackers?</summary>
+            <div class="answer">
+              <p>No, though they overlap. <strong>Block Trackers</strong> refuses known tracking
+              requests; <strong>Block Social Buttons</strong> hides the share and follow elements
+              themselves. Either can catch part of the same widget.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does it work on iPad and Mac?</summary>
+            <div class="answer">
+              <p>Yes. The switch and the per-site <strong>Allow Social Buttons</strong> override are the
+              same in the iPad and Mac apps.</p>
+            </div>
+          </details>
+        </div>
+
+      

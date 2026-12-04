@@ -281,7 +281,8 @@ is both a legal problem and an App Store rejection risk.
    `alternates()` only lists languages whose `.json` exists, so unshipped
    languages never get a hreflang pointing at a 404. Until a language ships,
    the English post's language menu links to `<lang>/blog.html` instead of the
-   article. Shape and the rules for the HTML fragment are in
+   article, and `languageMenu()` does the same on the translated pages it
+   generates. Shape and the rules for the HTML fragment are in
    `tools/i18n/pages/SCHEMA.md`.
 
 There is no RSS feed and no build step; the index is hand-maintained on purpose,
